@@ -1,0 +1,30 @@
+[
+  {
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_185853_548341\\open_00.png",
+    "raw": "STOP",
+    "action": "STOP",
+    "valid": true,
+    "seconds": 0.755
+  },
+  {
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_185853_548341\\blocked_00.png",
+    "raw": "STOP",
+    "action": "STOP",
+    "valid": true,
+    "seconds": 0.234
+  },
+  {
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_185853_548341\\open_01.png",
+    "raw": "STOP",
+    "action": "STOP",
+    "valid": true,
+    "seconds": 0.223
+  },
+  {
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_185853_548341\\blocked_01.png",
+    "raw": "STOP",
+    "action": "STOP",
+    "valid": true,
+    "seconds": 0.224
+  }
+]

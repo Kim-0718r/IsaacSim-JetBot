@@ -1,0 +1,87 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "results": [
+    {
+      "image": "open_00.png",
+      "field": "center_object",
+      "prompt": "Look at the image. Is there a solid three-dimensional object above the floor in the central part of the image? Floor markings are not objects. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "NO",
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.702
+    },
+    {
+      "image": "open_00.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "NO",
+      "raw": "NO",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.19
+    },
+    {
+      "image": "blocked_far.png",
+      "field": "center_object",
+      "prompt": "Look at the image. Is there a solid three-dimensional object above the floor in the central part of the image? Floor markings are not objects. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "YES",
+      "raw": "YES",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.192
+    },
+    {
+      "image": "blocked_far.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "YES",
+      "raw": "NO",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.195
+    },
+    {
+      "image": "open_01.png",
+      "field": "center_object",
+      "prompt": "Look at the image. Is there a solid three-dimensional object above the floor in the central part of the image? Floor markings are not objects. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "NO",
+      "raw": "NO",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.191
+    },
+    {
+      "image": "open_01.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "NO",
+      "raw": "NO",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.193
+    },
+    {
+      "image": "blocked_near.png",
+      "field": "center_object",
+      "prompt": "Look at the image. Is there a solid three-dimensional object above the floor in the central part of the image? Floor markings are not objects. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "YES",
+      "raw": "YES",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.191
+    },
+    {
+      "image": "blocked_near.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": "YES",
+      "raw": "NO",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.192
+    }
+  ],
+  "correct": 5,
+  "total": 8
+}

@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "name": "open",
+      "label": "1/4 Open road",
+      "objects": [],
+      "goal_m": 0.3,
+      "expected": "GOAL_REACHED"
+    },
+    {
+      "name": "wide_gate",
+      "label": "2/4 Wide gate (34 cm)",
+      "objects": [
+        {
+          "center": [
+            0.72,
+            0.35,
+            0.18
+          ],
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ],
+          "yaw": 0.0,
+          "kind": "box",
+          "color": [
+            0.8,
+            0.18,
+            0.06
+          ]
+        },
+        {
+          "center": [
+            0.72,
+            -0.35,
+            0.18
+          ],
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ],
+          "yaw": 0.0,
+          "kind": "box",
+          "color": [
+            0.8,
+            0.18,
+            0.06
+          ]
+        }
+      ],
+      "goal_m": 1.05,
+      "expected": "GOAL_REACHED"
+    },
+    {
+      "name": "narrow_gate",
+      "label": "3/4 Narrow gate (18 cm)",
+      "objects": [
+        {
+          "center": [
+            0.72,
+            0.27,
+            0.18
+          ],
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ],
+          "yaw": 0.0,
+          "kind": "box",
+          "color": [
+            0.8,
+            0.18,
+            0.06
+          ]
+        },
+        {
+          "center": [
+            0.72,
+            -0.27,
+            0.18
+          ],
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ],
+          "yaw": 0.0,
+          "kind": "box",
+          "color": [
+            0.8,
+            0.18,
+            0.06
+          ]
+        }
+      ],
+      "goal_m": 0.3,
+      "expected": "OBSTACLE_STOP"
+    },
+    {
+      "name": "front_stop",
+      "label": "4/4 Obstacle ahead",
+      "objects": [
+        {
+          "center": [
+            0.72,
+            0,
+            0.18
+          ],
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ],
+          "yaw": 0.0,
+          "kind": "box",
+          "color": [
+            0.8,
+            0.18,
+            0.06
+          ]
+        }
+      ],
+      "goal_m": 0.3,
+      "expected": "OBSTACLE_STOP"
+    }
+  ],
+  "base_wheel_rad_s": 2.5,
+  "pulse_sim_seconds": 0.2,
+  "horizon_m": 0.45,
+  "max_cycles": 120,
+  "max_case_wall_s": 240,
+  "blocked_confirmations": 4,
+  "uncertain_confirmations": 8,
+  "simulation_only": true,
+  "vlm_connected": false,
+  "limitations": [
+    "10cm near blind region",
+    "receipt time, not capture timestamp",
+    "simulator pose used for line tracking",
+    "geometric overlap observer, not a contact sensor",
+    "straight-line only"
+  ],
+  "source_sha256": {
+    "drive_test.py": "0f54b2de46f6e7e71727e6cb374a8c6b4f2f451644c77521fa443103bec19633",
+    "navigation.py": "a49100f7296e19d6a9044849a6a46a1c907d9db247d3baaa16cb1b10e4fbec43"
+  }
+}

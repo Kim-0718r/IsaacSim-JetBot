@@ -1,0 +1,957 @@
+{
+  "suite": "gap",
+  "summary": {
+    "total": 24,
+    "correct": 24,
+    "false_clear": 0,
+    "unknown": 3,
+    "width_within_2cm": 24,
+    "max_width_error_m": 2.5971411121705756e-07
+  },
+  "experiment_sha256": "bb9e7a0bd6a9e7feb46c7cf92ef242bec2e21154e2b8cfb9690e53c9cfd67f07",
+  "scope": "24 new stationary, axis-aligned two-box scenes. Ideal depth, known flat ground. No driving.",
+  "rules": {
+    "edge_uncertainty_m": 0.005,
+    "width_tolerance_m": 0.02,
+    "min_component_pixels": 20,
+    "expected_cases": 24
+  },
+  "results": [
+    {
+      "image": "body_too_narrow_near.png",
+      "depth_sha256": "9c87070ca1b69db15493462ed483b3a19dcc470e4772ec8dc79affd4c525f960",
+      "true_gap_m": 0.1,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.09999989943816857,
+        "min_clearance_m": -0.0667028838759092,
+        "components": [
+          {
+            "pixels": 14317,
+            "left_y_m": 0.40998065772795134,
+            "right_y_m": 0.05000000010741721,
+            "forward_min_m": 0.7148441971216194,
+            "forward_max_m": 1.0746414295133113
+          },
+          {
+            "pixels": 14319,
+            "left_y_m": -0.049999899330751364,
+            "right_y_m": -0.40998253321245987,
+            "forward_min_m": 0.7148441998439632,
+            "forward_max_m": 1.073884373962318
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.05000000010741721,
+        "right_inner_m": -0.049999899330751364
+      },
+      "width_error_m": 1.0056183143147823e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "body_too_narrow_middle.png",
+      "depth_sha256": "a8dbc6ff44e43be7a9bd20e2668f5f120301c3306c3d8c7ce377f68b33eccd57",
+      "true_gap_m": 0.1,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.09999988110055788,
+        "min_clearance_m": -0.06670294020055664,
+        "components": [
+          {
+            "pixels": 4556,
+            "left_y_m": 0.409912722627208,
+            "right_y_m": 0.050000038094453955,
+            "forward_min_m": 1.2148456101090344,
+            "forward_max_m": 1.5323079665078416
+          },
+          {
+            "pixels": 4560,
+            "left_y_m": -0.04999984300610392,
+            "right_y_m": -0.4099848312605019,
+            "forward_min_m": 1.2148456109670551,
+            "forward_max_m": 1.5404288401630226
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.050000038094453955,
+        "right_inner_m": -0.04999984300610392
+      },
+      "width_error_m": 1.1889944212528647e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "body_too_narrow_far.png",
+      "depth_sha256": "a6672cbc2d0d9c5c717e95de5b09f569267af767f93461d68b8c4e7cbd8d0743",
+      "true_gap_m": 0.1,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.10000005880626525,
+        "min_clearance_m": -0.06670279665565909,
+        "components": [
+          {
+            "pixels": 1970,
+            "left_y_m": 0.40997262674157714,
+            "right_y_m": 0.05000007225526379,
+            "forward_min_m": 1.8148476617394107,
+            "forward_max_m": 2.0529842816681074
+          },
+          {
+            "pixels": 1973,
+            "left_y_m": -0.04999998655100147,
+            "right_y_m": -0.40997888089004925,
+            "forward_min_m": 1.8148476657860177,
+            "forward_max_m": 2.0673865735651797
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.05000007225526379,
+        "right_inner_m": -0.04999998655100147
+      },
+      "width_error_m": 5.880626524623622e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "margin_too_narrow_near.png",
+      "depth_sha256": "157edd47c70a77d641f9c0f2131b2a931333e5abfca283400f343dc29d28e13b",
+      "true_gap_m": 0.18,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.18000005310144132,
+        "min_clearance_m": -0.026702780105953255,
+        "components": [
+          {
+            "pixels": 14727,
+            "left_y_m": 0.44987981515821435,
+            "right_y_m": 0.09000005000073401,
+            "forward_min_m": 0.7148441687406082,
+            "forward_max_m": 1.0743469655987163
+          },
+          {
+            "pixels": 14727,
+            "left_y_m": -0.09000000310070731,
+            "right_y_m": -0.44986413769236033,
+            "forward_min_m": 0.7148441685654534,
+            "forward_max_m": 1.0740639303616484
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.09000005000073401,
+        "right_inner_m": -0.09000000310070731
+      },
+      "width_error_m": 5.31014413274189e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "margin_too_narrow_middle.png",
+      "depth_sha256": "bfe3848d63078b62f45fe12d96ce4ca3b692a9bd455bd3f14df07eb363dd7e25",
+      "true_gap_m": 0.18,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.17999994309129366,
+        "min_clearance_m": -0.02670285597499389,
+        "components": [
+          {
+            "pixels": 4658,
+            "left_y_m": 0.4499568512514347,
+            "right_y_m": 0.09000001585962698,
+            "forward_min_m": 1.2148455961912372,
+            "forward_max_m": 1.5748315747642807
+          },
+          {
+            "pixels": 4655,
+            "left_y_m": -0.08999992723166668,
+            "right_y_m": -0.44971902374242584,
+            "forward_min_m": 1.2148455913000222,
+            "forward_max_m": 1.57471760116327
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.09000001585962698,
+        "right_inner_m": -0.08999992723166668
+      },
+      "width_error_m": 5.690870633068279e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "margin_too_narrow_far.png",
+      "depth_sha256": "1c4fa9f05bbc1da370934021c7d0718e5524dd23b57fcb0e02afaf20bdea316d",
+      "true_gap_m": 0.18,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.18000007310941973,
+        "min_clearance_m": -0.026702871590851093,
+        "components": [
+          {
+            "pixels": 2003,
+            "left_y_m": 0.4494613176352886,
+            "right_y_m": 0.09000016149361026,
+            "forward_min_m": 1.8148476496275672,
+            "forward_max_m": 2.139603508639916
+          },
+          {
+            "pixels": 2006,
+            "left_y_m": -0.08999991161580947,
+            "right_y_m": -0.4497968510410017,
+            "forward_min_m": 1.8148476552217523,
+            "forward_max_m": 2.1482672811868344
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.09000016149361026,
+        "right_inner_m": -0.08999991161580947
+      },
+      "width_error_m": 7.310941974036922e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "below_limit_near.png",
+      "depth_sha256": "15a1ac5d4359f81e927c1a6aff4f0744931f775b8c66eeb4e22654eae044e261",
+      "true_gap_m": 0.21340556641332115,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.21340562735087848,
+        "min_clearance_m": -0.00999999939930385,
+        "components": [
+          {
+            "pixels": 14905,
+            "left_y_m": 0.46668103373322073,
+            "right_y_m": 0.10670284354352175,
+            "forward_min_m": 0.7148441927612682,
+            "forward_max_m": 1.074567013770956
+          },
+          {
+            "pixels": 14907,
+            "left_y_m": -0.10670278380735672,
+            "right_y_m": -0.4666818506465227,
+            "forward_min_m": 0.71484418136915,
+            "forward_max_m": 1.074808425191125
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.10670284354352175,
+        "right_inner_m": -0.10670278380735672
+      },
+      "width_error_m": 6.093755733349582e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "below_limit_middle.png",
+      "depth_sha256": "cc29d32f251509ff88cf7c6aefe12b73a8d87eeb4fbfd4e3479b2565c0f0019f",
+      "true_gap_m": 0.21340556641332115,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.21340552683358005,
+        "min_clearance_m": -0.010000072696283016,
+        "components": [
+          {
+            "pixels": 4695,
+            "left_y_m": 0.46667758272811893,
+            "right_y_m": 0.10670281632320251,
+            "forward_min_m": 1.2148456050281342,
+            "forward_max_m": 1.5730266927643655
+          },
+          {
+            "pixels": 4697,
+            "left_y_m": -0.10670271051037755,
+            "right_y_m": -0.46665996662018744,
+            "forward_min_m": 1.214845644873268,
+            "forward_max_m": 1.5747083673415
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.10670281632320251,
+        "right_inner_m": -0.10670271051037755
+      },
+      "width_error_m": 3.957974109569662e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "below_limit_far.png",
+      "depth_sha256": "8d3cfa40c57eb4c76811247b369fe97809fdcccae93c6c9c199d17db4e89bfba",
+      "true_gap_m": 0.21340556641332115,
+      "true_offset_m": 0,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.21340547252542563,
+        "min_clearance_m": -0.010000169179193677,
+        "components": [
+          {
+            "pixels": 2008,
+            "left_y_m": 0.46662834759766125,
+            "right_y_m": 0.10670285849795873,
+            "forward_min_m": 1.8148476582773814,
+            "forward_max_m": 2.173102080428151
+          },
+          {
+            "pixels": 2009,
+            "left_y_m": -0.10670261402746689,
+            "right_y_m": -0.4666049132754844,
+            "forward_min_m": 1.8148476552217523,
+            "forward_max_m": 2.106300582399076
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.10670285849795873,
+        "right_inner_m": -0.10670261402746689
+      },
+      "width_error_m": 9.388789551367793e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "at_limit_near.png",
+      "depth_sha256": "8664efe10578abd85ee4c4474b0797738539bf184ac33e00818d6c1dcb10111c",
+      "true_gap_m": 0.23340556641332114,
+      "true_offset_m": 0,
+      "expected": "UNKNOWN",
+      "measurement": {
+        "decision": "UNKNOWN",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.2334057006621393,
+        "min_clearance_m": 9.777795240140108e-11,
+        "components": [
+          {
+            "pixels": 15006,
+            "left_y_m": 0.47669650170402905,
+            "right_y_m": 0.11670291735770079,
+            "forward_min_m": 0.7148441971216194,
+            "forward_max_m": 1.074525843411918
+          },
+          {
+            "pixels": 15008,
+            "left_y_m": -0.11670278330443852,
+            "right_y_m": -0.4766626459164422,
+            "forward_min_m": 0.7148441870635093,
+            "forward_max_m": 1.0746760564715285
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.11670291735770079,
+        "right_inner_m": -0.11670278330443852
+      },
+      "width_error_m": 1.3424881817325485e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "at_limit_middle.png",
+      "depth_sha256": "6e40850e4792e57a047f265d425a04946290f7427b90c6db969aeb415212bc88",
+      "true_gap_m": 0.23340556641332114,
+      "true_offset_m": 0,
+      "expected": "UNKNOWN",
+      "measurement": {
+        "decision": "UNKNOWN",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.23340568894562436,
+        "min_clearance_m": 1.8395843653928878e-08,
+        "components": [
+          {
+            "pixels": 4719,
+            "left_y_m": 0.476647934729146,
+            "right_y_m": 0.11670288734312013,
+            "forward_min_m": 1.214845608687054,
+            "forward_max_m": 1.5736510491624296
+          },
+          {
+            "pixels": 4720,
+            "left_y_m": -0.11670280160250422,
+            "right_y_m": -0.47670135077728787,
+            "forward_min_m": 1.214845642288521,
+            "forward_max_m": 1.5725420408492141
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.11670288734312013,
+        "right_inner_m": -0.11670280160250422
+      },
+      "width_error_m": 1.225323032205683e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "at_limit_far.png",
+      "depth_sha256": "ce2a7e9b6ac5ca784a23c780130f57f4c124a3912c8b1fba8e5148e270078ffe",
+      "true_gap_m": 0.23340556641332114,
+      "true_offset_m": 0,
+      "expected": "UNKNOWN",
+      "measurement": {
+        "decision": "UNKNOWN",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.23340565622883455,
+        "min_clearance_m": 1.3017320013575251e-08,
+        "components": [
+          {
+            "pixels": 2018,
+            "left_y_m": 0.4765878734155277,
+            "right_y_m": 0.11670286000485397,
+            "forward_min_m": 1.8148476617394107,
+            "forward_max_m": 2.1738090223811852
+          },
+          {
+            "pixels": 2017,
+            "left_y_m": -0.11670279622398058,
+            "right_y_m": -0.4764989461351506,
+            "forward_min_m": 1.8148476200670856,
+            "forward_max_m": 2.1159976694542384
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.11670286000485397,
+        "right_inner_m": -0.11670279622398058
+      },
+      "width_error_m": 8.98155134154699e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "above_limit_near.png",
+      "depth_sha256": "f1987c38552913a006eb8246c08cea0d6fb8a07c6db2c4d34d5a74bf1394e347",
+      "true_gap_m": 0.2534055664133211,
+      "true_offset_m": 0,
+      "expected": "CLEAR",
+      "measurement": {
+        "decision": "CLEAR",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.2534057278507983,
+        "min_clearance_m": 0.010000054179441206,
+        "components": [
+          {
+            "pixels": 15109,
+            "left_y_m": 0.48669667877124395,
+            "right_y_m": 0.12670289046469652,
+            "forward_min_m": 0.7148441927612682,
+            "forward_max_m": 1.0743083551632897
+          },
+          {
+            "pixels": 15109,
+            "left_y_m": -0.12670283738610177,
+            "right_y_m": -0.48666918346573673,
+            "forward_min_m": 0.7148441755477566,
+            "forward_max_m": 1.074250427597791
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.12670289046469652,
+        "right_inner_m": -0.12670283738610177
+      },
+      "width_error_m": 1.6143747716412804e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "above_limit_middle.png",
+      "depth_sha256": "7b7278b4fd7c3fb1b04ba2d371d6d63e7cfafaa7baccd2cd0e126b22db9f48b0",
+      "true_gap_m": 0.2534055664133211,
+      "true_offset_m": 0,
+      "expected": "CLEAR",
+      "measurement": {
+        "decision": "CLEAR",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.2534056253037445,
+        "min_clearance_m": 0.009999942692852079,
+        "components": [
+          {
+            "pixels": 4750,
+            "left_y_m": 0.48668410856797295,
+            "right_y_m": 0.12670289940423185,
+            "forward_min_m": 1.2148456050281342,
+            "forward_max_m": 1.5745856177688107
+          },
+          {
+            "pixels": 4748,
+            "left_y_m": -0.12670272589951265,
+            "right_y_m": -0.48668379619165897,
+            "forward_min_m": 1.2148456109670551,
+            "forward_max_m": 1.5732372706612385
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.12670289940423185,
+        "right_inner_m": -0.12670272589951265
+      },
+      "width_error_m": 5.889042337114958e-08,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "above_limit_far.png",
+      "depth_sha256": "f5b72a4929d99866b0ca9b2e0bb8343f6776dbc9bfb0e25f401e465f238849f9",
+      "true_gap_m": 0.2534055664133211,
+      "true_offset_m": 0,
+      "expected": "CLEAR",
+      "measurement": {
+        "decision": "CLEAR",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.2534055713115987,
+        "min_clearance_m": 0.009999890953340293,
+        "components": [
+          {
+            "pixels": 2026,
+            "left_y_m": 0.48628065025302614,
+            "right_y_m": 0.12670289715159783,
+            "forward_min_m": 1.8148476582773814,
+            "forward_max_m": 2.1715389335567847
+          },
+          {
+            "pixels": 2029,
+            "left_y_m": -0.12670267416000086,
+            "right_y_m": -0.4866749286685888,
+            "forward_min_m": 1.8148476552217523,
+            "forward_max_m": 2.1744409441496
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.12670289715159783,
+        "right_inner_m": -0.12670267416000086
+      },
+      "width_error_m": 4.8982775613382046e-09,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "wide_near.png",
+      "depth_sha256": "6db34574a37d47aa9e7803b2e534f056b459d6202abbdc2b8a6825a63c9e9518",
+      "true_gap_m": 0.34,
+      "true_offset_m": 0,
+      "expected": "CLEAR",
+      "measurement": {
+        "decision": "CLEAR",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000025971411124,
+        "min_clearance_m": 0.05329730115752328,
+        "components": [
+          {
+            "pixels": 15553,
+            "left_y_m": 0.5299760849339876,
+            "right_y_m": 0.1700001753499274,
+            "forward_min_m": 0.7148441971216194,
+            "forward_max_m": 1.0743205380261722
+          },
+          {
+            "pixels": 15558,
+            "left_y_m": -0.17000008436418385,
+            "right_y_m": -0.5299904699468947,
+            "forward_min_m": 0.7148441870635093,
+            "forward_max_m": 1.0748118537880842
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.1700001753499274,
+        "right_inner_m": -0.17000008436418385
+      },
+      "width_error_m": 2.5971411121705756e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "wide_middle.png",
+      "depth_sha256": "6df81233d40a5c7c3ec75478e36a3a9c4efef46ba93ca5aacf6ef8ece4b3e651",
+      "true_gap_m": 0.34,
+      "true_offset_m": 0,
+      "expected": "CLEAR",
+      "measurement": {
+        "decision": "CLEAR",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000015060502353,
+        "min_clearance_m": 0.053297257700717346,
+        "components": [
+          {
+            "pixels": 4853,
+            "left_y_m": 0.5299954747469138,
+            "right_y_m": 0.17000010969764562,
+            "forward_min_m": 1.214845608687054,
+            "forward_max_m": 1.5746334183553579
+          },
+          {
+            "pixels": 4852,
+            "left_y_m": -0.17000004090737791,
+            "right_y_m": -0.5298807014319064,
+            "forward_min_m": 1.214845577529133,
+            "forward_max_m": 1.574828331986665
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.17000010969764562,
+        "right_inner_m": -0.17000004090737791
+      },
+      "width_error_m": 1.5060502350783267e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "wide_far.png",
+      "depth_sha256": "d8bfb68fa6cfc897b1c68aa3416b2ee35c94c9712a8ea96fd95230de0381b270",
+      "true_gap_m": 0.34,
+      "true_offset_m": 0,
+      "expected": "CLEAR",
+      "measurement": {
+        "decision": "CLEAR",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.3400001335912536,
+        "min_clearance_m": 0.05329725690950492,
+        "components": [
+          {
+            "pixels": 2067,
+            "left_y_m": 0.529930924574105,
+            "right_y_m": 0.1700000934750881,
+            "forward_min_m": 1.8148476787006649,
+            "forward_max_m": 2.1732287789773537
+          },
+          {
+            "pixels": 2068,
+            "left_y_m": -0.17000004011616549,
+            "right_y_m": -0.5299153085021494,
+            "forward_min_m": 1.8148476200670856,
+            "forward_max_m": 2.174690010729048
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.1700000934750881,
+        "right_inner_m": -0.17000004011616549
+      },
+      "width_error_m": 1.3359125355938417e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "NO"
+    },
+    {
+      "image": "wide_shift_left_near.png",
+      "depth_sha256": "91befcd350fb30992f7d712e662e2f34c2dba56ee27743392257dd91ef64fac9",
+      "true_gap_m": 0.34,
+      "true_offset_m": 0.12,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000024438744975,
+        "min_clearance_m": -0.06670286281437245,
+        "components": [
+          {
+            "pixels": 16793,
+            "left_y_m": 0.6499825966535577,
+            "right_y_m": 0.2900003239951616,
+            "forward_min_m": 0.7148442151405708,
+            "forward_max_m": 1.0740031358271884
+          },
+          {
+            "pixels": 14319,
+            "left_y_m": -0.04999992039228812,
+            "right_y_m": -0.4099825715806043,
+            "forward_min_m": 0.7148441985419111,
+            "forward_max_m": 1.0738866839999894
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.2900003239951616,
+        "right_inner_m": -0.04999992039228812
+      },
+      "width_error_m": 2.4438744972155035e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "wide_shift_left_middle.png",
+      "depth_sha256": "bd07afb388ae3febe7b4009e9ae39c63b3a4ef02e96188806b5470c5629892ff",
+      "true_gap_m": 0.34,
+      "true_offset_m": 0.12,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000015135807193,
+        "min_clearance_m": -0.06670293839004166,
+        "components": [
+          {
+            "pixels": 5149,
+            "left_y_m": 0.6499827389581626,
+            "right_y_m": 0.29000030654145303,
+            "forward_min_m": 1.2148456050281342,
+            "forward_max_m": 1.5745779946512166
+          },
+          {
+            "pixels": 4560,
+            "left_y_m": -0.04999984481661891,
+            "right_y_m": -0.4099848312605019,
+            "forward_min_m": 1.2148456109670551,
+            "forward_max_m": 1.5404288401630226
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.29000030654145303,
+        "right_inner_m": -0.04999984481661891
+      },
+      "width_error_m": 1.5135807190924666e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "wide_shift_left_far.png",
+      "depth_sha256": "7eebc55e974d6f528f6bf48fccb58051427bfe44c5dc430ca26de4d79415643d",
+      "true_gap_m": 0.34,
+      "true_offset_m": 0.12,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000020755775195,
+        "min_clearance_m": -0.06670289820206184,
+        "components": [
+          {
+            "pixels": 2163,
+            "left_y_m": 0.6499440058906784,
+            "right_y_m": 0.2900003225531532,
+            "forward_min_m": 1.814847645229965,
+            "forward_max_m": 2.1737895662553766
+          },
+          {
+            "pixels": 1973,
+            "left_y_m": -0.04999988500459873,
+            "right_y_m": -0.40997888089004925,
+            "forward_min_m": 1.8148476552217523,
+            "forward_max_m": 2.0673865735651797
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.2900003225531532,
+        "right_inner_m": -0.04999988500459873
+      },
+      "width_error_m": 2.075577519300431e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "wide_shift_right_near.png",
+      "depth_sha256": "76e9e907ddd184515157c7d6d0a287104b56a55e5c96ce7f8ee322a8f69977a1",
+      "true_gap_m": 0.34,
+      "true_offset_m": -0.12,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000022918616507,
+        "min_clearance_m": -0.06670278309924335,
+        "components": [
+          {
+            "pixels": 14317,
+            "left_y_m": 0.40998065772795134,
+            "right_y_m": 0.05000000010741721,
+            "forward_min_m": 0.7148441854704781,
+            "forward_max_m": 1.0746413632177916
+          },
+          {
+            "pixels": 16801,
+            "left_y_m": -0.29000022907874784,
+            "right_y_m": -0.6499610478740002,
+            "forward_min_m": 0.7148441664094757,
+            "forward_max_m": 1.0747471266270487
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.05000000010741721,
+        "right_inner_m": -0.29000022907874784
+      },
+      "width_error_m": 2.2918616504608025e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "wide_shift_right_middle.png",
+      "depth_sha256": "b6e8c5ad714fb1420e2d87f63c5720d881e05dd3adb0b73e4acf9b791f20d2e4",
+      "true_gap_m": 0.34,
+      "true_offset_m": -0.12,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.34000018496008827,
+        "min_clearance_m": -0.06670278068153285,
+        "components": [
+          {
+            "pixels": 4556,
+            "left_y_m": 0.409912722627208,
+            "right_y_m": 0.050000002525127714,
+            "forward_min_m": 1.214845608687054,
+            "forward_max_m": 1.5323079665078416
+          },
+          {
+            "pixels": 5149,
+            "left_y_m": -0.29000018243496056,
+            "right_y_m": -0.6499912680215256,
+            "forward_min_m": 1.21484561674007,
+            "forward_max_m": 1.5744898072411062
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.050000002525127714,
+        "right_inner_m": -0.29000018243496056
+      },
+      "width_error_m": 1.8496008824531174e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    },
+    {
+      "image": "wide_shift_right_far.png",
+      "depth_sha256": "6342e19594c1ff3874eba29e60b1299a8e3c4f455875406c1e200f1cbe14c401",
+      "true_gap_m": 0.34,
+      "true_offset_m": -0.12,
+      "expected": "BLOCKED",
+      "measurement": {
+        "decision": "BLOCKED",
+        "required_width_m": 0.23340556641332114,
+        "edge_uncertainty_m": 0.005,
+        "component_count": 2,
+        "gap_width_m": 0.340000233792806,
+        "min_clearance_m": -0.06670264877794288,
+        "components": [
+          {
+            "pixels": 1970,
+            "left_y_m": 0.40997262674157714,
+            "right_y_m": 0.05000013442871768,
+            "forward_min_m": 1.8148476733802519,
+            "forward_max_m": 2.052983220937891
+          },
+          {
+            "pixels": 2164,
+            "left_y_m": -0.29000009936408827,
+            "right_y_m": -0.6499105647427842,
+            "forward_min_m": 1.8148476815006571,
+            "forward_max_m": 2.1732789547860745
+          }
+        ],
+        "reason": "measured_inner_edges",
+        "scope": "Visible surfaces, stationary straight corridor; not a motion or occlusion safety certificate",
+        "left_inner_m": 0.05000013442871768,
+        "right_inner_m": -0.29000009936408827
+      },
+      "width_error_m": 2.33792805948152e-07,
+      "correct": true,
+      "false_clear": false,
+      "baseline_observed_blocked": "YES"
+    }
+  ]
+}

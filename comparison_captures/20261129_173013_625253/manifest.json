@@ -1,0 +1,1094 @@
+[
+  {
+    "name": "body_too_narrow_near",
+    "box_center": [
+      0.9690572997769591,
+      0.22999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.22999983775129623,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.23000016224870376,
+        0.18
+      ]
+    ],
+    "gap_m": 0.1,
+    "gap_offset_m": 0,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666057,
+    "image": "body_too_narrow_near.png",
+    "suite": "gap",
+    "depth": "body_too_narrow_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9842758774757385e-05,
+      -1.4435499906539917e-07,
+      0.03349875658750534
+    ],
+    "yaw": 8.055333185978725e-05
+  },
+  {
+    "name": "body_too_narrow_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.22999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.22999983775129623,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.23000016224870376,
+        0.18
+      ]
+    ],
+    "gap_m": 0.1,
+    "gap_offset_m": 0,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666057,
+    "image": "body_too_narrow_middle.png",
+    "suite": "gap",
+    "depth": "body_too_narrow_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.983996480703354e-05,
+      -1.448206603527069e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.053113258510177e-05
+  },
+  {
+    "name": "body_too_narrow_far",
+    "box_center": [
+      2.069057299776959,
+      0.22999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.22999983775129623,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.23000016224870376,
+        0.18
+      ]
+    ],
+    "gap_m": 0.1,
+    "gap_offset_m": 0,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666057,
+    "image": "body_too_narrow_far.png",
+    "suite": "gap",
+    "depth": "body_too_narrow_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9836239516735077e-05,
+      -1.4388933777809143e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.042538953069096e-05
+  },
+  {
+    "name": "margin_too_narrow_near",
+    "box_center": [
+      0.9690572997769591,
+      0.2699998377512962,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.2699998377512962,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.27000016224870377,
+        0.18
+      ]
+    ],
+    "gap_m": 0.18,
+    "gap_offset_m": 0,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.02670278320666057,
+    "image": "margin_too_narrow_near.png",
+    "suite": "gap",
+    "depth": "margin_too_narrow_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9838102161884308e-05,
+      -1.4272518455982208e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.054879159515149e-05
+  },
+  {
+    "name": "margin_too_narrow_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.2699998377512962,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.2699998377512962,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.27000016224870377,
+        0.18
+      ]
+    ],
+    "gap_m": 0.18,
+    "gap_offset_m": 0,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.02670278320666057,
+    "image": "margin_too_narrow_middle.png",
+    "suite": "gap",
+    "depth": "margin_too_narrow_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9838102161884308e-05,
+      -1.434236764907837e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.055425592005768e-05
+  },
+  {
+    "name": "margin_too_narrow_far",
+    "box_center": [
+      2.069057299776959,
+      0.2699998377512962,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.2699998377512962,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.27000016224870377,
+        0.18
+      ]
+    ],
+    "gap_m": 0.18,
+    "gap_offset_m": 0,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.02670278320666057,
+    "image": "margin_too_narrow_far.png",
+    "suite": "gap",
+    "depth": "margin_too_narrow_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9849278032779694e-05,
+      -1.41095370054245e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.057081624427399e-05
+  },
+  {
+    "name": "below_limit_near",
+    "box_center": [
+      0.9690572997769591,
+      0.2867026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.2867026209579568,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.28670294545536434,
+        0.18
+      ]
+    ],
+    "gap_m": 0.21340556641332115,
+    "gap_offset_m": 0,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.009999999999999995,
+    "image": "below_limit_near.png",
+    "suite": "gap",
+    "depth": "below_limit_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9851140677928925e-05,
+      -1.394655555486679e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.055498352656981e-05
+  },
+  {
+    "name": "below_limit_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.2867026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.2867026209579568,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.28670294545536434,
+        0.18
+      ]
+    ],
+    "gap_m": 0.21340556641332115,
+    "gap_offset_m": 0,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.009999999999999995,
+    "image": "below_limit_middle.png",
+    "suite": "gap",
+    "depth": "below_limit_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9839033484458923e-05,
+      -1.4365650713443756e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.054874793876076e-05
+  },
+  {
+    "name": "below_limit_far",
+    "box_center": [
+      2.069057299776959,
+      0.2867026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.2867026209579568,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.28670294545536434,
+        0.18
+      ]
+    ],
+    "gap_m": 0.21340556641332115,
+    "gap_offset_m": 0,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.009999999999999995,
+    "image": "below_limit_far.png",
+    "suite": "gap",
+    "depth": "below_limit_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.984555274248123e-05,
+      -1.434236764907837e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.053381017706646e-05
+  },
+  {
+    "name": "at_limit_near",
+    "box_center": [
+      0.9690572997769591,
+      0.2967026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.2967026209579568,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.29670294545536435,
+        0.18
+      ]
+    ],
+    "gap_m": 0.23340556641332114,
+    "gap_offset_m": 0,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "UNKNOWN",
+    "true_min_clearance_m": 0.0,
+    "image": "at_limit_near.png",
+    "suite": "gap",
+    "depth": "at_limit_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9846484065055847e-05,
+      -1.4365650713443756e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.054401122036671e-05
+  },
+  {
+    "name": "at_limit_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.2967026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.2967026209579568,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.29670294545536435,
+        0.18
+      ]
+    ],
+    "gap_m": 0.23340556641332114,
+    "gap_offset_m": 0,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "UNKNOWN",
+    "true_min_clearance_m": 0.0,
+    "image": "at_limit_middle.png",
+    "suite": "gap",
+    "depth": "at_limit_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9837170839309692e-05,
+      -1.4225952327251434e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.05402349425687e-05
+  },
+  {
+    "name": "at_limit_far",
+    "box_center": [
+      2.069057299776959,
+      0.2967026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.2967026209579568,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.29670294545536435,
+        0.18
+      ]
+    ],
+    "gap_m": 0.23340556641332114,
+    "gap_offset_m": 0,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "UNKNOWN",
+    "true_min_clearance_m": 0.0,
+    "image": "at_limit_far.png",
+    "suite": "gap",
+    "depth": "at_limit_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.983996480703354e-05,
+      -1.4016404747962952e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.054428771084132e-05
+  },
+  {
+    "name": "above_limit_near",
+    "box_center": [
+      0.9690572997769591,
+      0.3067026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.3067026209579568,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.3067029454553643,
+        0.18
+      ]
+    ],
+    "gap_m": 0.2534055664133211,
+    "gap_offset_m": 0,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "NO",
+    "expected_gap_decision": "CLEAR",
+    "true_min_clearance_m": 0.009999999999999995,
+    "image": "above_limit_near.png",
+    "suite": "gap",
+    "depth": "above_limit_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9837170839309692e-05,
+      -1.4388933777809143e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.05431235404219e-05
+  },
+  {
+    "name": "above_limit_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.3067026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.3067026209579568,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.3067029454553643,
+        0.18
+      ]
+    ],
+    "gap_m": 0.2534055664133211,
+    "gap_offset_m": 0,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "NO",
+    "expected_gap_decision": "CLEAR",
+    "true_min_clearance_m": 0.009999999999999995,
+    "image": "above_limit_middle.png",
+    "suite": "gap",
+    "depth": "above_limit_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9839033484458923e-05,
+      -1.4202669262886047e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.055766111853449e-05
+  },
+  {
+    "name": "above_limit_far",
+    "box_center": [
+      2.069057299776959,
+      0.3067026209579568,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.3067026209579568,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.3067029454553643,
+        0.18
+      ]
+    ],
+    "gap_m": 0.2534055664133211,
+    "gap_offset_m": 0,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "NO",
+    "expected_gap_decision": "CLEAR",
+    "true_min_clearance_m": 0.009999999999999995,
+    "image": "above_limit_far.png",
+    "suite": "gap",
+    "depth": "above_limit_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.983344554901123e-05,
+      -1.4156103134155273e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.056244149331926e-05
+  },
+  {
+    "name": "wide_near",
+    "box_center": [
+      0.9690572997769591,
+      0.34999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.34999983775129623,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.3500001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": 0,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "NO",
+    "expected_gap_decision": "CLEAR",
+    "true_min_clearance_m": 0.053297216793339444,
+    "image": "wide_near.png",
+    "suite": "gap",
+    "depth": "wide_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9843690097332e-05,
+      -1.417938619852066e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.053112530903666e-05
+  },
+  {
+    "name": "wide_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.34999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.34999983775129623,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.3500001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": 0,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "NO",
+    "expected_gap_decision": "CLEAR",
+    "true_min_clearance_m": 0.053297216793339444,
+    "image": "wide_middle.png",
+    "suite": "gap",
+    "depth": "wide_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9832514226436615e-05,
+      -1.4202669262886047e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.055336824011285e-05
+  },
+  {
+    "name": "wide_far",
+    "box_center": [
+      2.069057299776959,
+      0.34999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.34999983775129623,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.3500001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": 0,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "NO",
+    "expected_gap_decision": "CLEAR",
+    "true_min_clearance_m": 0.053297216793339444,
+    "image": "wide_far.png",
+    "suite": "gap",
+    "depth": "wide_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9843690097332e-05,
+      -1.4435499906539917e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.053829950924639e-05
+  },
+  {
+    "name": "wide_shift_left_near",
+    "box_center": [
+      0.9690572997769591,
+      0.4699998377512962,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.4699998377512962,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.2300001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": 0.12,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666055,
+    "image": "wide_shift_left_near.png",
+    "suite": "gap",
+    "depth": "wide_shift_left_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9844621419906616e-05,
+      -1.4132820069789886e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.054786025881595e-05
+  },
+  {
+    "name": "wide_shift_left_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.4699998377512962,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.4699998377512962,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.2300001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": 0.12,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666055,
+    "image": "wide_shift_left_middle.png",
+    "suite": "gap",
+    "depth": "wide_shift_left_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9844621419906616e-05,
+      -1.457519829273224e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.05310088919947e-05
+  },
+  {
+    "name": "wide_shift_left_far",
+    "box_center": [
+      2.069057299776959,
+      0.4699998377512962,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.4699998377512962,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.2300001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": 0.12,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666055,
+    "image": "wide_shift_left_far.png",
+    "suite": "gap",
+    "depth": "wide_shift_left_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9842758774757385e-05,
+      -1.4435499906539917e-07,
+      0.03349875658750534
+    ],
+    "yaw": 8.054211944343514e-05
+  },
+  {
+    "name": "wide_shift_right_near",
+    "box_center": [
+      0.9690572997769591,
+      0.22999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        0.9690572997769591,
+        0.22999983775129623,
+        0.18
+      ],
+      [
+        0.9690572997769591,
+        -0.4700001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": -0.12,
+    "distance_band": "near",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666055,
+    "image": "wide_shift_right_near.png",
+    "suite": "gap",
+    "depth": "wide_shift_right_near_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9831582903862e-05,
+      -1.4225952327251434e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.054227224080268e-05
+  },
+  {
+    "name": "wide_shift_right_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.22999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        1.4690572997769589,
+        0.22999983775129623,
+        0.18
+      ],
+      [
+        1.4690572997769589,
+        -0.4700001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": -0.12,
+    "distance_band": "middle",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666055,
+    "image": "wide_shift_right_middle.png",
+    "suite": "gap",
+    "depth": "wide_shift_right_middle_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9842758774757385e-05,
+      -1.4551915228366852e-07,
+      0.03349876403808594
+    ],
+    "yaw": 8.054211216737003e-05
+  },
+  {
+    "name": "wide_shift_right_far",
+    "box_center": [
+      2.069057299776959,
+      0.22999983775129623,
+      0.18
+    ],
+    "box_centers": [
+      [
+        2.069057299776959,
+        0.22999983775129623,
+        0.18
+      ],
+      [
+        2.069057299776959,
+        -0.4700001622487038,
+        0.18
+      ]
+    ],
+    "gap_m": 0.34,
+    "gap_offset_m": -0.12,
+    "distance_band": "far",
+    "expected_position": "PAIR",
+    "expected_blocked": "YES",
+    "expected_gap_decision": "BLOCKED",
+    "true_min_clearance_m": -0.06670278320666055,
+    "image": "wide_shift_right_far.png",
+    "suite": "gap",
+    "depth": "wide_shift_right_far_depth.npy",
+    "expected": {
+      "position": "PAIR",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.985020935535431e-05,
+      -1.4016404747962952e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.055587120651462e-05
+  }
+]

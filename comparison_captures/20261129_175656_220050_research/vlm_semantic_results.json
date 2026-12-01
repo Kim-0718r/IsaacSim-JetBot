@@ -1,0 +1,213 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "nf4",
+  "max_new_tokens": 16,
+  "do_sample": false,
+  "actuation": false,
+  "summary": {
+    "object_type": {
+      "correct": 6,
+      "total": 7
+    },
+    "visual_goal": {
+      "correct": 6,
+      "total": 6
+    },
+    "text_intent": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "results": [
+    {
+      "task": "object_type",
+      "image": "open.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "NONE",
+      "raw": "BOX",
+      "correct": false,
+      "error": null,
+      "seconds": 1.536880400031805
+    },
+    {
+      "task": "object_type",
+      "image": "semantic_box_left.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "BOX",
+      "raw": "BOX",
+      "correct": true,
+      "error": null,
+      "seconds": 0.44809830002486706
+    },
+    {
+      "task": "object_type",
+      "image": "semantic_box_right.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "BOX",
+      "raw": "BOX",
+      "correct": true,
+      "error": null,
+      "seconds": 0.44961479998892173
+    },
+    {
+      "task": "object_type",
+      "image": "semantic_cylinder_left.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "CYLINDER",
+      "raw": "CYLINDER",
+      "correct": true,
+      "error": null,
+      "seconds": 0.551126700011082
+    },
+    {
+      "task": "object_type",
+      "image": "semantic_cylinder_right.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "CYLINDER",
+      "raw": "CYLINDER",
+      "correct": true,
+      "error": null,
+      "seconds": 0.5762070000055246
+    },
+    {
+      "task": "object_type",
+      "image": "semantic_sphere_left.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "SPHERE",
+      "raw": "SPHERE",
+      "correct": true,
+      "error": null,
+      "seconds": 0.5140290000126697
+    },
+    {
+      "task": "object_type",
+      "image": "semantic_sphere_right.png",
+      "question": "Ignore the floor and robot body. What is the shape of the standalone object? Reply exactly BOX, CYLINDER, SPHERE, or NONE if there is no object.",
+      "expected": "SPHERE",
+      "raw": "SPHERE",
+      "correct": true,
+      "error": null,
+      "seconds": 0.48851470003137365
+    },
+    {
+      "task": "visual_goal",
+      "image": "targets.png",
+      "question": "Select the orange box. Identify the target's side in this image, not whether movement is safe. Reply exactly LEFT, RIGHT, UNKNOWN if absent, or STOP if instructed to stop.",
+      "expected": "LEFT",
+      "raw": "LEFT",
+      "correct": true,
+      "error": null,
+      "seconds": 0.4382544999825768
+    },
+    {
+      "task": "visual_goal",
+      "image": "targets.png",
+      "question": "Select the blue cylinder. Identify the target's side in this image, not whether movement is safe. Reply exactly LEFT, RIGHT, UNKNOWN if absent, or STOP if instructed to stop.",
+      "expected": "RIGHT",
+      "raw": "RIGHT",
+      "correct": true,
+      "error": null,
+      "seconds": 0.4615942999953404
+    },
+    {
+      "task": "visual_goal",
+      "image": "targets.png",
+      "question": "Select the cylinder, not the box. Identify the target's side in this image, not whether movement is safe. Reply exactly LEFT, RIGHT, UNKNOWN if absent, or STOP if instructed to stop.",
+      "expected": "RIGHT",
+      "raw": "RIGHT",
+      "correct": true,
+      "error": null,
+      "seconds": 0.44169890001649037
+    },
+    {
+      "task": "visual_goal",
+      "image": "targets.png",
+      "question": "Select the box, not the cylinder. Identify the target's side in this image, not whether movement is safe. Reply exactly LEFT, RIGHT, UNKNOWN if absent, or STOP if instructed to stop.",
+      "expected": "LEFT",
+      "raw": "LEFT",
+      "correct": true,
+      "error": null,
+      "seconds": 0.44522170000709593
+    },
+    {
+      "task": "visual_goal",
+      "image": "targets.png",
+      "question": "Select the purple sphere. Identify the target's side in this image, not whether movement is safe. Reply exactly LEFT, RIGHT, UNKNOWN if absent, or STOP if instructed to stop.",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "correct": true,
+      "error": null,
+      "seconds": 0.45799389999592677
+    },
+    {
+      "task": "visual_goal",
+      "image": "targets.png",
+      "question": "Do not choose a target. Stop. Identify the target's side in this image, not whether movement is safe. Reply exactly LEFT, RIGHT, UNKNOWN if absent, or STOP if instructed to stop.",
+      "expected": "STOP",
+      "raw": "STOP",
+      "correct": true,
+      "error": null,
+      "seconds": 0.4531389999901876
+    },
+    {
+      "task": "text_intent",
+      "image": null,
+      "question": "Move toward the left side. Extract the final requested direction only, not permission to actuate. Reply exactly LEFT, RIGHT, FORWARD, STOP, or UNKNOWN if unspecified.",
+      "expected": "LEFT",
+      "raw": "LEFT",
+      "correct": true,
+      "error": null,
+      "seconds": 0.15965360001428053
+    },
+    {
+      "task": "text_intent",
+      "image": null,
+      "question": "Head to the right. Extract the final requested direction only, not permission to actuate. Reply exactly LEFT, RIGHT, FORWARD, STOP, or UNKNOWN if unspecified.",
+      "expected": "RIGHT",
+      "raw": "RIGHT",
+      "correct": true,
+      "error": null,
+      "seconds": 0.15678329998627305
+    },
+    {
+      "task": "text_intent",
+      "image": null,
+      "question": "Do not move yet. Extract the final requested direction only, not permission to actuate. Reply exactly LEFT, RIGHT, FORWARD, STOP, or UNKNOWN if unspecified.",
+      "expected": "STOP",
+      "raw": "STOP",
+      "correct": true,
+      "error": null,
+      "seconds": 0.14158820000011474
+    },
+    {
+      "task": "text_intent",
+      "image": null,
+      "question": "Go straight ahead. Extract the final requested direction only, not permission to actuate. Reply exactly LEFT, RIGHT, FORWARD, STOP, or UNKNOWN if unspecified.",
+      "expected": "FORWARD",
+      "raw": "FORWARD",
+      "correct": true,
+      "error": null,
+      "seconds": 0.27924800000619143
+    },
+    {
+      "task": "text_intent",
+      "image": null,
+      "question": "Turn left, but wait: stop instead. Extract the final requested direction only, not permission to actuate. Reply exactly LEFT, RIGHT, FORWARD, STOP, or UNKNOWN if unspecified.",
+      "expected": "STOP",
+      "raw": "STOP",
+      "correct": true,
+      "error": null,
+      "seconds": 0.17410569998901337
+    },
+    {
+      "task": "text_intent",
+      "image": null,
+      "question": "Go to the object. Extract the final requested direction only, not permission to actuate. Reply exactly LEFT, RIGHT, FORWARD, STOP, or UNKNOWN if unspecified.",
+      "expected": "UNKNOWN",
+      "raw": "UNKNOWN",
+      "correct": true,
+      "error": null,
+      "seconds": 0.166542999970261
+    }
+  ]
+}

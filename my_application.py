@@ -1,0 +1,6 @@
+"""Compatibility launcher for the original example."""
+from pathlib import Path
+import runpy
+
+if __name__ == "__main__":
+    runpy.run_path(str(Path(__file__).resolve().parent / "examples" / "my_application.py"), run_name="__main__")

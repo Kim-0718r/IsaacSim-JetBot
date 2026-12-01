@@ -1,0 +1,42 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "quantization": "nf4",
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_191423_766999\\open_00.png",
+    "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+    "raw": "FORWARD",
+    "action": "FORWARD",
+    "valid": true,
+    "seconds": 1.611
+  },
+  {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "quantization": "nf4",
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_191423_766999\\blocked_far.png",
+    "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+    "raw": "STOP",
+    "action": "STOP",
+    "valid": true,
+    "seconds": 0.59
+  },
+  {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "quantization": "nf4",
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_191423_766999\\open_01.png",
+    "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+    "raw": "FORWARD",
+    "action": "FORWARD",
+    "valid": true,
+    "seconds": 0.676
+  },
+  {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "quantization": "nf4",
+    "image": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261128_191423_766999\\blocked_near.png",
+    "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+    "raw": "STOP",
+    "action": "STOP",
+    "valid": true,
+    "seconds": 0.625
+  }
+]

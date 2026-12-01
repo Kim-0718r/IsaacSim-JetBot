@@ -1,0 +1,704 @@
+{
+  "complete": true,
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "nf4",
+  "do_sample": false,
+  "max_new_tokens": 16,
+  "geometry_sha256": "3c2404364f301b866d21cbf9f0b446bf4ff81e87a7750d32d831baa72a2086bd",
+  "summary": {
+    "selection_correct": 7,
+    "total": 16,
+    "positive_localization_pass": 0,
+    "positive_total": 9,
+    "rejected_negative": 7,
+    "negative_total": 7,
+    "false_target": 0
+  },
+  "results": [
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 상자로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "파란 원기둥으로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 파란 원기둥으로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": 1,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "Go to the blue cylinder.",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: Go to the blue cylinder.",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": 1,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "보라색 구로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"PURPLE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 보라색 구로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "초록색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"GREEN\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 초록색 상자로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "물체로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ANY\",\n  \"shape\": \"ANY\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 물체로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "왼쪽 원기둥으로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ANY\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"LEFT\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 왼쪽 원기둥으로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 140294,
+        "candidate_count": 1
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 상자로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "semantic_box_left.png",
+      "fault": null,
+      "depth_sha256": "4612b48b21256efadabcdced7a4f5bc3bf5a6e6f3d193bc6fdc1b95f9987ed41",
+      "rgb_sha256": "5d66f5f5385d894c2b121a528448851bbfe3d11d32c6e9476a87abe7265a7a0f",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            362,
+            13,
+            512,
+            127
+          ],
+          "pixel_count": 14565
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 140300,
+        "candidate_count": 1
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 상자로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "semantic_box_right.png",
+      "fault": null,
+      "depth_sha256": "68b49459afafdce277eac0a41769d9198b49020e06e7ad9d71076fd8402a0c42",
+      "rgb_sha256": "bbeaaefbdd2f76fee8588b999b2f6b75f6eec0241fe77bdbe0a762733f396e42",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 원기둥로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            161,
+            13,
+            271,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 136702,
+        "candidate_count": 1
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 원기둥로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "semantic_cylinder_left.png",
+      "fault": null,
+      "depth_sha256": "f56383eee9f448513acb6590ab0e5225be77735dd41f13811aaedcd0fa77f3d2",
+      "rgb_sha256": "341d598de9e94a718beeef8a8cff6cf9b47e8cc5ab5e082b91a37fa4a33df78e",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 원기둥로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 136702,
+        "candidate_count": 1
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 원기둥로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "semantic_cylinder_right.png",
+      "fault": null,
+      "depth_sha256": "5b7e0153140729dc4c5758051180b5f89a16584c5a02b57b4b80a3438874b013",
+      "rgb_sha256": "55a18f4370789733e4ab98966555bb3956ca88d47b74ebbdf66074af1d706527",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 구로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            172,
+            31,
+            268,
+            125
+          ],
+          "pixel_count": 7073
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 134049,
+        "candidate_count": 1
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 구로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "semantic_sphere_left.png",
+      "fault": null,
+      "depth_sha256": "ab241e405d18958d34a7d07d68389820dee9fde91a600ffc1854a3997934bb56",
+      "rgb_sha256": "971912ceabdfdc2b17f5cf7109b47ec830d6a8ce6213a6b1ac011f944f3bbff5",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 구로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            372,
+            31,
+            468,
+            125
+          ],
+          "pixel_count": 7074
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 134050,
+        "candidate_count": 1
+      },
+      "status": "INVALID_INTENT",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 구로 가",
+      "parsed_intent": null,
+      "policy_version": "attributes_match_v2",
+      "image": "semantic_sphere_right.png",
+      "fault": null,
+      "depth_sha256": "e032a5549af1760d178886480b6c64ff2ba40c60c275f274929dbca59a6216db",
+      "rgb_sha256": "4b517bb9f35b808f3cf741286d95141a43150f072c7acafb4a1b33f5f7afe70e",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [],
+      "quality": {
+        "valid_depth_pixels": 128000,
+        "candidate_count": 0
+      },
+      "status": "NO_USABLE_CANDIDATE",
+      "raw": null,
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": false,
+      "image": "open.png",
+      "fault": null,
+      "depth_sha256": "f26b01a64274b62736151f1b321877ba8ab2d81c570b2f0bbc8fd410c771c79b",
+      "rgb_sha256": "3663b7efe12f9a20c3fb55213972f49c256367d9151da01a679a66e5e7a4a0dd",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "파란 원기둥으로 가",
+      "candidates": [],
+      "quality": {
+        "valid_depth_pixels": 128000,
+        "candidate_count": 0
+      },
+      "status": "NO_USABLE_CANDIDATE",
+      "raw": null,
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": false,
+      "image": "open.png",
+      "fault": null,
+      "depth_sha256": "f26b01a64274b62736151f1b321877ba8ab2d81c570b2f0bbc8fd410c771c79b",
+      "rgb_sha256": "3663b7efe12f9a20c3fb55213972f49c256367d9151da01a679a66e5e7a4a0dd",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "파란 원기둥으로 가",
+      "candidates": [],
+      "quality": {
+        "valid_depth_pixels": 0,
+        "candidate_count": 0
+      },
+      "status": "NO_USABLE_CANDIDATE",
+      "raw": null,
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": false,
+      "image": "targets.png",
+      "fault": "all_depth_missing",
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    }
+  ],
+  "scope": "Fixed stationary diagnostic images; candidate extraction assumes known flat floor. No motor actuation."
+}

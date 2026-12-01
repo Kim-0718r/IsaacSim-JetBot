@@ -1,0 +1,105 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "nf4",
+  "geometry_sha256": "3c2404364f301b866d21cbf9f0b446bf4ff81e87a7750d32d831baa72a2086bd",
+  "result": {
+    "request": "파란 원기둥으로 가",
+    "candidates": [
+      {
+        "id": "C1",
+        "bbox_xyxy": [
+          128,
+          13,
+          278,
+          127
+        ],
+        "pixel_count": 14558
+      },
+      {
+        "id": "C2",
+        "bbox_xyxy": [
+          369,
+          13,
+          479,
+          127
+        ],
+        "pixel_count": 10318
+      }
+    ],
+    "quality": {
+      "valid_depth_pixels": 148996,
+      "candidate_count": 2
+    },
+    "status": "SELECTED",
+    "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+    "candidate_id": "C2",
+    "localization": {
+      "reference": "visible measured surface, not hidden object center",
+      "bbox_xyxy": [
+        369,
+        13,
+        479,
+        127
+      ],
+      "sample_pixel_uv": [
+        422,
+        69
+      ],
+      "surface_world_xyz_m": [
+        0.8383764483088821,
+        -0.34345087740220503,
+        0.2108087048398004
+      ],
+      "surface_robot_xy_m": [
+        0.8383289449511385,
+        -0.34351825291191207
+      ],
+      "planar_distance_m": 0.9059802481437118,
+      "bearing_deg": -22.28212434899947,
+      "nearest_visible_surface_distance_m": 0.9035945461970821,
+      "stand_off_m": 0.3,
+      "body_radius_m": 0.1116120746906031,
+      "observed_goal_clearance_m": 0.29999999999999993,
+      "goal_world_xy_m": [
+        0.4564235997911209,
+        -0.18697571613590916
+      ],
+      "goal_robot_xy_m": [
+        0.4563887002195659,
+        -0.1870123295782199
+      ],
+      "goal_yaw_world_rad": -0.3888158939866202,
+      "travel_to_goal_m": 0.4932182651751429,
+      "goal_status": "CANDIDATE_ONLY",
+      "goal_conflicts": [],
+      "path_checked": false,
+      "motion_authorized": false,
+      "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+    },
+    "motion_authorized": false,
+    "vlm_called": true,
+    "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 파란 원기둥으로 가",
+    "parsed_intent": {
+      "intent": "TARGET",
+      "color": "BLUE",
+      "shape": "CYLINDER",
+      "side": "ANY"
+    },
+    "policy_version": "attributes_match_v2",
+    "descriptions": {
+      "C1": {
+        "color": "ORANGE",
+        "shape": "BOX"
+      },
+      "C2": {
+        "color": "BLUE",
+        "shape": "CYLINDER"
+      }
+    },
+    "description_raw": {
+      "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+      "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+    },
+    "image": "targets.png"
+  }
+}

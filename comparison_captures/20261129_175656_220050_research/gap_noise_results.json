@@ -1,0 +1,3278 @@
+{
+  "source": "comparison_captures\\20261129_173013_625253",
+  "scope": "Sensitivity of previous two-component gap estimator; no threshold retuning on held-out scenes",
+  "summary": [
+    {
+      "mode": "clean",
+      "band": "near",
+      "n": 8,
+      "measurable": 8,
+      "width_error_p95_m": 2.5434977969363003e-07,
+      "max_width_error_m": 2.5971411121705756e-07,
+      "unknown": 1,
+      "false_clear": 0
+    },
+    {
+      "mode": "clean",
+      "band": "middle",
+      "n": 8,
+      "measurable": 8,
+      "width_error_p95_m": 1.7319938252768895e-07,
+      "max_width_error_m": 1.8496008824531174e-07,
+      "unknown": 1,
+      "false_clear": 0
+    },
+    {
+      "mode": "clean",
+      "band": "far",
+      "n": 8,
+      "measurable": 8,
+      "width_error_p95_m": 2.2461053704181387e-07,
+      "max_width_error_m": 2.33792805948152e-07,
+      "unknown": 1,
+      "false_clear": 0
+    },
+    {
+      "mode": "noise5mm",
+      "band": "near",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 0.008128966152492053,
+      "max_width_error_m": 0.008477051003311475,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "noise5mm",
+      "band": "middle",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 0.004303630046436621,
+      "max_width_error_m": 0.004380560618691465,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "noise5mm",
+      "band": "far",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 0.0026360098467315156,
+      "max_width_error_m": 0.0027239999062314557,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "noise20mm",
+      "band": "near",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 0.033776101942930056,
+      "max_width_error_m": 0.034764638151334515,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "noise20mm",
+      "band": "middle",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 0.017216111926323052,
+      "max_width_error_m": 0.01752366459592647,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "noise20mm",
+      "band": "far",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 0.010546388244762577,
+      "max_width_error_m": 0.010897407191154118,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "drop10",
+      "band": "near",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 2.5971411121705756e-07,
+      "max_width_error_m": 2.5971411121705756e-07,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "drop10",
+      "band": "middle",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 1.8496008824531174e-07,
+      "max_width_error_m": 1.8496008824531174e-07,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "drop10",
+      "band": "far",
+      "n": 24,
+      "measurable": 24,
+      "width_error_p95_m": 2.33792805948152e-07,
+      "max_width_error_m": 2.411273916647083e-07,
+      "unknown": 3,
+      "false_clear": 0
+    },
+    {
+      "mode": "drop50",
+      "band": "near",
+      "n": 24,
+      "measurable": 1,
+      "width_error_p95_m": 1.0056183143147823e-07,
+      "max_width_error_m": 1.0056183143147823e-07,
+      "unknown": 23,
+      "false_clear": 0
+    },
+    {
+      "mode": "drop50",
+      "band": "middle",
+      "n": 24,
+      "measurable": 14,
+      "width_error_p95_m": 1.932678999422288e-07,
+      "max_width_error_m": 2.0869669309364625e-07,
+      "unknown": 12,
+      "false_clear": 0
+    },
+    {
+      "mode": "drop50",
+      "band": "far",
+      "n": 24,
+      "measurable": 10,
+      "width_error_p95_m": 2.6379581954949494e-07,
+      "max_width_error_m": 2.69405653396948e-07,
+      "unknown": 15,
+      "false_clear": 0
+    }
+  ],
+  "results": [
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.0056183143147823e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0022168596111115657,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0020573808724886067,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002202498364226785,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.00886749437861209,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008229847843098631,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008810659837043655,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.0056183143147823e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.0056183143147823e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.0056183143147823e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.0056183143147823e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.1889944212528647e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.001049330344276414,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0010659086998150435,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.001043800382389326,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004197943273533594,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004972830295576186,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.00417562697025009,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.1889944212528647e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.1889944212528647e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.1889944212528647e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.1796818548404087e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 7.909432975239383e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.880626524623622e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0005478432208625705,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0006128559043021148,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.000500655924204188,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002191977375965354,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0024526883425114027,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0020035323608811606,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.880626524623622e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.880626524623622e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 6.144757688786306e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.880626524623622e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "body_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.31014413274189e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004246363286207255,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0035465054788662853,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.003770170230548542,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.01698620751978905,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.014186464015760097,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.015081636301666035,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.31014413274189e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.4278577604760514e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.4278577604760514e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.690870633068279e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0020194981119948663,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.001744269873283688,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002010623570701975,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008387196677012959,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.006977937404995527,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008042885643026243,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.690870633068279e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.690870633068279e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.690870633068279e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 3.7373191152934027e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 3.863616424015781e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 7.310941974036922e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0014292602343155547,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0011808393775175063,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0009674228107954264,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.005718379819282249,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004724269533754044,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0038710245283967437,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 7.310941974036922e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 7.310941974036922e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 7.310941974036922e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.2520736453192072e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "margin_too_narrow_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 6.093755733349582e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.005101248754201981,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.005608159779677324,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004943428473344363,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.020406168328675423,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.02253696006168396,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.019774697713120737,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 6.093755733349582e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 6.093755733349582e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 6.093755733349582e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 3.957974109569662e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0022907088701868417,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002272909796104672,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0024546220760895687,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.009163840970851267,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.009092544581252526,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.009819383114437807,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 3.957974109569662e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 3.957974109569662e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 3.957974109569662e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 4.663223890366552e-09,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 6.688827935974473e-09,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 9.388789551367793e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.001534541622623009,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0015180661946896656,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0013780938949546906,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.006139252345322421,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.006073217242578588,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.005512727093574921,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 9.388789551367793e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 5.6121082447901927e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 9.388789551367793e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.6092356442131148e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "below_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.3424881817325485e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.005823324880267267,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.004920656964036874,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.005834852245373862,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.024748961911930573,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.020281113738689377,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.023340703887350794,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.3424881817325485e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.3424881817325485e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.3424881817325485e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.225323032205683e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.00273020611701566,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.0026128407063789882,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.002846580078660982,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.010921998768404245,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.010452405877263371,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.011387741743630136,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.225323032205683e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.225323032205683e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.225323032205683e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.3050264072167472e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.225323032205683e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 8.98155134154699e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.0015350495293588173,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.001881635260821246,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.0014903015650630513,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.00614192145214118,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.007528004165840901,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 0.005962746591335527,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 8.98155134154699e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 8.98155134154699e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 8.98155134154699e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": 1.257727633430239e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "at_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.6143747716412804e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.005897105973359129,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.005521618160809899,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.005654560707762019,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": 0.023589611209849426,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": 0.022087752805620753,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": 0.022619206339941467,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.6143747716412804e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.6143747716412804e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.6143747716412804e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 5.889042337114958e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.0027053251601483197,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.003213656590761449,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.0030484985702628475,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": 0.010821916352753036,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": 0.012856100520082958,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": 0.012195763680864447,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 5.889042337114958e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 5.889042337114958e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 5.889042337114958e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 5.889042337114958e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 4.8982775613382046e-09,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.0020416308031620534,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.0018955268541194226,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.0017686423312349708,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.008168103738421195,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.007583780169667875,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.00707607818074113,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 4.8982775613382046e-09,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 4.8982775613382046e-09,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 4.8982775613382046e-09,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.0337441902485978e-08,
+      "false_clear": false
+    },
+    {
+      "scene": "above_limit_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 2.5971411121705756e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.008102340344314951,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.007875064239454832,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.00775306721140917,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.034764638151334515,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.03150179141409337,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.031013799246490392,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 2.5971411121705756e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 2.5971411121705756e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 2.5971411121705756e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.5060502350783267e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.004271656832733006,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.004309272378266671,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.00391575005261624,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.01708804040247147,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.01723871278347333,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.015664708398033467,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.5060502350783267e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.5830908156599932e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.5966975391856764e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.5060502350783267e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.725056745782716e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.3359125355938417e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.002347880375094924,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.002336642325070526,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.0024853992194519003,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.009393057266080973,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.009348605011272992,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 0.009942740219582857,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.3359125355938417e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.3359125355938417e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.3359125355938417e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "CLEAR",
+      "expected": "CLEAR",
+      "width_error_m": 1.3359125355938417e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "CLEAR",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.4438744972155035e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.007760347750979946,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008126369786614074,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008028827442716102,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.03173452199942545,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.032506881781624974,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.03211699947809632,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.4438744972155035e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.4438744972155035e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.4438744972155035e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.5135807190924666e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004021719187229544,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0039114533512388805,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.00376305186597925,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.016087954126752235,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.015647419951007935,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.015053924695283105,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.5135807190924666e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.5135807190924666e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.5135807190924666e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.8089034364843215e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.0869669309364625e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.075577519300431e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002641379476711947,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002198763055087871,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0020364439507519205,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.010567928847319219,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008796766075098439,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008147338057387543,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.2484873862804733e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.2601120752696602e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.075577519300431e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.4185680896904316e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_left_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.2918616504608025e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008129424334705815,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.00787005672362412,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.008477051003311475,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.033017294918105344,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.031481929091067284,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.03391000906495795,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.2918616504608025e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.2918616504608025e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.2918616504608025e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_near",
+      "distance_band": "near",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.8496008824531174e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.004380560618691465,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.003863973719752334,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.003862474378854397,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.01752366459592647,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.015457406902313842,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.015451123781747012,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.8496008824531174e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.8496008824531174e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.8496008824531174e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 1.8496008824531174e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_middle",
+      "distance_band": "middle",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "UNKNOWN",
+      "expected": "BLOCKED",
+      "width_error_m": null,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "clean",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.33792805948152e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.002605581943509072,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0027239999062314557,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "noise5mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.0018042931189388711,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.010424324830274945,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.010897407191154118,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "noise20mm",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 0.00721894912986093,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.411273916647083e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.33792805948152e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "drop10",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.33792805948152e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 11,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.69405653396948e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 29,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.33792805948152e-07,
+      "false_clear": false
+    },
+    {
+      "scene": "wide_shift_right_far",
+      "distance_band": "far",
+      "mode": "drop50",
+      "seed": 47,
+      "decision": "BLOCKED",
+      "expected": "BLOCKED",
+      "width_error_m": 2.569393559581634e-07,
+      "false_clear": false
+    }
+  ]
+}

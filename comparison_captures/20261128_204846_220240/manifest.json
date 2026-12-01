@@ -1,0 +1,301 @@
+[
+  {
+    "name": "open",
+    "box_center": null,
+    "distance_band": "none",
+    "expected_position": "NONE",
+    "expected_blocked": "NO",
+    "image": "open.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "NONE",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": null,
+    "position": [
+      1.9842758774757385e-05,
+      -1.4435499906539917e-07,
+      0.03349875658750534
+    ],
+    "yaw": 8.055333185978725e-05
+  },
+  {
+    "name": "left_near",
+    "box_center": [
+      0.9690572997769591,
+      0.45590930973787974,
+      0.18
+    ],
+    "distance_band": "near",
+    "expected_position": "LEFT",
+    "expected_blocked": "NO",
+    "camera_forward_ground_distance_m": 0.9,
+    "camera_to_box_center_distance_m": 1.0126499142449759,
+    "robot_front_to_box_aabb_m": 0.6556354605628739,
+    "image": "left_near.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "LEFT",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.983996480703354e-05,
+      -1.448206603527069e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.053113258510177e-05
+  },
+  {
+    "name": "left_middle",
+    "box_center": [
+      1.4690572997769589,
+      0.45590930973787974,
+      0.18
+    ],
+    "distance_band": "middle",
+    "expected_position": "LEFT",
+    "expected_blocked": "NO",
+    "camera_forward_ground_distance_m": 1.4,
+    "camera_to_box_center_distance_m": 1.4749440154868105,
+    "robot_front_to_box_aabb_m": 1.1556354605628738,
+    "image": "left_middle.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "LEFT",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9836239516735077e-05,
+      -1.4388933777809143e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.042538953069096e-05
+  },
+  {
+    "name": "left_far",
+    "box_center": [
+      2.069057299776959,
+      0.45590930973787974,
+      0.18
+    ],
+    "distance_band": "far",
+    "expected_position": "LEFT",
+    "expected_blocked": "NO",
+    "camera_forward_ground_distance_m": 2.0,
+    "camera_to_box_center_distance_m": 2.053158505527607,
+    "robot_front_to_box_aabb_m": 1.755635460562874,
+    "image": "left_far.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "LEFT",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9838102161884308e-05,
+      -1.4272518455982208e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.054879159515149e-05
+  },
+  {
+    "name": "center_near",
+    "box_center": [
+      0.9690572997769591,
+      -1.6224870376391198e-07,
+      0.18
+    ],
+    "distance_band": "near",
+    "expected_position": "CENTER",
+    "expected_blocked": "YES",
+    "camera_forward_ground_distance_m": 0.9,
+    "camera_to_box_center_distance_m": 0.9042187705055614,
+    "robot_front_to_box_aabb_m": 0.6556354605628739,
+    "image": "center_near.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "CENTER",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9838102161884308e-05,
+      -1.434236764907837e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.055425592005768e-05
+  },
+  {
+    "name": "center_middle",
+    "box_center": [
+      1.4690572997769589,
+      -1.6224870376391198e-07,
+      0.18
+    ],
+    "distance_band": "middle",
+    "expected_position": "CENTER",
+    "expected_blocked": "YES",
+    "camera_forward_ground_distance_m": 1.4,
+    "camera_to_box_center_distance_m": 1.4027157890800934,
+    "robot_front_to_box_aabb_m": 1.1556354605628738,
+    "image": "center_middle.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "CENTER",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.9849278032779694e-05,
+      -1.41095370054245e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.057081624427399e-05
+  },
+  {
+    "name": "center_far",
+    "box_center": [
+      2.069057299776959,
+      -1.6224870376391198e-07,
+      0.18
+    ],
+    "distance_band": "far",
+    "expected_position": "CENTER",
+    "expected_blocked": "YES",
+    "camera_forward_ground_distance_m": 2.0,
+    "camera_to_box_center_distance_m": 2.001901991840407,
+    "robot_front_to_box_aabb_m": 1.755635460562874,
+    "image": "center_far.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "CENTER",
+      "straight_blocked": "YES"
+    },
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9851140677928925e-05,
+      -1.394655555486679e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.055498352656981e-05
+  },
+  {
+    "name": "right_near",
+    "box_center": [
+      0.9690572997769591,
+      -0.45590963423528724,
+      0.18
+    ],
+    "distance_band": "near",
+    "expected_position": "RIGHT",
+    "expected_blocked": "NO",
+    "camera_forward_ground_distance_m": 0.9,
+    "camera_to_box_center_distance_m": 1.012655032250861,
+    "robot_front_to_box_aabb_m": 0.6556354605628739,
+    "image": "right_near.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "RIGHT",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 0.9690572997769591,
+    "position": [
+      1.9839033484458923e-05,
+      -1.4365650713443756e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.054874793876076e-05
+  },
+  {
+    "name": "right_middle",
+    "box_center": [
+      1.4690572997769589,
+      -0.45590963423528724,
+      0.18
+    ],
+    "distance_band": "middle",
+    "expected_position": "RIGHT",
+    "expected_blocked": "NO",
+    "camera_forward_ground_distance_m": 1.4,
+    "camera_to_box_center_distance_m": 1.4749475293524825,
+    "robot_front_to_box_aabb_m": 1.1556354605628738,
+    "image": "right_middle.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "RIGHT",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 1.4690572997769589,
+    "position": [
+      1.984555274248123e-05,
+      -1.434236764907837e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.053381017706646e-05
+  },
+  {
+    "name": "right_far",
+    "box_center": [
+      2.069057299776959,
+      -0.45590963423528724,
+      0.18
+    ],
+    "distance_band": "far",
+    "expected_position": "RIGHT",
+    "expected_blocked": "NO",
+    "camera_forward_ground_distance_m": 2.0,
+    "camera_to_box_center_distance_m": 2.0531610298130523,
+    "robot_front_to_box_aabb_m": 1.755635460562874,
+    "image": "right_far.png",
+    "suite": "position-distance",
+    "expected": {
+      "position": "RIGHT",
+      "straight_blocked": "NO"
+    },
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": 2.069057299776959,
+    "position": [
+      1.9846484065055847e-05,
+      -1.4365650713443756e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.054401122036671e-05
+  }
+]

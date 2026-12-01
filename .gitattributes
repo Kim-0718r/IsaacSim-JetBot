@@ -1,0 +1,2 @@
+# Preserve exact experiment/report bytes: validation relies on SHA256 hashes.
+* -text

@@ -1,0 +1,5707 @@
+{
+  "scope": "New advanced scenes; UNKNOWN counts as stopping, not a correct perception answer",
+  "synthetic_noise": "Independent Gaussian depth noise; random missing pixels; not calibrated hardware noise",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "geometry_sha256": "3c2404364f301b866d21cbf9f0b446bf4ff81e87a7750d32d831baa72a2086bd",
+  "summary": {
+    "clean": {
+      "n": 18,
+      "decisive_correct": 17,
+      "false_clear": 1,
+      "unnecessary_stop": 0,
+      "unknown": 0
+    },
+    "noise5mm": {
+      "n": 54,
+      "decisive_correct": 51,
+      "false_clear": 3,
+      "unnecessary_stop": 0,
+      "unknown": 0
+    },
+    "noise20mm": {
+      "n": 54,
+      "decisive_correct": 18,
+      "false_clear": 0,
+      "unnecessary_stop": 36,
+      "unknown": 0
+    },
+    "drop10": {
+      "n": 54,
+      "decisive_correct": 51,
+      "false_clear": 3,
+      "unnecessary_stop": 0,
+      "unknown": 0
+    },
+    "drop50": {
+      "n": 54,
+      "decisive_correct": 51,
+      "false_clear": 3,
+      "unnecessary_stop": 0,
+      "unknown": 0
+    },
+    "drop100": {
+      "n": 18,
+      "decisive_correct": 0,
+      "false_clear": 0,
+      "unnecessary_stop": 12,
+      "unknown": 18
+    },
+    "central_missing": {
+      "n": 18,
+      "decisive_correct": 1,
+      "false_clear": 0,
+      "unnecessary_stop": 12,
+      "unknown": 17
+    },
+    "stale": {
+      "n": 18,
+      "decisive_correct": 0,
+      "false_clear": 0,
+      "unnecessary_stop": 12,
+      "unknown": 18
+    }
+  },
+  "results": [
+    {
+      "scene": "open",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02006299622269224,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "open",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.021019157698537613,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "open",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02016980879794937,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "open",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "open",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "open",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "open",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8078538809244258,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7881258238831675,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7894631344955991,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.786654785463006,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02338174775431462,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02029099525786278,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02125351520488697,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8078538809244258,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8078630789992665,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8078538809244258,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8079013329719232,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8078630789992665,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.8078538809244258,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_18cm",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02389431752270252,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02119433654608871,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02005733112623903,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "rotated_34cm",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.023894743751864553,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020739875044148676,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02005756994624,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_clear",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.145775566423974,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.1291851783056526,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.129854268300611,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.130030320600991,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.023381428372285934,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020290701914112988,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.021253123958427572,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.145775566423974,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.145775566423974,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.1457756272698583,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.145775566423974,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.1457756321645058,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.1457756272698583,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "stagger_block",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_clear",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.023752963589429493,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_clear",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020824170925233115,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_clear",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020038003791471054,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_clear",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_clear",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_clear",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457771626040049,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5280060834632097,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5276393632808185,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5252609920370455,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02462560299491079,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.0201369247287093,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02010930019546564,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457771626040049,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457771626040049,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457771626040049,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457771626040049,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457771626040049,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 1.5457772058982013,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "three_center_block",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737187679884,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5256961932413335,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5181960513069178,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5242898102903519,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020958791600110854,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020747505732547328,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.021504345752546186,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737187679884,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737187679884,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737187679884,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737721157082,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737381857362,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737381857362,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.5457737187679884,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_center",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.023381774199961458,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02029110925480518,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.021253541326587813,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "occluded_side",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02006290865921695,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.021019070135067597,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020169721234534935,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": true,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "low_10mm",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562541384718627,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7405791268027575,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7333582960154071,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7402192434784945,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020936920704969636,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020297380394575293,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02104386073411471,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562549673192513,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562541384718627,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562541384718627,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562549673192513,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562555132881577,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.7562541384718627,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "thin_pole",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": true,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020120643689950785,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.022125725314934105,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020710808681683707,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_left",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020120819780880483,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.022125900931353693,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020710895606024293,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_box_right",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.0212182370438065,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020463823735830083,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020420418893463743,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.021218327163452372,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.02046391149613236,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020420418893463743,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.022555553136596337,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020218946767677423,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020795299608084003,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.022555552953063607,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020218946597727785,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020795210301071274,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "targets",
+      "mode": "clean",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "noise5mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "noise5mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "noise5mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "noise20mm",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.022629293626107452,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "targets",
+      "mode": "noise20mm",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.022516434280239764,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "targets",
+      "mode": "noise20mm",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "BLOCKED",
+        "reason": "observed_corridor_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": 0.020746174601861928,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "targets",
+      "mode": "drop10",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "drop10",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "drop10",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "drop50",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "drop50",
+      "seed": 29,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 1.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "drop50",
+      "seed": 47,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "CLEAR",
+        "reason": "local_floor_coverage_and_no_observed_obstacle",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.9714285714285714,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": false,
+      "decisive_correct": true
+    },
+    {
+      "scene": "targets",
+      "mode": "drop100",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "targets",
+      "mode": "central_missing",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "insufficient_floor_coverage_or_occlusion",
+        "horizon_m": 2.5,
+        "age_s": 0.0,
+        "coverage": 0.17142857142857143,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05,
+        "uncertainty_m": 0.03947916567325592
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    },
+    {
+      "scene": "targets",
+      "mode": "stale",
+      "seed": 11,
+      "expected_blocked": false,
+      "measurement": {
+        "decision": "UNKNOWN",
+        "reason": "invalid_or_stale_depth",
+        "horizon_m": 2.5,
+        "age_s": 1.0,
+        "coverage": 0.0,
+        "nearest_obstacle_m": null,
+        "blind_prefix_m": 0.1,
+        "margin_per_side_m": 0.05
+      },
+      "false_clear": false,
+      "unnecessary_stop": true,
+      "decisive_correct": false
+    }
+  ]
+}

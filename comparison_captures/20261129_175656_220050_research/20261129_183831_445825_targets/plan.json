@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "scene": "targets",
+      "request": "주황색 상자로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "targets",
+      "request": "파란 원기둥으로 가",
+      "expected_index": 1
+    },
+    {
+      "scene": "targets",
+      "request": "Go to the blue cylinder.",
+      "expected_index": 1
+    },
+    {
+      "scene": "targets",
+      "request": "보라색 구로 가",
+      "expected_index": null
+    },
+    {
+      "scene": "targets",
+      "request": "초록색 상자로 가",
+      "expected_index": null
+    },
+    {
+      "scene": "targets",
+      "request": "물체로 가",
+      "expected_index": null
+    },
+    {
+      "scene": "targets",
+      "request": "왼쪽 원기둥으로 가",
+      "expected_index": null
+    },
+    {
+      "scene": "semantic_box_left",
+      "request": "주황색 상자로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "semantic_box_right",
+      "request": "주황색 상자로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "semantic_cylinder_left",
+      "request": "주황색 원기둥로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "semantic_cylinder_right",
+      "request": "주황색 원기둥로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "semantic_sphere_left",
+      "request": "주황색 구로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "semantic_sphere_right",
+      "request": "주황색 구로 가",
+      "expected_index": 0
+    },
+    {
+      "scene": "open",
+      "request": "주황색 상자로 가",
+      "expected_index": null
+    },
+    {
+      "scene": "open",
+      "request": "파란 원기둥으로 가",
+      "expected_index": null
+    },
+    {
+      "scene": "targets",
+      "request": "파란 원기둥으로 가",
+      "expected_index": null,
+      "fault": "all_depth_missing"
+    }
+  ],
+  "surface_tolerance_m": 0.01,
+  "required_support_fraction": 0.95,
+  "stand_off_m": 0.3,
+  "stand_off_tolerance_m": 0.01
+}

@@ -1,0 +1,734 @@
+{
+  "suite": "gap",
+  "box_size_m": 0.36,
+  "box_yaw_deg": 0.0,
+  "robot_bounds_world_m": {
+    "min": [
+      -0.08946756402680309,
+      -0.06670294545536433,
+      -0.00014629134026905577
+    ],
+    "max": [
+      0.07421515043416227,
+      0.0667026209579568,
+      0.25939463219066017
+    ]
+  },
+  "robot_width_m": 0.13340556641332113,
+  "safety_margin_per_side_m": 0.05,
+  "side_box_gap_to_corridor_m": 0.1,
+  "straight_corridor_y_m": [
+    -0.11670294545536433,
+    0.1167026209579568
+  ],
+  "camera_path": "/World/Fancy_Robot/chassis/rgb_camera/jetbot_camera",
+  "camera_position_world_m": [
+    0.06905729977695904,
+    5.5217320383050635e-06,
+    0.09275560245905994
+  ],
+  "camera_forward_world": [
+    0.9415382419652251,
+    7.642937964383114e-05,
+    -0.33690611908302187
+  ],
+  "robot_yaw_rad": 8.053659691000797e-05,
+  "distance_definition": "Horizontal +X distance from camera to box center, not stopping distance",
+  "ground_truth": "Rotated box XY AABB overlaps straight +X swept robot width plus safety margin",
+  "collision_physics_tested": false,
+  "cases": [
+    {
+      "name": "body_too_narrow_near",
+      "box_center": [
+        0.9690572997769591,
+        0.22999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.22999983775129623,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.23000016224870376,
+          0.18
+        ]
+      ],
+      "gap_m": 0.1,
+      "gap_offset_m": 0,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666057
+    },
+    {
+      "name": "body_too_narrow_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.22999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.22999983775129623,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.23000016224870376,
+          0.18
+        ]
+      ],
+      "gap_m": 0.1,
+      "gap_offset_m": 0,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666057
+    },
+    {
+      "name": "body_too_narrow_far",
+      "box_center": [
+        2.069057299776959,
+        0.22999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.22999983775129623,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.23000016224870376,
+          0.18
+        ]
+      ],
+      "gap_m": 0.1,
+      "gap_offset_m": 0,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666057
+    },
+    {
+      "name": "margin_too_narrow_near",
+      "box_center": [
+        0.9690572997769591,
+        0.2699998377512962,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.2699998377512962,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.27000016224870377,
+          0.18
+        ]
+      ],
+      "gap_m": 0.18,
+      "gap_offset_m": 0,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.02670278320666057
+    },
+    {
+      "name": "margin_too_narrow_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.2699998377512962,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.2699998377512962,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.27000016224870377,
+          0.18
+        ]
+      ],
+      "gap_m": 0.18,
+      "gap_offset_m": 0,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.02670278320666057
+    },
+    {
+      "name": "margin_too_narrow_far",
+      "box_center": [
+        2.069057299776959,
+        0.2699998377512962,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.2699998377512962,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.27000016224870377,
+          0.18
+        ]
+      ],
+      "gap_m": 0.18,
+      "gap_offset_m": 0,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.02670278320666057
+    },
+    {
+      "name": "below_limit_near",
+      "box_center": [
+        0.9690572997769591,
+        0.2867026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.2867026209579568,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.28670294545536434,
+          0.18
+        ]
+      ],
+      "gap_m": 0.21340556641332115,
+      "gap_offset_m": 0,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.009999999999999995
+    },
+    {
+      "name": "below_limit_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.2867026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.2867026209579568,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.28670294545536434,
+          0.18
+        ]
+      ],
+      "gap_m": 0.21340556641332115,
+      "gap_offset_m": 0,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.009999999999999995
+    },
+    {
+      "name": "below_limit_far",
+      "box_center": [
+        2.069057299776959,
+        0.2867026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.2867026209579568,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.28670294545536434,
+          0.18
+        ]
+      ],
+      "gap_m": 0.21340556641332115,
+      "gap_offset_m": 0,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.009999999999999995
+    },
+    {
+      "name": "at_limit_near",
+      "box_center": [
+        0.9690572997769591,
+        0.2967026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.2967026209579568,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.29670294545536435,
+          0.18
+        ]
+      ],
+      "gap_m": 0.23340556641332114,
+      "gap_offset_m": 0,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "UNKNOWN",
+      "true_min_clearance_m": 0.0
+    },
+    {
+      "name": "at_limit_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.2967026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.2967026209579568,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.29670294545536435,
+          0.18
+        ]
+      ],
+      "gap_m": 0.23340556641332114,
+      "gap_offset_m": 0,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "UNKNOWN",
+      "true_min_clearance_m": 0.0
+    },
+    {
+      "name": "at_limit_far",
+      "box_center": [
+        2.069057299776959,
+        0.2967026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.2967026209579568,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.29670294545536435,
+          0.18
+        ]
+      ],
+      "gap_m": 0.23340556641332114,
+      "gap_offset_m": 0,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "UNKNOWN",
+      "true_min_clearance_m": 0.0
+    },
+    {
+      "name": "above_limit_near",
+      "box_center": [
+        0.9690572997769591,
+        0.3067026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.3067026209579568,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.3067029454553643,
+          0.18
+        ]
+      ],
+      "gap_m": 0.2534055664133211,
+      "gap_offset_m": 0,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "NO",
+      "expected_gap_decision": "CLEAR",
+      "true_min_clearance_m": 0.009999999999999995
+    },
+    {
+      "name": "above_limit_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.3067026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.3067026209579568,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.3067029454553643,
+          0.18
+        ]
+      ],
+      "gap_m": 0.2534055664133211,
+      "gap_offset_m": 0,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "NO",
+      "expected_gap_decision": "CLEAR",
+      "true_min_clearance_m": 0.009999999999999995
+    },
+    {
+      "name": "above_limit_far",
+      "box_center": [
+        2.069057299776959,
+        0.3067026209579568,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.3067026209579568,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.3067029454553643,
+          0.18
+        ]
+      ],
+      "gap_m": 0.2534055664133211,
+      "gap_offset_m": 0,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "NO",
+      "expected_gap_decision": "CLEAR",
+      "true_min_clearance_m": 0.009999999999999995
+    },
+    {
+      "name": "wide_near",
+      "box_center": [
+        0.9690572997769591,
+        0.34999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.34999983775129623,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.3500001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": 0,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "NO",
+      "expected_gap_decision": "CLEAR",
+      "true_min_clearance_m": 0.053297216793339444
+    },
+    {
+      "name": "wide_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.34999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.34999983775129623,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.3500001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": 0,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "NO",
+      "expected_gap_decision": "CLEAR",
+      "true_min_clearance_m": 0.053297216793339444
+    },
+    {
+      "name": "wide_far",
+      "box_center": [
+        2.069057299776959,
+        0.34999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.34999983775129623,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.3500001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": 0,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "NO",
+      "expected_gap_decision": "CLEAR",
+      "true_min_clearance_m": 0.053297216793339444
+    },
+    {
+      "name": "wide_shift_left_near",
+      "box_center": [
+        0.9690572997769591,
+        0.4699998377512962,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.4699998377512962,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.2300001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": 0.12,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666055
+    },
+    {
+      "name": "wide_shift_left_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.4699998377512962,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.4699998377512962,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.2300001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": 0.12,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666055
+    },
+    {
+      "name": "wide_shift_left_far",
+      "box_center": [
+        2.069057299776959,
+        0.4699998377512962,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.4699998377512962,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.2300001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": 0.12,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666055
+    },
+    {
+      "name": "wide_shift_right_near",
+      "box_center": [
+        0.9690572997769591,
+        0.22999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          0.9690572997769591,
+          0.22999983775129623,
+          0.18
+        ],
+        [
+          0.9690572997769591,
+          -0.4700001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": -0.12,
+      "distance_band": "near",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666055
+    },
+    {
+      "name": "wide_shift_right_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.22999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          1.4690572997769589,
+          0.22999983775129623,
+          0.18
+        ],
+        [
+          1.4690572997769589,
+          -0.4700001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": -0.12,
+      "distance_band": "middle",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666055
+    },
+    {
+      "name": "wide_shift_right_far",
+      "box_center": [
+        2.069057299776959,
+        0.22999983775129623,
+        0.18
+      ],
+      "box_centers": [
+        [
+          2.069057299776959,
+          0.22999983775129623,
+          0.18
+        ],
+        [
+          2.069057299776959,
+          -0.4700001622487038,
+          0.18
+        ]
+      ],
+      "gap_m": 0.34,
+      "gap_offset_m": -0.12,
+      "distance_band": "far",
+      "expected_position": "PAIR",
+      "expected_blocked": "YES",
+      "expected_gap_decision": "BLOCKED",
+      "true_min_clearance_m": -0.06670278320666055
+    }
+  ],
+  "depth_calibration": {
+    "depth_type": "distance_to_image_plane",
+    "units": "meters",
+    "height": 360,
+    "width": 640,
+    "fx": 204.25532743800255,
+    "fy": 204.25534125311466,
+    "cx": 320.0,
+    "cy": 180.0,
+    "camera_to_world_row": [
+      [
+        8.154329072996522e-05,
+        -1.0000014995529802,
+        1.3711564246133158e-06,
+        0.0
+      ],
+      [
+        0.3369070511692215,
+        2.8446621281829417e-05,
+        0.9415380297846104,
+        0.0
+      ],
+      [
+        -0.9415413422542437,
+        -7.642963130983454e-05,
+        0.33690722844459076,
+        0.0
+      ],
+      [
+        0.06905729977695904,
+        5.5217320383050635e-06,
+        0.09275560245905994,
+        1.0
+      ]
+    ],
+    "optics": {
+      "projection": "perspective"
+    }
+  },
+  "gap_test_rules": {
+    "edge_uncertainty_m": 0.005,
+    "width_tolerance_m": 0.02,
+    "min_component_pixels": 20,
+    "expected_cases": 24
+  }
+}

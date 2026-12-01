@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "name": "open",
+      "forward_displacement_m": 0.34756574034690857,
+      "min_footprint_clearance_m": null,
+      "overlap_samples": 0,
+      "forward_cycles": 30,
+      "stopped_cycles": 0,
+      "fault_cycles": 0,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": null,
+      "lease_expired_cycles": 30
+    },
+    {
+      "name": "stale_depth",
+      "forward_displacement_m": 0.059599798172712326,
+      "min_footprint_clearance_m": null,
+      "overlap_samples": 0,
+      "forward_cycles": 5,
+      "stopped_cycles": 25,
+      "fault_cycles": 25,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": 2.982505264981228e-08,
+      "lease_expired_cycles": 5
+    },
+    {
+      "name": "low_surface",
+      "forward_displacement_m": 0.10568463802337646,
+      "min_footprint_clearance_m": 0.4443576526725109,
+      "overlap_samples": 0,
+      "forward_cycles": 9,
+      "stopped_cycles": 21,
+      "fault_cycles": 0,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": null,
+      "lease_expired_cycles": 9
+    }
+  ],
+  "limitations": [
+    "conservative geometric footprint overlap, not contact-event sensor",
+    "near 10cm blind region remains",
+    "receipt-age watchdog cannot detect a sensor repeatedly returning old frames without a capture timestamp",
+    "six short trials do not validate autonomous navigation"
+  ]
+}

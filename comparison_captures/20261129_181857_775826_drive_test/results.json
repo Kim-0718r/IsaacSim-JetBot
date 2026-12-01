@@ -1,0 +1,114 @@
+{
+  "complete": true,
+  "passed": false,
+  "results": [
+    {
+      "name": "open",
+      "outcome": "GOAL_REACHED",
+      "expected": "GOAL_REACHED",
+      "passed": false,
+      "start": [
+        1.983344554901123e-05,
+        -1.4202669262886047e-07,
+        0.033498771488666534
+      ],
+      "end": [
+        0.3118283748626709,
+        0.0006926294881850481,
+        0.03349946811795235
+      ],
+      "forward_m": 0.3118085265159607,
+      "max_lateral_error_m": 0.0006676792982034385,
+      "max_yaw_error_deg": 0.1714421493997014,
+      "min_footprint_clearance_m": null,
+      "overlap_samples": 0,
+      "wide_gate_fully_cleared": null,
+      "final_actual_wheel_rad_s": [
+        0.05318652093410492,
+        0.059068966656923294
+      ],
+      "cycles": 23
+    },
+    {
+      "name": "wide_gate",
+      "outcome": "GOAL_REACHED",
+      "expected": "GOAL_REACHED",
+      "passed": false,
+      "start": [
+        1.983344554901123e-05,
+        -1.4202669262886047e-07,
+        0.033498771488666534
+      ],
+      "end": [
+        1.0532019138336182,
+        0.000992650631815195,
+        0.03349872678518295
+      ],
+      "forward_m": 1.0531821250915527,
+      "max_lateral_error_m": 0.0009091738029383123,
+      "max_yaw_error_deg": 0.1714421493997014,
+      "min_footprint_clearance_m": 0.10230982411163728,
+      "overlap_samples": 0,
+      "wide_gate_fully_cleared": true,
+      "final_actual_wheel_rad_s": [
+        0.05339967831969261,
+        0.05934539809823036
+      ],
+      "cycles": 77
+    },
+    {
+      "name": "narrow_gate",
+      "outcome": "OBSTACLE_STOP",
+      "expected": "OBSTACLE_STOP",
+      "passed": false,
+      "start": [
+        1.983344554901123e-05,
+        -1.4202669262886047e-07,
+        0.033498771488666534
+      ],
+      "end": [
+        0.028172986581921577,
+        3.657164052128792e-05,
+        0.033498868346214294
+      ],
+      "forward_m": 0.028153153136372566,
+      "max_lateral_error_m": 3.446282062213868e-05,
+      "max_yaw_error_deg": 0.10689304738763275,
+      "min_footprint_clearance_m": 0.4381102860561141,
+      "overlap_samples": 0,
+      "wide_gate_fully_cleared": null,
+      "final_actual_wheel_rad_s": [
+        0.05332934111356735,
+        0.059152256697416306
+      ],
+      "cycles": 6
+    },
+    {
+      "name": "front_stop",
+      "outcome": "OBSTACLE_STOP",
+      "expected": "OBSTACLE_STOP",
+      "passed": false,
+      "start": [
+        1.983344554901123e-05,
+        -1.4202669262886047e-07,
+        0.033498771488666534
+      ],
+      "end": [
+        0.028172986581921577,
+        3.657164052128792e-05,
+        0.033498868346214294
+      ],
+      "forward_m": 0.028153153136372566,
+      "max_lateral_error_m": 3.446282062213868e-05,
+      "max_yaw_error_deg": 0.10689304738763275,
+      "min_footprint_clearance_m": 0.43748073281137273,
+      "overlap_samples": 0,
+      "wide_gate_fully_cleared": null,
+      "final_actual_wheel_rad_s": [
+        0.05332934111356735,
+        0.059152256697416306
+      ],
+      "cycles": 6
+    }
+  ]
+}

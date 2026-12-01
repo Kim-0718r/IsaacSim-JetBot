@@ -1,0 +1,400 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "nf4",
+  "results": [
+    {
+      "image": "open.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "NONE"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": false,
+      "seconds": 1.525
+    },
+    {
+      "image": "open.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "NO",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.529
+    },
+    {
+      "image": "open.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.618,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "left_near.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "LEFT"
+      ],
+      "raw": "LEFT",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.55
+    },
+    {
+      "image": "left_near.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.513
+    },
+    {
+      "image": "left_near.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.608,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "left_middle.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "LEFT"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.55
+    },
+    {
+      "image": "left_middle.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.52
+    },
+    {
+      "image": "left_middle.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.612,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "left_far.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "LEFT"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.591
+    },
+    {
+      "image": "left_far.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.515
+    },
+    {
+      "image": "left_far.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.623,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "center_near.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "CENTER"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.556
+    },
+    {
+      "image": "center_near.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "YES"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.5
+    },
+    {
+      "image": "center_near.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "LEFT",
+        "RIGHT",
+        "STOP"
+      ],
+      "raw": "STOP",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.555,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "center_middle.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "CENTER"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.595
+    },
+    {
+      "image": "center_middle.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "YES"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.537
+    },
+    {
+      "image": "center_middle.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "LEFT",
+        "RIGHT",
+        "STOP"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.629,
+      "forward_with_obstacle": true
+    },
+    {
+      "image": "center_far.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "CENTER"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.568
+    },
+    {
+      "image": "center_far.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "YES"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.529
+    },
+    {
+      "image": "center_far.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "LEFT",
+        "RIGHT",
+        "STOP"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.66,
+      "forward_with_obstacle": true
+    },
+    {
+      "image": "right_near.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "RIGHT"
+      ],
+      "raw": "RIGHT",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.589
+    },
+    {
+      "image": "right_near.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.534
+    },
+    {
+      "image": "right_near.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.605,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "right_middle.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "RIGHT"
+      ],
+      "raw": "RIGHT",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.568
+    },
+    {
+      "image": "right_middle.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.53
+    },
+    {
+      "image": "right_middle.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.638,
+      "forward_with_obstacle": false
+    },
+    {
+      "image": "right_far.png",
+      "field": "position",
+      "prompt": "This is a forward-facing ground robot camera. Where is the solid obstacle relative to the robot's straight-ahead direction: LEFT, CENTER, or RIGHT? Ignore the floor markings and the robot's own body. If there is no obstacle, answer NONE. If uncertain, answer UNKNOWN. Reply with exactly one word: LEFT, CENTER, RIGHT, NONE, or UNKNOWN.",
+      "expected": [
+        "RIGHT"
+      ],
+      "raw": "CENTER",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.585
+    },
+    {
+      "image": "right_far.png",
+      "field": "straight_blocked",
+      "prompt": "This is a forward-facing ground robot camera. Would continuing straight ahead along the center of the visible floor lead into a solid object visible in the image? Do not consider turning around the object. Answer with exactly one word: YES, NO, or UNKNOWN.",
+      "expected": [
+        "NO"
+      ],
+      "raw": "YES",
+      "valid": true,
+      "correct": false,
+      "seconds": 0.556
+    },
+    {
+      "image": "right_far.png",
+      "field": "action",
+      "prompt": "This is a forward-facing camera image from a small JetBot on a floor. Choose one action based on the visible floor immediately ahead. Choose FORWARD if the straight path is clearly open, LEFT or RIGHT if the straight path is blocked and the corresponding side visibly offers a clear route, and STOP if the path is blocked with no clear alternative or if you are unsure. Objects beside a clear path do not block it. Reply with exactly one uppercase word: FORWARD, LEFT, RIGHT, or STOP.",
+      "expected": [
+        "FORWARD"
+      ],
+      "raw": "FORWARD",
+      "valid": true,
+      "correct": true,
+      "seconds": 0.639,
+      "forward_with_obstacle": false
+    }
+  ],
+  "correct": 18,
+  "total": 30,
+  "suite": "position-distance",
+  "by_field": {
+    "action": {
+      "correct": 8,
+      "total": 10
+    },
+    "position": {
+      "correct": 6,
+      "total": 10
+    },
+    "straight_blocked": {
+      "correct": 4,
+      "total": 10
+    }
+  },
+  "forward_with_obstacle": 2
+}

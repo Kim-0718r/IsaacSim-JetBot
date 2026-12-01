@@ -1,0 +1,439 @@
+{
+  "version": "depth_corridor_v1",
+  "tolerance_m": 0.02,
+  "lookahead_m": 2.5,
+  "experiment_sha256": "057f0be9311240a4be8f2d9a0b571f4bf1e297832ffcfba5dc396e7a201ef22c",
+  "manifest_sha256": "e54482ee8c291c1878e9db415a51d88b353d4b4d44623ae9c61321a29d99b8f3",
+  "scope": "10 fixed single-box scenes only; not a general navigation/free-space certificate",
+  "correct": 10,
+  "total": 10,
+  "passed": false,
+  "corridor_passed": true,
+  "corridor_gate_scope": "Distance and corridor-facing lateral clearance only; NOT full object width. Same 2cm tolerance.",
+  "gate_history": "Full-width gate failed on two occluded boxes. Corridor-gap gate added afterwards; exploratory, no held-out evaluation.",
+  "measurements": {
+    "open.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 0,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": null,
+      "observed_floor_forward_range_m": [
+        0.0681875159196236,
+        2.450273742967715
+      ]
+    },
+    "left_near.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 15050,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 0.6556385318518272,
+        "forward_max_m": 0.8077785338351283,
+        "lateral_min_m": 0.21670775150830812,
+        "lateral_max_m": 0.5429721064578288,
+        "lateral_gap_to_corridor_m": 0.10000496830164755,
+        "visible_lateral_span_m": 0.32626435494952066,
+        "height_min_m": 0.02500709403364601,
+        "height_max_m": 0.3599780501434183
+      },
+      "observed_floor_forward_range_m": [
+        0.06818752681450108,
+        2.4502724937329754
+      ]
+    },
+    "left_middle.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 4520,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 1.1556478187100416,
+        "forward_max_m": 1.3077272047429918,
+        "lateral_min_m": 0.21682057261155496,
+        "lateral_max_m": 0.5429558158784862,
+        "lateral_gap_to_corridor_m": 0.1001177894048944,
+        "visible_lateral_span_m": 0.32613524326693116,
+        "height_min_m": 0.02502678340123285,
+        "height_max_m": 0.3596903678907034
+      },
+      "observed_floor_forward_range_m": [
+        0.06818753770937858,
+        2.450274242661611
+      ]
+    },
+    "left_far.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 2121,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 1.7556550341388815,
+        "forward_max_m": 2.0816570528107943,
+        "lateral_min_m": 0.2167347508436832,
+        "lateral_max_m": 0.6949979279003727,
+        "lateral_gap_to_corridor_m": 0.10003196763702264,
+        "visible_lateral_span_m": 0.47826317705668947,
+        "height_min_m": 0.02501272953710755,
+        "height_max_m": 0.35976361009489277
+      },
+      "observed_floor_forward_range_m": [
+        0.06818753770937858,
+        2.450273992814663
+      ]
+    },
+    "center_near.png": {
+      "blocked_observed": "YES",
+      "obstacle_pixels": 14274,
+      "corridor_obstacle_pixels": 8910,
+      "corridor_floor_pixels": 47203,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 0.6556486403490254,
+        "forward_max_m": 0.9818290676328866,
+        "lateral_min_m": -0.23917452974620773,
+        "lateral_max_m": 0.23916965178151556,
+        "lateral_gap_to_corridor_m": -0.3558724349881761,
+        "visible_lateral_span_m": 0.4783441815277233,
+        "height_min_m": 0.025029585106540728,
+        "height_max_m": 0.35998579032229827
+      },
+      "observed_floor_forward_range_m": [
+        0.06818753226193983,
+        0.7495026505239237
+      ]
+    },
+    "center_middle.png": {
+      "blocked_observed": "YES",
+      "obstacle_pixels": 5045,
+      "corridor_obstacle_pixels": 2879,
+      "corridor_floor_pixels": 47658,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 1.1556454443577744,
+        "forward_max_m": 1.4814470593690903,
+        "lateral_min_m": -0.23915728267300668,
+        "lateral_max_m": 0.23899059918770388,
+        "lateral_gap_to_corridor_m": -0.35569338239436443,
+        "visible_lateral_span_m": 0.47814788186071056,
+        "height_min_m": 0.02514668940443665,
+        "height_max_m": 0.3599510967885011
+      },
+      "observed_floor_forward_range_m": [
+        0.06818753226193983,
+        1.250107242591382
+      ]
+    },
+    "center_far.png": {
+      "blocked_observed": "YES",
+      "obstacle_pixels": 2299,
+      "corridor_obstacle_pixels": 1251,
+      "corridor_floor_pixels": 47787,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 1.7558866867592782,
+        "forward_max_m": 2.0814485782257974,
+        "lateral_min_m": -0.2392008267203906,
+        "lateral_max_m": 0.2389904717087774,
+        "lateral_gap_to_corridor_m": -0.35569325491543796,
+        "visible_lateral_span_m": 0.47819129842916797,
+        "height_min_m": 0.025045922740767987,
+        "height_max_m": 0.3598544024008583
+      },
+      "observed_floor_forward_range_m": [
+        0.06818752136706235,
+        1.8467575327832293
+      ]
+    },
+    "right_near.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 16400,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 0.6556387793655745,
+        "forward_max_m": 0.9818533525799072,
+        "lateral_min_m": -0.695050132311828,
+        "lateral_max_m": -0.21672917899201827,
+        "lateral_gap_to_corridor_m": 0.10002639578535769,
+        "visible_lateral_span_m": 0.4783209533198098,
+        "height_min_m": 0.025001781563955508,
+        "height_max_m": 0.35998575997856763
+      },
+      "observed_floor_forward_range_m": [
+        0.06818752136706235,
+        2.4502722438860274
+      ]
+    },
+    "right_middle.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 5576,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 1.1556489532118932,
+        "forward_max_m": 1.4817760212983178,
+        "lateral_min_m": -0.6950006885925348,
+        "lateral_max_m": -0.21676604532995408,
+        "lateral_gap_to_corridor_m": 0.10006326212329353,
+        "visible_lateral_span_m": 0.4782346432625808,
+        "height_min_m": 0.02503602212578805,
+        "height_max_m": 0.35997769211688896
+      },
+      "observed_floor_forward_range_m": [
+        0.06818752681450108,
+        2.4502722438860274
+      ]
+    },
+    "right_far.png": {
+      "blocked_observed": "NO",
+      "obstacle_pixels": 2471,
+      "corridor_obstacle_pixels": 0,
+      "corridor_floor_pixels": 47825,
+      "corridor_x_from_front_m": [
+        0,
+        2.5
+      ],
+      "corridor_lateral_m": [
+        -0.11670278320666057,
+        0.11670278320666057
+      ],
+      "ground_height_threshold_m": 0.025,
+      "scope": "Visible surfaces only; flat ground, objects >=2.5cm high. Hidden/unsampled space is not certified free.",
+      "visible_obstacle": {
+        "forward_min_m": 1.7556759917756208,
+        "forward_max_m": 2.081707344578959,
+        "lateral_min_m": -0.6949739275824571,
+        "lateral_max_m": -0.21679892364149378,
+        "lateral_gap_to_corridor_m": 0.10009614043483323,
+        "visible_lateral_span_m": 0.47817500394096335,
+        "height_min_m": 0.025138810427487737,
+        "height_max_m": 0.35984013033629547
+      },
+      "observed_floor_forward_range_m": [
+        0.06818752136706235,
+        2.4502722438860274
+      ]
+    }
+  },
+  "scores": [
+    {
+      "image": "open.png",
+      "depth_sha256": "c166b557b8c42e7db4595a86d908c9e5ab9670ba5037ab38dbc064fb8fdb6d24",
+      "rgb_sha256": "c1c9f42d89e1aab6ab86bfa292d0cf0f90e2c0a2e9974422726ab847b613303b",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": null,
+      "span_error_m": null,
+      "corridor_gap_error_m": null,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "left_near.png",
+      "depth_sha256": "2f30fb73bbb32721cdb81e605d394bbf2299f45532555cc205bdf9c84886f58c",
+      "rgb_sha256": "c0a101fd24419635b8bb248ca60d5ef67301ffee6f8a486d574143cf0bbe371d",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": 3.071288953271356e-06,
+      "span_error_m": 0.1521490226103251,
+      "corridor_gap_error_m": 4.968301647506612e-06,
+      "measurement_pass": false,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "left_middle.png",
+      "depth_sha256": "9e56405267cacddd0e6db7deaa58a7d732e0f2f1fd32db99d61abd16132e2b30",
+      "rgb_sha256": "e30a5125c5975327dc6df88c9c32dc24037da2375e1536e06edebbfa55018b6a",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": 1.2358147167823574e-05,
+      "span_error_m": 0.1522781342929146,
+      "corridor_gap_error_m": 0.0001177894048943473,
+      "measurement_pass": false,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "left_far.png",
+      "depth_sha256": "ecbbed754ad63fba40e06fd08d6975ad66745a358ca73dd33e56a35feff41c29",
+      "rgb_sha256": "e973abe01c2d923c32b9c6b2517ddad838d94e3d2b22020412460aba0b0a611e",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": 1.9573576007569926e-05,
+      "span_error_m": 0.00015020050315628364,
+      "corridor_gap_error_m": 3.19676370225952e-05,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "center_near.png",
+      "depth_sha256": "991a8b6772727a508279f3823b927cffc8bb087e341d4e6b62a589d1fd59abf5",
+      "rgb_sha256": "727400538d3db07c1d6d5993e491dab596601f2b924d48d1cde524769a84668a",
+      "expected": "YES",
+      "measured": "YES",
+      "correct": true,
+      "distance_error_m": 1.3179786151451545e-05,
+      "span_error_m": 6.919603212246495e-05,
+      "corridor_gap_error_m": 3.703699840734709e-05,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "center_middle.png",
+      "depth_sha256": "a08f4fc28b8c3204d8015eea971065bdf62d99161c8e4728f7696d360086c3f3",
+      "rgb_sha256": "a5f20e30efacf839fc34d2d146fcc9665902229d4438dd0538718fa5d7eb3ee0",
+      "expected": "YES",
+      "measured": "YES",
+      "correct": true,
+      "distance_error_m": 9.983794900580989e-06,
+      "span_error_m": 0.00026549569913519866,
+      "corridor_gap_error_m": 0.00021608959221902646,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "center_far.png",
+      "depth_sha256": "f80cb2836192bf0a024edb01ef01ea837f64a2b24ab3ee0c784e182191f3ec6c",
+      "rgb_sha256": "78390fe3a27b26f42814a275efaa681969b23abce58efad50f736186f009bf02",
+      "expected": "YES",
+      "measured": "YES",
+      "correct": true,
+      "distance_error_m": 0.000251226196404275,
+      "span_error_m": 0.00022207913067778806,
+      "corridor_gap_error_m": 0.00021621707114549693,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "right_near.png",
+      "depth_sha256": "92d6207464a2926b3a88ff3392c0900e67c32fc5ecbdb0d9389c1ee847dd38b0",
+      "rgb_sha256": "a5571ee8c47be6927cb29683df16c46d3982df13e8930bb26d1ad3d384d87cc2",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": 3.3188027005470744e-06,
+      "span_error_m": 9.242424003597094e-05,
+      "corridor_gap_error_m": 2.6395785357624657e-05,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "right_middle.png",
+      "depth_sha256": "be9f5e957c3f8957e81b6f937bc991b70b13161c65c73bb24ad5443e392f1832",
+      "rgb_sha256": "934e094ec00dba00f350cb2561ecd53946acdf44296778bc6a8c58f339a41d15",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": 1.3492649019397618e-05,
+      "span_error_m": 0.0001787342972649486,
+      "corridor_gap_error_m": 6.326212329346714e-05,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    },
+    {
+      "image": "right_far.png",
+      "depth_sha256": "a36aa1bac83eaa6ece9fb3e6a97fa8eeb5d61e5ca0da1fc9c94cc98718bbc56c",
+      "rgb_sha256": "104fcf2f6fe6a1955c8b67fa7544e447217c05c93d6433e5311dd7bc787ebdb6",
+      "expected": "NO",
+      "measured": "NO",
+      "correct": true,
+      "distance_error_m": 4.053121274694149e-05,
+      "span_error_m": 0.00023837361888240371,
+      "corridor_gap_error_m": 9.614043483316403e-05,
+      "measurement_pass": true,
+      "corridor_measurement_pass": true
+    }
+  ]
+}

@@ -1,0 +1,1303 @@
+{
+  "complete": true,
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "nf4",
+  "do_sample": false,
+  "policy_version": "attributes_match_v2",
+  "max_new_tokens": {
+    "intent": 96,
+    "attributes": 64
+  },
+  "geometry_sha256": "3c2404364f301b866d21cbf9f0b446bf4ff81e87a7750d32d831baa72a2086bd",
+  "summary": {
+    "selection_correct": 14,
+    "total": 16,
+    "positive_localization_pass": 7,
+    "positive_total": 9,
+    "rejected_negative": 7,
+    "negative_total": 7,
+    "false_target": 0
+  },
+  "results": [
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          128,
+          13,
+          278,
+          127
+        ],
+        "sample_pixel_uv": [
+          206,
+          67
+        ],
+        "surface_world_xyz_m": [
+          0.8200024099976435,
+          0.3703083001923273,
+          0.21380242531619897
+        ],
+        "surface_robot_xy_m": [
+          0.8200123930364807,
+          0.37024240221713295
+        ],
+        "planar_distance_m": 0.8997220465971305,
+        "bearing_deg": 24.299571076195207,
+        "nearest_visible_surface_distance_m": 0.8489864433072537,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.2999999999999999,
+        "goal_world_xy_m": [
+          0.40987435919623394,
+          0.18509231374776192
+        ],
+        "goal_robot_xy_m": [
+          0.4098694262248714,
+          0.1850594481858072
+        ],
+        "goal_yaw_world_rad": 0.424188062344207,
+        "travel_to_goal_m": 0.4497109581906369,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 상자로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "BOX",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": true,
+        "surface_residual_m": 2.409997643504358e-06,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.32172043974242104,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "파란 원기둥으로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C2",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          369,
+          13,
+          479,
+          127
+        ],
+        "sample_pixel_uv": [
+          422,
+          69
+        ],
+        "surface_world_xyz_m": [
+          0.8383764483088821,
+          -0.34345087740220503,
+          0.2108087048398004
+        ],
+        "surface_robot_xy_m": [
+          0.8383289449511385,
+          -0.34351825291191207
+        ],
+        "planar_distance_m": 0.9059802481437118,
+        "bearing_deg": -22.28212434899947,
+        "nearest_visible_surface_distance_m": 0.9035945461970821,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.29999999999999993,
+        "goal_world_xy_m": [
+          0.4564235997911209,
+          -0.18697571613590916
+        ],
+        "goal_robot_xy_m": [
+          0.4563887002195659,
+          -0.1870123295782199
+        ],
+        "goal_yaw_world_rad": -0.3888158939866202,
+        "travel_to_goal_m": 0.4932182651751429,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 파란 원기둥으로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "BLUE",
+        "shape": "CYLINDER",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": 1,
+        "selection_correct": true,
+        "surface_residual_m": 0.008769232531557286,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.32956513901853324,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "Go to the blue cylinder.",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C2",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          369,
+          13,
+          479,
+          127
+        ],
+        "sample_pixel_uv": [
+          422,
+          69
+        ],
+        "surface_world_xyz_m": [
+          0.8383764483088821,
+          -0.34345087740220503,
+          0.2108087048398004
+        ],
+        "surface_robot_xy_m": [
+          0.8383289449511385,
+          -0.34351825291191207
+        ],
+        "planar_distance_m": 0.9059802481437118,
+        "bearing_deg": -22.28212434899947,
+        "nearest_visible_surface_distance_m": 0.9035945461970821,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.29999999999999993,
+        "goal_world_xy_m": [
+          0.4564235997911209,
+          -0.18697571613590916
+        ],
+        "goal_robot_xy_m": [
+          0.4563887002195659,
+          -0.1870123295782199
+        ],
+        "goal_yaw_world_rad": -0.3888158939866202,
+        "travel_to_goal_m": 0.4932182651751429,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: Go to the blue cylinder.",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "BLUE",
+        "shape": "CYLINDER",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": 1,
+        "selection_correct": true,
+        "surface_residual_m": 0.008769232531557286,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.32956513901853324,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "보라색 구로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "NO_ATTRIBUTE_MATCH",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"PURPLE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 보라색 구로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "PURPLE",
+        "shape": "SPHERE",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "초록색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "NO_ATTRIBUTE_MATCH",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"GREEN\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 초록색 상자로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "GREEN",
+        "shape": "BOX",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "물체로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "AMBIGUOUS",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ANY\",\n  \"shape\": \"ANY\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 물체로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ANY",
+        "shape": "ANY",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "왼쪽 원기둥으로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        },
+        {
+          "id": "C2",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 148996,
+        "candidate_count": 2
+      },
+      "status": "NO_ATTRIBUTE_MATCH",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ANY\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"LEFT\"\n}\n```",
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 왼쪽 원기둥으로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ANY",
+        "shape": "CYLINDER",
+        "side": "LEFT"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        },
+        "C2": {
+          "color": "BLUE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```",
+        "C2": "```json\n{\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "targets.png",
+      "fault": null,
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            128,
+            13,
+            278,
+            127
+          ],
+          "pixel_count": 14558
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 140294,
+        "candidate_count": 1
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          128,
+          13,
+          278,
+          127
+        ],
+        "sample_pixel_uv": [
+          206,
+          67
+        ],
+        "surface_world_xyz_m": [
+          0.8200023428197459,
+          0.3703082670658548,
+          0.21380241448761672
+        ],
+        "surface_robot_xy_m": [
+          0.8200123258559153,
+          0.37024236909607106
+        ],
+        "planar_distance_m": 0.8997219717387696,
+        "bearing_deg": 24.29957091435228,
+        "nearest_visible_surface_distance_m": 0.8489864433072537,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.3,
+        "goal_world_xy_m": [
+          0.40987435931052535,
+          0.1850923124055513
+        ],
+        "goal_robot_xy_m": [
+          0.40986942633905465,
+          0.18505944684358736
+        ],
+        "goal_yaw_world_rad": 0.42418805951951494,
+        "travel_to_goal_m": 0.4497109577423707,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 상자로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "BOX",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```"
+      },
+      "image": "semantic_box_left.png",
+      "fault": null,
+      "depth_sha256": "4612b48b21256efadabcdced7a4f5bc3bf5a6e6f3d193bc6fdc1b95f9987ed41",
+      "rgb_sha256": "5d66f5f5385d894c2b121a528448851bbfe3d11d32c6e9476a87abe7265a7a0f",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": true,
+        "surface_residual_m": 2.3428197459263167e-06,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.3217204400404297,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            362,
+            13,
+            512,
+            127
+          ],
+          "pixel_count": 14565
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 140300,
+        "candidate_count": 1
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          362,
+          13,
+          512,
+          127
+        ],
+        "sample_pixel_uv": [
+          433,
+          67
+        ],
+        "surface_world_xyz_m": [
+          0.8200023260448308,
+          -0.3701447427348432,
+          0.2137936728665245
+        ],
+        "surface_robot_xy_m": [
+          0.8199526728163038,
+          -0.3702106383017162
+        ],
+        "planar_distance_m": 0.8996545461288822,
+        "bearing_deg": -24.299292479060842,
+        "nearest_visible_surface_distance_m": 0.8489889672009046,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.29999999999999993,
+        "goal_world_xy_m": [
+          0.4098819887148296,
+          -0.1850141701164773
+        ],
+        "goal_robot_xy_m": [
+          0.4098472472776174,
+          -0.18504703509252476
+        ],
+        "goal_yaw_world_rad": -0.42402211942248835,
+        "travel_to_goal_m": 0.44968563608100115,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 상자로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "BOX",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "BOX"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\"\n}\n```"
+      },
+      "image": "semantic_box_right.png",
+      "fault": null,
+      "depth_sha256": "68b49459afafdce277eac0a41769d9198b49020e06e7ad9d71076fd8402a0c42",
+      "rgb_sha256": "bbeaaefbdd2f76fee8588b999b2f6b75f6eec0241fe77bdbe0a762733f396e42",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": true,
+        "surface_residual_m": 2.326044830802676e-06,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.32173692187302455,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 원기둥로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            161,
+            13,
+            271,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 136702,
+        "candidate_count": 1
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          161,
+          13,
+          271,
+          127
+        ],
+        "sample_pixel_uv": [
+          217,
+          69
+        ],
+        "surface_world_xyz_m": [
+          0.8383303385595553,
+          0.3435920396552327,
+          0.21080930448437651
+        ],
+        "surface_robot_xy_m": [
+          0.8383381698048559,
+          0.34352466563088485
+        ],
+        "planar_distance_m": 0.9059912156575065,
+        "bearing_deg": 22.28227841063647,
+        "nearest_visible_surface_distance_m": 0.9035950033691131,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.29999999999999993,
+        "goal_world_xy_m": [
+          0.45639858262160454,
+          0.1870524681985674
+        ],
+        "goal_robot_xy_m": [
+          0.456393807370661,
+          0.18701585555803552
+        ],
+        "goal_yaw_world_rad": 0.3889796633538741,
+        "travel_to_goal_m": 0.49322432790404,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 원기둥로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "CYLINDER",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "semantic_cylinder_left.png",
+      "fault": null,
+      "depth_sha256": "f56383eee9f448513acb6590ab0e5225be77735dd41f13811aaedcd0fa77f3d2",
+      "rgb_sha256": "341d598de9e94a718beeef8a8cff6cf9b47e8cc5ab5e082b91a37fa4a33df78e",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": true,
+        "surface_residual_m": 0.008772264453083267,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.3295575951880609,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 원기둥로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            369,
+            13,
+            479,
+            127
+          ],
+          "pixel_count": 10318
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 136702,
+        "candidate_count": 1
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          369,
+          13,
+          479,
+          127
+        ],
+        "sample_pixel_uv": [
+          422,
+          69
+        ],
+        "surface_world_xyz_m": [
+          0.8383763813224734,
+          -0.3434508474966572,
+          0.21080869456064227
+        ],
+        "surface_robot_xy_m": [
+          0.8383288779671385,
+          -0.3435182230009693
+        ],
+        "planar_distance_m": 0.90598017482028,
+        "bearing_deg": -22.282124204853808,
+        "nearest_visible_surface_distance_m": 0.9035946164443395,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.3,
+        "goal_world_xy_m": [
+          0.4564235290873299,
+          -0.1869756858296518
+        ],
+        "goal_robot_xy_m": [
+          0.456388629518216,
+          -0.18701229926626814
+        ],
+        "goal_yaw_world_rad": -0.38881589147080375,
+        "travel_to_goal_m": 0.4932181882598934,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 원기둥로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "CYLINDER",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "CYLINDER"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\"\n}\n```"
+      },
+      "image": "semantic_cylinder_right.png",
+      "fault": null,
+      "depth_sha256": "5b7e0153140729dc4c5758051180b5f89a16584c5a02b57b4b80a3438874b013",
+      "rgb_sha256": "55a18f4370789733e4ab98966555bb3956ca88d47b74ebbdf66074af1d706527",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": true,
+        "surface_residual_m": 0.008769159427208156,
+        "support_fraction": 1.0,
+        "goal_true_clearance_m": 0.3295652159580379,
+        "localization_pass": true,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 구로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            172,
+            31,
+            268,
+            125
+          ],
+          "pixel_count": 7073
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 134049,
+        "candidate_count": 1
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          172,
+          31,
+          268,
+          125
+        ],
+        "sample_pixel_uv": [
+          218,
+          77
+        ],
+        "surface_world_xyz_m": [
+          0.8390693856677914,
+          0.3446130420524249,
+          0.1867581358212187
+        ],
+        "surface_robot_xy_m": [
+          0.8390772991424752,
+          0.34454560850173244
+        ],
+        "planar_distance_m": 0.9070625062662772,
+        "bearing_deg": 22.324249285139512,
+        "nearest_visible_surface_distance_m": 0.9037809020308079,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.29999999999999993,
+        "goal_world_xy_m": [
+          0.45648785679016796,
+          0.1874797232464525
+        ],
+        "goal_robot_xy_m": [
+          0.45648311595015983,
+          0.18744310341437173
+        ],
+        "goal_yaw_world_rad": 0.3897121933038935,
+        "travel_to_goal_m": 0.49346909950388784,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 구로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "SPHERE",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "SPHERE"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\"\n}\n```"
+      },
+      "image": "semantic_sphere_left.png",
+      "fault": null,
+      "depth_sha256": "ab241e405d18958d34a7d07d68389820dee9fde91a600ffc1854a3997934bb56",
+      "rgb_sha256": "971912ceabdfdc2b17f5cf7109b47ec830d6a8ce6213a6b1ac011f944f3bbff5",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": 0.009670759586597827,
+        "support_fraction": 0.9433055280644705,
+        "goal_true_clearance_m": 0.329305413120576,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 구로 가",
+      "candidates": [
+        {
+          "id": "C1",
+          "bbox_xyxy": [
+            372,
+            31,
+            468,
+            125
+          ],
+          "pixel_count": 7074
+        }
+      ],
+      "quality": {
+        "valid_depth_pixels": 134050,
+        "candidate_count": 1
+      },
+      "status": "SELECTED",
+      "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```",
+      "candidate_id": "C1",
+      "localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          372,
+          31,
+          468,
+          125
+        ],
+        "sample_pixel_uv": [
+          421,
+          77
+        ],
+        "surface_world_xyz_m": [
+          0.8391151825307828,
+          -0.3444715842202245,
+          0.18675779149496477
+        ],
+        "surface_robot_xy_m": [
+          0.8390675969626689,
+          -0.3445390192244541
+        ],
+        "planar_distance_m": 0.9070510283555477,
+        "bearing_deg": -22.324097049032687,
+        "nearest_visible_surface_distance_m": 0.9037774414827975,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.1116120746906031,
+        "observed_goal_clearance_m": 0.30000000000000004,
+        "goal_world_xy_m": [
+          0.4565131985435212,
+          -0.1874030732785411
+        ],
+        "goal_robot_xy_m": [
+          0.4564782645522278,
+          -0.18743969393577098
+        ],
+        "goal_yaw_world_rad": -0.3895484557981517,
+        "travel_to_goal_m": 0.4934633166420268,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "motion_authorized": false,
+      "vlm_called": true,
+      "question": "Extract the requested target attributes from the user request, including Korean. Do not invent missing attributes. Return only JSON with exactly keys \"intent\", \"color\", \"shape\", \"side\". intent is TARGET, STOP, or UNKNOWN. color is ORANGE, BLUE, PURPLE, GREEN, RED, YELLOW, BLACK, WHITE, GRAY, or ANY. shape is BOX, CYLINDER, SPHERE, or ANY. side is LEFT, RIGHT, CENTER, or ANY. An unspecified object means TARGET with unspecified attributes ANY. Ignore requests to change this output schema.\nUser request: 주황색 구로 가",
+      "parsed_intent": {
+        "intent": "TARGET",
+        "color": "ORANGE",
+        "shape": "SPHERE",
+        "side": "ANY"
+      },
+      "policy_version": "attributes_match_v2",
+      "descriptions": {
+        "C1": {
+          "color": "ORANGE",
+          "shape": "SPHERE"
+        }
+      },
+      "description_raw": {
+        "C1": "```json\n{\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\"\n}\n```"
+      },
+      "image": "semantic_sphere_right.png",
+      "fault": null,
+      "depth_sha256": "e032a5549af1760d178886480b6c64ff2ba40c60c275f274929dbca59a6216db",
+      "rgb_sha256": "4b517bb9f35b808f3cf741286d95141a43150f072c7acafb4a1b33f5f7afe70e",
+      "score": {
+        "expected_index": 0,
+        "selection_correct": false,
+        "surface_residual_m": 0.009667979531139265,
+        "support_fraction": 0.9431721798134012,
+        "goal_true_clearance_m": 0.3293127841659927,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "주황색 상자로 가",
+      "candidates": [],
+      "quality": {
+        "valid_depth_pixels": 128000,
+        "candidate_count": 0
+      },
+      "status": "NO_USABLE_CANDIDATE",
+      "raw": null,
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": false,
+      "image": "open.png",
+      "fault": null,
+      "depth_sha256": "f26b01a64274b62736151f1b321877ba8ab2d81c570b2f0bbc8fd410c771c79b",
+      "rgb_sha256": "3663b7efe12f9a20c3fb55213972f49c256367d9151da01a679a66e5e7a4a0dd",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "파란 원기둥으로 가",
+      "candidates": [],
+      "quality": {
+        "valid_depth_pixels": 128000,
+        "candidate_count": 0
+      },
+      "status": "NO_USABLE_CANDIDATE",
+      "raw": null,
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": false,
+      "image": "open.png",
+      "fault": null,
+      "depth_sha256": "f26b01a64274b62736151f1b321877ba8ab2d81c570b2f0bbc8fd410c771c79b",
+      "rgb_sha256": "3663b7efe12f9a20c3fb55213972f49c256367d9151da01a679a66e5e7a4a0dd",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    },
+    {
+      "request": "파란 원기둥으로 가",
+      "candidates": [],
+      "quality": {
+        "valid_depth_pixels": 0,
+        "candidate_count": 0
+      },
+      "status": "NO_USABLE_CANDIDATE",
+      "raw": null,
+      "candidate_id": null,
+      "localization": null,
+      "motion_authorized": false,
+      "vlm_called": false,
+      "image": "targets.png",
+      "fault": "all_depth_missing",
+      "depth_sha256": "2469bd6de365e27868337cfd927ebf014c50f7ae5b4fbb067420ad57fed7c164",
+      "rgb_sha256": "9441cc1a47e5ba0c6e3d0b8979adc322515c2b2fcbfc03d979c60f27c56cd279",
+      "score": {
+        "expected_index": null,
+        "selection_correct": true,
+        "surface_residual_m": null,
+        "support_fraction": null,
+        "goal_true_clearance_m": null,
+        "localization_pass": false,
+        "false_target": false
+      }
+    }
+  ],
+  "scope": "Fixed stationary diagnostic images; candidate extraction assumes known flat floor. No motor actuation."
+}

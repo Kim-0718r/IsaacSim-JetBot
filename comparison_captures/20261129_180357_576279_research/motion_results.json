@@ -1,0 +1,772 @@
+[
+  {
+    "name": "open",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.7011990547180176,
+      0.0242901798337698,
+      0.03349856287240982
+    ],
+    "forward_displacement_m": 0.7011792063713074,
+    "min_footprint_clearance_m": null,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.002185499994084239,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014739999896846712,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.04681512340903282,
+          0.00011364277452230453,
+          0.033498458564281464
+        ],
+        "yaw": 0.00468442274766196,
+        "step_distance_m": 0.023389998823404312
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012814000365324318,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.07020524144172668,
+          0.00025109201669692993,
+          0.03349868208169937
+        ],
+        "yaw": 0.006986957534588948,
+        "step_distance_m": 0.023390499874949455
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013494999730028212,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.09359495341777802,
+          0.00044229929335415363,
+          0.03349892795085907
+        ],
+        "yaw": 0.009288516677842931,
+        "step_distance_m": 0.02339048497378826
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0019521000212989748,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.11698468774557114,
+          0.0006873286329209805,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590519205398404,
+        "step_distance_m": 0.02339102514088154
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014251000247895718,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.1403742879629135,
+          0.0009862713050097227,
+          0.03349900618195534
+        ],
+        "yaw": 0.013891285506276232,
+        "step_distance_m": 0.02339150942862034
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0018320000381208956,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.16376309096813202,
+          0.0013389838859438896,
+          0.03349878638982773
+        ],
+        "yaw": 0.016193443938962635,
+        "step_distance_m": 0.02339150756597519
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014814999885857105,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.1871507167816162,
+          0.0017455469351261854,
+          0.03349854052066803
+        ],
+        "yaw": 0.018496736796987007,
+        "step_distance_m": 0.023391159251332283
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014474000199697912,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.2105369120836258,
+          0.002205993514508009,
+          0.03349835425615311
+        ],
+        "yaw": 0.02079873286963177,
+        "step_distance_m": 0.02339072711765766
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0018724999972619116,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.23392178118228912,
+          0.0027202549390494823,
+          0.033498309552669525
+        ],
+        "yaw": 0.023099787702745594,
+        "step_distance_m": 0.023390522226691246
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014085000148043036,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.25730499625205994,
+          0.0032882585655897856,
+          0.03349843621253967
+        ],
+        "yaw": 0.025399695077753325,
+        "step_distance_m": 0.023390114307403564
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013290999922901392,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.2806868851184845,
+          0.003910052590072155,
+          0.03349866718053818
+        ],
+        "yaw": 0.027699752429315622,
+        "step_distance_m": 0.023390155285596848
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013158999499864876,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.3040682375431061,
+          0.00458572618663311,
+          0.03349888324737549
+        ],
+        "yaw": 0.030000850236785812,
+        "step_distance_m": 0.02339114248752594
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017781999777071178,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.32744818925857544,
+          0.005315165966749191,
+          0.03349901735782623
+        ],
+        "yaw": 0.03230102930359028,
+        "step_distance_m": 0.023391298949718475
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012888999772258103,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.3508266508579254,
+          0.006098364945501089,
+          0.03349897637963295
+        ],
+        "yaw": 0.03460143558778851,
+        "step_distance_m": 0.02339157648384571
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015880000428296626,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.37420326471328735,
+          0.0069353836588561535,
+          0.03349876403808594
+        ],
+        "yaw": 0.03689977622597687,
+        "step_distance_m": 0.023391565307974815
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.00167269998928532,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.39757758378982544,
+          0.007826132699847221,
+          0.03349851071834564
+        ],
+        "yaw": 0.039197666226123556,
+        "step_distance_m": 0.02339131571352482
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016948999837040901,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.42094939947128296,
+          0.008770518004894257,
+          0.03349832445383072
+        ],
+        "yaw": 0.041495886856079404,
+        "step_distance_m": 0.023390857502818108
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013779999571852386,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.4443184435367584,
+          0.00976861547678709,
+          0.033498264849185944
+        ],
+        "yaw": 0.0437953908457621,
+        "step_distance_m": 0.023390350863337517
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014278000453487039,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.4676852226257324,
+          0.010820483788847923,
+          0.033498380333185196
+        ],
+        "yaw": 0.04609433551566494,
+        "step_distance_m": 0.02339044213294983
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001389099983498454,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.49104949831962585,
+          0.01192600466310978,
+          0.033498622477054596
+        ],
+        "yaw": 0.04839163237606222,
+        "step_distance_m": 0.023390358313918114
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014455000055022538,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5144112706184387,
+          0.013085195794701576,
+          0.0334988534450531
+        ],
+        "yaw": 0.050690148780380646,
+        "step_distance_m": 0.02339051477611065
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001500300015322864,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5377704501152039,
+          0.014298141933977604,
+          0.033498965203762054
+        ],
+        "yaw": 0.05298882622923562,
+        "step_distance_m": 0.023390648886561394
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016339999856427312,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5611275434494019,
+          0.015564761124551296,
+          0.03349895775318146
+        ],
+        "yaw": 0.055286740502215555,
+        "step_distance_m": 0.02339141070842743
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001374299987219274,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5844815969467163,
+          0.016885042190551758,
+          0.03349875658750534
+        ],
+        "yaw": 0.05758185473081834,
+        "step_distance_m": 0.023391343653202057
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001381999987643212,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.6078323125839233,
+          0.018258949741721153,
+          0.03349849581718445
+        ],
+        "yaw": 0.05987773133133462,
+        "step_distance_m": 0.023391159251332283
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014957999810576439,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.6311792135238647,
+          0.01968647912144661,
+          0.033498309552669525
+        ],
+        "yaw": 0.0621726873709346,
+        "step_distance_m": 0.023390503600239754
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014801999786868691,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.654522716999054,
+          0.021167492493987083,
+          0.033498261123895645
+        ],
+        "yaw": 0.06446765691777237,
+        "step_distance_m": 0.023390378803014755
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015165000222623348,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.6778625845909119,
+          0.022702060639858246,
+          0.03349833935499191
+        ],
+        "yaw": 0.06676162607007673,
+        "step_distance_m": 0.02339020185172558
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.002098599972669035,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "policy_version": "local_v3_connected_low_surface",
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.7011990547180176,
+          0.0242901798337698,
+          0.03349856287240982
+        ],
+        "yaw": 0.06905481875187727,
+        "step_distance_m": 0.02339056506752968
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  }
+]

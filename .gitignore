@@ -1,0 +1,21 @@
+# Generated caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-*/
+venv/
+
+# Machine-specific launch/editor state and current runtime log
+.vscode/
+.isaac_launch.json
+/isaac_interactive.log
+
+# Credentials: never publish these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experiment captures, depth arrays, reports and archived logs are included.

@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "passed": false,
+  "request": "파란 원기둥으로 가",
+  "live_vlm": false,
+  "selection_report": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261129_175656_220050_research\\20261129_184148_035021_targets\\results.json",
+  "selection_report_sha256": "997065de671938f6688c22384f875229ec38cf316215cb0f2be088d6cde3f28d",
+  "limits": "Fixed recreated scene; simulator pose; no intermediate obstacles; no rear camera or route planner.",
+  "initial_localization": {
+    "reference": "visible measured surface, not hidden object center",
+    "bbox_xyxy": [
+      369,
+      13,
+      479,
+      127
+    ],
+    "sample_pixel_uv": [
+      422,
+      69
+    ],
+    "surface_world_xyz_m": [
+      0.8383763851794203,
+      -0.34345083873774634,
+      0.2108087052610107
+    ],
+    "surface_robot_xy_m": [
+      0.8383288780839758,
+      -0.34351820950138384
+    ],
+    "planar_distance_m": 0.9059801698097891,
+    "bearing_deg": -22.28212341206485,
+    "nearest_visible_surface_distance_m": 0.9035945427356266,
+    "stand_off_m": 0.3,
+    "body_radius_m": 0.11161207534448835,
+    "observed_goal_clearance_m": 0.29999999999999993,
+    "goal_world_xy_m": [
+      0.4564235495050848,
+      -0.18697568762876146
+    ],
+    "goal_robot_xy_m": [
+      0.4563886453534767,
+      -0.18701229837973427
+    ],
+    "goal_yaw_world_rad": -0.3888158830110383,
+    "travel_to_goal_m": 0.4932182025765597,
+    "goal_status": "CANDIDATE_ONLY",
+    "goal_conflicts": [],
+    "path_checked": false,
+    "motion_authorized": false,
+    "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+  },
+  "outcome": "CYCLE_LIMIT",
+  "start": [
+    1.983344554901123e-05,
+    -1.4202669262886047e-07,
+    0.033498771488666534
+  ],
+  "end": [
+    0.0011472487822175026,
+    -0.00014716153964400291,
+    0.03349817544221878
+  ],
+  "goal_world_xy_m": [
+    0.4564235495050848,
+    -0.18697568762876146
+  ],
+  "final_goal_error_m": 0.49211930277172705,
+  "actual_target_clearance_m": 0.8150011969324829,
+  "overlap_samples": 0,
+  "min_footprint_clearance_m": 0.7511862299857252,
+  "stopped_verified": true,
+  "stop_drift_m": 6.264831764468681e-09,
+  "stop_observation_sim_s": 1.5,
+  "actual_wheel_rad_s": [
+    0.07600953429937363,
+    0.0973048135638237
+  ],
+  "cycles": 240
+}

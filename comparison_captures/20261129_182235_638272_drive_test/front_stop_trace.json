@@ -1,0 +1,190 @@
+[
+  {
+    "cycle": 0,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0015648000407963991,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064
+    },
+    "position": [
+      0.014726552180945873,
+      1.2948643416166306e-05,
+      0.03349882364273071
+    ],
+    "yaw": 0.0012334306014114246,
+    "wheel_commands": [
+      [
+        2.4999999961136976,
+        2.5000000038863024
+      ],
+      [
+        2.500562257663998,
+        2.499437742336002
+      ],
+      [
+        2.5016016646317465,
+        2.4983983353682535
+      ],
+      [
+        2.5023386386234905,
+        2.4976613613765095
+      ],
+      [
+        2.502991141643085,
+        2.497008858356915
+      ],
+      [
+        2.5036004920649058,
+        2.4963995079350942
+      ],
+      [
+        2.5041733532527486,
+        2.4958266467472514
+      ]
+    ],
+    "last_active_command_age_sim_s": 0.1999999999999993
+  },
+  {
+    "cycle": 1,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0014473999617621303,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064
+    },
+    "position": [
+      0.028172973543405533,
+      3.6572571843862534e-05,
+      0.033498845994472504
+    ],
+    "yaw": 0.001943276332023048,
+    "wheel_commands": [
+      [
+        2.5048018230116176,
+        2.4951981769883824
+      ],
+      [
+        2.505308437107588,
+        2.494691562892412
+      ],
+      [
+        2.5061173031163197,
+        2.4938826968836803
+      ],
+      [
+        2.5065894920226275,
+        2.4934105079773725
+      ],
+      [
+        2.5069879717782992,
+        2.4930120282217008
+      ],
+      [
+        2.5073562808998124,
+        2.4926437191001876
+      ]
+    ],
+    "last_active_command_age_sim_s": 0.16666666666666696
+  },
+  {
+    "cycle": 2,
+    "gate": {
+      "decision": "BLOCKED",
+      "reason": "observed_corridor_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0013917000032961369,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.4373695848346044,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface"
+    },
+    "position": [
+      0.028172971680760384,
+      3.657466731965542e-05,
+      0.0334988608956337
+    ],
+    "yaw": 0.0019434177784486693,
+    "wheel_commands": [],
+    "last_active_command_age_sim_s": null
+  },
+  {
+    "cycle": 3,
+    "gate": {
+      "decision": "BLOCKED",
+      "reason": "observed_corridor_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0014469000161625445,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.4373694860661378,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface"
+    },
+    "position": [
+      0.028172992169857025,
+      3.657420165836811e-05,
+      0.03349887579679489
+    ],
+    "yaw": 0.0019434097456886977,
+    "wheel_commands": [],
+    "last_active_command_age_sim_s": null
+  },
+  {
+    "cycle": 4,
+    "gate": {
+      "decision": "BLOCKED",
+      "reason": "observed_corridor_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0015378000098280609,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.43736949444032536,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface"
+    },
+    "position": [
+      0.02817298099398613,
+      3.657583147287369e-05,
+      0.0334988608956337
+    ],
+    "yaw": 0.0019432811051123089,
+    "wheel_commands": [],
+    "last_active_command_age_sim_s": null
+  },
+  {
+    "cycle": 5,
+    "gate": {
+      "decision": "BLOCKED",
+      "reason": "observed_corridor_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0016112999874167144,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.4373695981301896,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface"
+    },
+    "position": [
+      0.028172973543405533,
+      3.6576297134160995e-05,
+      0.033498868346214294
+    ],
+    "yaw": 0.0019434085815205858,
+    "wheel_commands": [],
+    "last_active_command_age_sim_s": null
+  }
+]

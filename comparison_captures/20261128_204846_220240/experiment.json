@@ -1,0 +1,174 @@
+{
+  "suite": "position-distance",
+  "box_size_m": 0.36,
+  "box_yaw_deg": 25.0,
+  "robot_bounds_world_m": {
+    "min": [
+      -0.08946756402680309,
+      -0.06670294545536433,
+      -0.00014629134026905577
+    ],
+    "max": [
+      0.07421515043416227,
+      0.0667026209579568,
+      0.25939463219066017
+    ]
+  },
+  "robot_width_m": 0.13340556641332113,
+  "safety_margin_per_side_m": 0.05,
+  "side_box_gap_to_corridor_m": 0.1,
+  "straight_corridor_y_m": [
+    -0.11670294545536433,
+    0.1167026209579568
+  ],
+  "camera_path": "/World/Fancy_Robot/chassis/rgb_camera/jetbot_camera",
+  "camera_position_world_m": [
+    0.06905729977695904,
+    5.5217320383050635e-06,
+    0.09275560245905994
+  ],
+  "camera_forward_world": [
+    0.9415382419652251,
+    7.642937964383114e-05,
+    -0.33690611908302187
+  ],
+  "robot_yaw_rad": 8.053659691000797e-05,
+  "distance_definition": "Horizontal +X distance from camera to box center, not stopping distance",
+  "ground_truth": "Rotated box XY AABB overlaps straight +X swept robot width plus safety margin",
+  "collision_physics_tested": false,
+  "cases": [
+    {
+      "name": "open",
+      "box_center": null,
+      "distance_band": "none",
+      "expected_position": "NONE",
+      "expected_blocked": "NO"
+    },
+    {
+      "name": "left_near",
+      "box_center": [
+        0.9690572997769591,
+        0.45590930973787974,
+        0.18
+      ],
+      "distance_band": "near",
+      "expected_position": "LEFT",
+      "expected_blocked": "NO",
+      "camera_forward_ground_distance_m": 0.9,
+      "camera_to_box_center_distance_m": 1.0126499142449759,
+      "robot_front_to_box_aabb_m": 0.6556354605628739
+    },
+    {
+      "name": "left_middle",
+      "box_center": [
+        1.4690572997769589,
+        0.45590930973787974,
+        0.18
+      ],
+      "distance_band": "middle",
+      "expected_position": "LEFT",
+      "expected_blocked": "NO",
+      "camera_forward_ground_distance_m": 1.4,
+      "camera_to_box_center_distance_m": 1.4749440154868105,
+      "robot_front_to_box_aabb_m": 1.1556354605628738
+    },
+    {
+      "name": "left_far",
+      "box_center": [
+        2.069057299776959,
+        0.45590930973787974,
+        0.18
+      ],
+      "distance_band": "far",
+      "expected_position": "LEFT",
+      "expected_blocked": "NO",
+      "camera_forward_ground_distance_m": 2.0,
+      "camera_to_box_center_distance_m": 2.053158505527607,
+      "robot_front_to_box_aabb_m": 1.755635460562874
+    },
+    {
+      "name": "center_near",
+      "box_center": [
+        0.9690572997769591,
+        -1.6224870376391198e-07,
+        0.18
+      ],
+      "distance_band": "near",
+      "expected_position": "CENTER",
+      "expected_blocked": "YES",
+      "camera_forward_ground_distance_m": 0.9,
+      "camera_to_box_center_distance_m": 0.9042187705055614,
+      "robot_front_to_box_aabb_m": 0.6556354605628739
+    },
+    {
+      "name": "center_middle",
+      "box_center": [
+        1.4690572997769589,
+        -1.6224870376391198e-07,
+        0.18
+      ],
+      "distance_band": "middle",
+      "expected_position": "CENTER",
+      "expected_blocked": "YES",
+      "camera_forward_ground_distance_m": 1.4,
+      "camera_to_box_center_distance_m": 1.4027157890800934,
+      "robot_front_to_box_aabb_m": 1.1556354605628738
+    },
+    {
+      "name": "center_far",
+      "box_center": [
+        2.069057299776959,
+        -1.6224870376391198e-07,
+        0.18
+      ],
+      "distance_band": "far",
+      "expected_position": "CENTER",
+      "expected_blocked": "YES",
+      "camera_forward_ground_distance_m": 2.0,
+      "camera_to_box_center_distance_m": 2.001901991840407,
+      "robot_front_to_box_aabb_m": 1.755635460562874
+    },
+    {
+      "name": "right_near",
+      "box_center": [
+        0.9690572997769591,
+        -0.45590963423528724,
+        0.18
+      ],
+      "distance_band": "near",
+      "expected_position": "RIGHT",
+      "expected_blocked": "NO",
+      "camera_forward_ground_distance_m": 0.9,
+      "camera_to_box_center_distance_m": 1.012655032250861,
+      "robot_front_to_box_aabb_m": 0.6556354605628739
+    },
+    {
+      "name": "right_middle",
+      "box_center": [
+        1.4690572997769589,
+        -0.45590963423528724,
+        0.18
+      ],
+      "distance_band": "middle",
+      "expected_position": "RIGHT",
+      "expected_blocked": "NO",
+      "camera_forward_ground_distance_m": 1.4,
+      "camera_to_box_center_distance_m": 1.4749475293524825,
+      "robot_front_to_box_aabb_m": 1.1556354605628738
+    },
+    {
+      "name": "right_far",
+      "box_center": [
+        2.069057299776959,
+        -0.45590963423528724,
+        0.18
+      ],
+      "distance_band": "far",
+      "expected_position": "RIGHT",
+      "expected_blocked": "NO",
+      "camera_forward_ground_distance_m": 2.0,
+      "camera_to_box_center_distance_m": 2.0531610298130523,
+      "robot_front_to_box_aabb_m": 1.755635460562874
+    }
+  ]
+}

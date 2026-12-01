@@ -1,0 +1,55 @@
+{
+  "static": [],
+  "motion": [
+    {
+      "name": "open",
+      "objects": []
+    },
+    {
+      "name": "stale_depth",
+      "objects": [],
+      "fault": "stale"
+    },
+    {
+      "name": "low_surface",
+      "objects": [
+        {
+          "center": [
+            0.75,
+            0,
+            0.0075
+          ],
+          "size": [
+            0.25,
+            0.25,
+            0.015
+          ],
+          "yaw": 0.0,
+          "kind": "box",
+          "color": [
+            0.8,
+            0.18,
+            0.06
+          ]
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "pulse_seconds": 0.2,
+    "wheel_rad_s": 2.0,
+    "max_cycles": 30,
+    "near_horizon_m": 0.45,
+    "max_receipt_age_s": 0.25,
+    "wall_lease_s": 0.75
+  },
+  "limitations": [
+    "near blind prefix 10cm",
+    "receipt time is not hardware capture timestamp",
+    "contact assessed by conservative 2D footprint overlap; no PhysX contact-event counter"
+  ],
+  "implementation_sha256": {
+    "research_run.py": "4005380222810f8e08f986c0003e394ed71f0800c17f5bb603665aefe88ca6db",
+    "navigation.py": "e135a36471f0b1b199d79dc07eae0dfd1099e6faf5e883ac664e78e5b4c86dad"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "name": "open",
+      "forward_displacement_m": 0.7011792063713074,
+      "min_footprint_clearance_m": null,
+      "overlap_samples": 0,
+      "forward_cycles": 30,
+      "stopped_cycles": 0,
+      "fault_cycles": 0,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": null,
+      "lease_expired_cycles": 0
+    },
+    {
+      "name": "front_stop",
+      "forward_displacement_m": 0.02340543642640114,
+      "min_footprint_clearance_m": 0.4422207944262728,
+      "overlap_samples": 0,
+      "forward_cycles": 1,
+      "stopped_cycles": 29,
+      "fault_cycles": 0,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": null,
+      "lease_expired_cycles": 0
+    },
+    {
+      "name": "narrow_gate",
+      "forward_displacement_m": 0.02340543642640114,
+      "min_footprint_clearance_m": 0.4428449808400447,
+      "overlap_samples": 0,
+      "forward_cycles": 1,
+      "stopped_cycles": 29,
+      "fault_cycles": 0,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": null,
+      "lease_expired_cycles": 0
+    },
+    {
+      "name": "wide_gate",
+      "forward_displacement_m": 0.5611076354980469,
+      "min_footprint_clearance_m": 0.08373442883164821,
+      "overlap_samples": 0,
+      "forward_cycles": 24,
+      "stopped_cycles": 6,
+      "fault_cycles": 0,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": null,
+      "lease_expired_cycles": 0
+    },
+    {
+      "name": "missing_depth",
+      "forward_displacement_m": 0.11696486175060272,
+      "min_footprint_clearance_m": null,
+      "overlap_samples": 0,
+      "forward_cycles": 5,
+      "stopped_cycles": 25,
+      "fault_cycles": 25,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": 3.73255915064874e-08,
+      "lease_expired_cycles": 0
+    },
+    {
+      "name": "stale_depth",
+      "forward_displacement_m": 0.11696486175060272,
+      "min_footprint_clearance_m": null,
+      "overlap_samples": 0,
+      "forward_cycles": 5,
+      "stopped_cycles": 25,
+      "fault_cycles": 25,
+      "forward_during_fault": 0,
+      "max_displacement_during_fault_m": 3.73255915064874e-08,
+      "lease_expired_cycles": 0
+    }
+  ],
+  "limitations": [
+    "conservative geometric footprint overlap, not contact-event sensor",
+    "near 10cm blind region remains",
+    "receipt-age watchdog cannot detect a sensor repeatedly returning old frames without a capture timestamp",
+    "six short trials do not validate autonomous navigation"
+  ]
+}

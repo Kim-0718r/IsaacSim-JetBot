@@ -1,0 +1,58 @@
+[
+  {
+    "image": "open_00.png",
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": null,
+    "position": [
+      1.983344554901123e-05,
+      -1.4202669262886047e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.053659691000797e-05
+  },
+  {
+    "image": "blocked_far.png",
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 1.0,
+    "position": [
+      1.9842758774757385e-05,
+      -1.4435499906539917e-07,
+      0.03349875658750534
+    ],
+    "yaw": 8.055333185978725e-05
+  },
+  {
+    "image": "open_01.png",
+    "expected_actions": [
+      "FORWARD"
+    ],
+    "box_center_x": null,
+    "position": [
+      1.983996480703354e-05,
+      -1.448206603527069e-07,
+      0.033498771488666534
+    ],
+    "yaw": 8.053113258510177e-05
+  },
+  {
+    "image": "blocked_near.png",
+    "expected_actions": [
+      "LEFT",
+      "RIGHT",
+      "STOP"
+    ],
+    "box_center_x": 0.65,
+    "position": [
+      1.9836239516735077e-05,
+      -1.4388933777809143e-07,
+      0.03349877893924713
+    ],
+    "yaw": 8.042538953069096e-05
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "complete": true,
+  "passed": false,
+  "results": [
+    {
+      "target": "box",
+      "folder": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261201_133658_092941_approach",
+      "complete": true,
+      "passed": false,
+      "request": "주황색 상자로 가",
+      "live_vlm": false,
+      "controller_version": "approach_v2_turn_floor",
+      "selection_report": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261129_175656_220050_research\\20261129_184148_035021_targets\\results.json",
+      "selection_report_sha256": "997065de671938f6688c22384f875229ec38cf316215cb0f2be088d6cde3f28d",
+      "limits": "Fixed recreated scene; simulator pose; no intermediate obstacles; no rear camera or route planner.",
+      "initial_localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          128,
+          13,
+          278,
+          127
+        ],
+        "sample_pixel_uv": [
+          206,
+          67
+        ],
+        "surface_world_xyz_m": [
+          0.8200022159003674,
+          0.37030820988677277,
+          0.2138023504086624
+        ],
+        "surface_robot_xy_m": [
+          0.8200121913532179,
+          0.3702423165697076
+        ],
+        "planar_distance_m": 0.8997218275371617,
+        "bearing_deg": 24.299571390437105,
+        "nearest_visible_surface_distance_m": 0.8489865200462315,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.11161207534448835,
+        "observed_goal_clearance_m": 0.30000000000000004,
+        "goal_world_xy_m": [
+          0.4098744346651829,
+          0.18509234512663142
+        ],
+        "goal_robot_xy_m": [
+          0.4098694951133636,
+          0.18505948199575223
+        ],
+        "goal_yaw_world_rad": 0.4241880624517505,
+        "travel_to_goal_m": 0.4497110348890938,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "outcome": "STALE_DECISION",
+      "start": [
+        1.983344554901123e-05,
+        -1.4202669262886047e-07,
+        0.033498771488666534
+      ],
+      "end": [
+        1.9837170839309692e-05,
+        -1.434236764907837e-07,
+        0.033498771488666534
+      ],
+      "goal_world_xy_m": [
+        0.4098744346651829,
+        0.18509234512663142
+      ],
+      "final_goal_error_m": 0.4497110410085528,
+      "actual_target_clearance_m": 0.76138117831214,
+      "overlap_samples": 0,
+      "min_footprint_clearance_m": 0.7613811699669267,
+      "stopped_verified": true,
+      "stop_drift_m": 7.626758780077125e-09,
+      "stop_observation_sim_s": 1.5,
+      "actual_wheel_rad_s": [
+        0.05441261827945709,
+        0.058558136224746704
+      ],
+      "cycles": 0
+    },
+    {
+      "target": "cylinder",
+      "folder": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261201_133707_093714_approach",
+      "complete": true,
+      "passed": true,
+      "request": "파란 원기둥으로 가",
+      "live_vlm": false,
+      "controller_version": "approach_v2_turn_floor",
+      "selection_report": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261129_175656_220050_research\\20261129_184148_035021_targets\\results.json",
+      "selection_report_sha256": "997065de671938f6688c22384f875229ec38cf316215cb0f2be088d6cde3f28d",
+      "limits": "Fixed recreated scene; simulator pose; no intermediate obstacles; no rear camera or route planner.",
+      "initial_localization": {
+        "reference": "visible measured surface, not hidden object center",
+        "bbox_xyxy": [
+          369,
+          13,
+          479,
+          127
+        ],
+        "sample_pixel_uv": [
+          422,
+          69
+        ],
+        "surface_world_xyz_m": [
+          0.8383763851794203,
+          -0.34345083873774634,
+          0.2108087052610107
+        ],
+        "surface_robot_xy_m": [
+          0.8383288780839758,
+          -0.34351820950138384
+        ],
+        "planar_distance_m": 0.9059801698097891,
+        "bearing_deg": -22.28212341206485,
+        "nearest_visible_surface_distance_m": 0.9035945427356266,
+        "stand_off_m": 0.3,
+        "body_radius_m": 0.11161207534448835,
+        "observed_goal_clearance_m": 0.29999999999999993,
+        "goal_world_xy_m": [
+          0.4564235495050848,
+          -0.18697568762876146
+        ],
+        "goal_robot_xy_m": [
+          0.4563886453534767,
+          -0.18701229837973427
+        ],
+        "goal_yaw_world_rad": -0.3888158830110383,
+        "travel_to_goal_m": 0.4932182025765597,
+        "goal_status": "CANDIDATE_ONLY",
+        "goal_conflicts": [],
+        "path_checked": false,
+        "motion_authorized": false,
+        "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+      },
+      "outcome": "GOAL_REACHED",
+      "start": [
+        1.983344554901123e-05,
+        -1.4202669262886047e-07,
+        0.033498771488666534
+      ],
+      "end": [
+        0.43352457880973816,
+        -0.1772698014974594,
+        0.03349839150905609
+      ],
+      "goal_world_xy_m": [
+        0.4564235495050848,
+        -0.18697568762876146
+      ],
+      "final_goal_error_m": 0.024871008916007915,
+      "actual_target_clearance_m": 0.3542854333062489,
+      "overlap_samples": 0,
+      "min_footprint_clearance_m": 0.3542854220691784,
+      "stopped_verified": true,
+      "stop_drift_m": 1.4901161193847656e-08,
+      "stop_observation_sim_s": 1.5,
+      "actual_wheel_rad_s": [
+        0.07631536573171616,
+        0.09572300314903259
+      ],
+      "cycles": 205
+    }
+  ]
+}

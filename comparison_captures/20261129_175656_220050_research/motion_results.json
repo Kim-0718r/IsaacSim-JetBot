@@ -1,0 +1,4328 @@
+[
+  {
+    "name": "open",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.7011990547180176,
+      0.0242901798337698,
+      0.03349856287240982
+    ],
+    "forward_displacement_m": 0.7011792063713074,
+    "min_footprint_clearance_m": null,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015428999904543161,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016771000227890909,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.04681512340903282,
+          0.00011364277452230453,
+          0.033498458564281464
+        ],
+        "yaw": 0.00468442274766196,
+        "step_distance_m": 0.023389998823404312
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.00145650003105402,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.07020524144172668,
+          0.00025109201669692993,
+          0.03349868208169937
+        ],
+        "yaw": 0.006986957534588948,
+        "step_distance_m": 0.023390499874949455
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013350999797694385,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.09359495341777802,
+          0.00044229929335415363,
+          0.03349892795085907
+        ],
+        "yaw": 0.009288516677842931,
+        "step_distance_m": 0.02339048497378826
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015336000360548496,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.11698468774557114,
+          0.0006873286329209805,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590519205398404,
+        "step_distance_m": 0.02339102514088154
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001775600016117096,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.1403742879629135,
+          0.0009862713050097227,
+          0.03349900618195534
+        ],
+        "yaw": 0.013891285506276232,
+        "step_distance_m": 0.02339150942862034
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001540800032671541,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.16376309096813202,
+          0.0013389838859438896,
+          0.03349878638982773
+        ],
+        "yaw": 0.016193443938962635,
+        "step_distance_m": 0.02339150756597519
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017248999793082476,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.1871507167816162,
+          0.0017455469351261854,
+          0.03349854052066803
+        ],
+        "yaw": 0.018496736796987007,
+        "step_distance_m": 0.023391159251332283
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012351000332273543,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.2105369120836258,
+          0.002205993514508009,
+          0.03349835425615311
+        ],
+        "yaw": 0.02079873286963177,
+        "step_distance_m": 0.02339072711765766
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001368099998217076,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.23392178118228912,
+          0.0027202549390494823,
+          0.033498309552669525
+        ],
+        "yaw": 0.023099787702745594,
+        "step_distance_m": 0.023390522226691246
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016226000152528286,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.25730499625205994,
+          0.0032882585655897856,
+          0.03349843621253967
+        ],
+        "yaw": 0.025399695077753325,
+        "step_distance_m": 0.023390114307403564
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001401500019710511,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.2806868851184845,
+          0.003910052590072155,
+          0.03349866718053818
+        ],
+        "yaw": 0.027699752429315622,
+        "step_distance_m": 0.023390155285596848
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015167000237852335,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.3040682375431061,
+          0.00458572618663311,
+          0.03349888324737549
+        ],
+        "yaw": 0.030000850236785812,
+        "step_distance_m": 0.02339114248752594
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013363999896682799,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.32744818925857544,
+          0.005315165966749191,
+          0.03349901735782623
+        ],
+        "yaw": 0.03230102930359028,
+        "step_distance_m": 0.023391298949718475
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014583999873138964,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.3508266508579254,
+          0.006098364945501089,
+          0.03349897637963295
+        ],
+        "yaw": 0.03460143558778851,
+        "step_distance_m": 0.02339157648384571
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001547600026242435,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.37420326471328735,
+          0.0069353836588561535,
+          0.03349876403808594
+        ],
+        "yaw": 0.03689977622597687,
+        "step_distance_m": 0.023391565307974815
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013242000131867826,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.39757758378982544,
+          0.007826132699847221,
+          0.03349851071834564
+        ],
+        "yaw": 0.039197666226123556,
+        "step_distance_m": 0.02339131571352482
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013602999970316887,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.42094939947128296,
+          0.008770518004894257,
+          0.03349832445383072
+        ],
+        "yaw": 0.041495886856079404,
+        "step_distance_m": 0.023390857502818108
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001365099975373596,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.4443184435367584,
+          0.00976861547678709,
+          0.033498264849185944
+        ],
+        "yaw": 0.0437953908457621,
+        "step_distance_m": 0.023390350863337517
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001275199989322573,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.4676852226257324,
+          0.010820483788847923,
+          0.033498380333185196
+        ],
+        "yaw": 0.04609433551566494,
+        "step_distance_m": 0.02339044213294983
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014159000129438937,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.49104949831962585,
+          0.01192600466310978,
+          0.033498622477054596
+        ],
+        "yaw": 0.04839163237606222,
+        "step_distance_m": 0.023390358313918114
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015508999931626022,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5144112706184387,
+          0.013085195794701576,
+          0.0334988534450531
+        ],
+        "yaw": 0.050690148780380646,
+        "step_distance_m": 0.02339051477611065
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014678000006824732,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5377704501152039,
+          0.014298141933977604,
+          0.033498965203762054
+        ],
+        "yaw": 0.05298882622923562,
+        "step_distance_m": 0.023390648886561394
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014033999759703875,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5611275434494019,
+          0.015564761124551296,
+          0.03349895775318146
+        ],
+        "yaw": 0.055286740502215555,
+        "step_distance_m": 0.02339141070842743
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013940000208094716,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5844815969467163,
+          0.016885042190551758,
+          0.03349875658750534
+        ],
+        "yaw": 0.05758185473081834,
+        "step_distance_m": 0.023391343653202057
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013555999612435699,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.6078323125839233,
+          0.018258949741721153,
+          0.03349849581718445
+        ],
+        "yaw": 0.05987773133133462,
+        "step_distance_m": 0.023391159251332283
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016505999956279993,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.6311792135238647,
+          0.01968647912144661,
+          0.033498309552669525
+        ],
+        "yaw": 0.0621726873709346,
+        "step_distance_m": 0.023390503600239754
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001428099989425391,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.654522716999054,
+          0.021167492493987083,
+          0.033498261123895645
+        ],
+        "yaw": 0.06446765691777237,
+        "step_distance_m": 0.023390378803014755
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013330000219866633,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.6778625845909119,
+          0.022702060639858246,
+          0.03349833935499191
+        ],
+        "yaw": 0.06676162607007673,
+        "step_distance_m": 0.02339020185172558
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013191000325605273,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.7011990547180176,
+          0.0242901798337698,
+          0.03349856287240982
+        ],
+        "yaw": 0.06905481875187727,
+        "step_distance_m": 0.02339056506752968
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  },
+  {
+    "name": "front_stop",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.023425273597240448,
+      3.0118273571133614e-05,
+      0.033498335629701614
+    ],
+    "forward_displacement_m": 0.02340543642640114,
+    "min_footprint_clearance_m": 0.4422207944262728,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001660000008996576,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015527000068686903,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580617445853,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0114082619547844e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.002380672424472843,
+        "step_distance_m": 1.5834196176456317e-08
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015927000204101205,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581468614936,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0118273571133614e-05,
+          0.03349832817912102
+        ],
+        "yaw": 0.0023806973376381793,
+        "step_distance_m": 2.3283064365386963e-08
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016776000265963376,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581394734633,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425262421369553,
+          3.0109193176031113e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023806244608087293,
+        "step_distance_m": 3.65959103021396e-08
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017138999537564814,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581781379588,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425251245498657,
+          3.011082299053669e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.0023806889556386274,
+        "step_distance_m": 1.3969838619232178e-08
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013129000435583293,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580102587526,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.011920489370823e-05,
+          0.03349834308028221
+        ],
+        "yaw": 0.0023806755932072377,
+        "step_distance_m": 5.820766091346741e-09
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012948000221513212,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580494714137,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425254970788956,
+          3.0120136216282845e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.002380741808802464,
+        "step_distance_m": 2.6824070076258977e-08
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0021065999753773212,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580518264978,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425281047821045,
+          3.0120601877570152e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023807095868741144,
+        "step_distance_m": 4.6566128730773926e-09
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012606000527739525,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811871989054,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526987195015,
+          3.0120834708213806e-05,
+          0.033498331904411316
+        ],
+        "yaw": 0.002380702227137918,
+        "step_distance_m": 8.538886930864464e-09
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001437300001271069,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420582183502334,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425279185175896,
+          3.0114082619547844e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.002380638572707003,
+        "step_distance_m": 9.45475875369084e-09
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001275499991606921,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205798195742496,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0125724151730537e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023808539435416103,
+        "step_distance_m": 1.64520841394733e-08
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012947000213898718,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205812867724126,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0110590159893036e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023806011774766315,
+        "step_distance_m": 1.0373382153261446e-08
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014144000015221536,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420579358940422,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425282910466194,
+          3.011315129697323e-05,
+          0.033498331904411316
+        ],
+        "yaw": 0.0023806311220402883,
+        "step_distance_m": 4.165001232792065e-09
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001463000022340566,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205797895826504,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425262421369553,
+          3.0117807909846306e-05,
+          0.03349832817912102
+        ],
+        "yaw": 0.0023807010629713138,
+        "step_distance_m": 2.2352955042492795e-08
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001846300030592829,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811819054885,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425268009305,
+          3.010779619216919e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.002380620269808952,
+        "step_distance_m": 1.4902980183251202e-08
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001334700034931302,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205796462622815,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425273597240448,
+          3.0123861506581306e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023808541763749446,
+        "step_distance_m": 1.3046828506446673e-08
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014360000495798886,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205813367982516,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0120834708213806e-05,
+          0.03349831700325012
+        ],
+        "yaw": 0.002380761599634734,
+        "step_distance_m": 7.626758780077125e-09
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001284400001168251,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205812856266635,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0120601877570152e-05,
+          0.03349831700325012
+        ],
+        "yaw": 0.0023807376178026887,
+        "step_distance_m": 2.422445888328184e-08
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016904000076465309,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205815747093524,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526614665985,
+          3.011315129697323e-05,
+          0.03349834308028221
+        ],
+        "yaw": 0.00238063601154032,
+        "step_distance_m": 8.436697562785866e-09
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0020815000170841813,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420579914109656,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425262421369553,
+          3.0123861506581306e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.0023808400644638344,
+        "step_distance_m": 1.877140576311831e-08
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013488000258803368,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811959426233,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0121533200144768e-05,
+          0.03349832072854042
+        ],
+        "yaw": 0.0023807262089699673,
+        "step_distance_m": 1.6306458405779267e-08
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013817999861203134,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580466770153,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0121300369501114e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023808197170414225,
+        "step_distance_m": 1.712374064766209e-08
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013637000229209661,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581072430223,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526987195015,
+          3.0121300369501114e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023807390148026138,
+        "step_distance_m": 1.88707769410712e-08
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001618299982510507,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581044993206,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425288498401642,
+          3.0109193176031113e-05,
+          0.03349834680557251
+        ],
+        "yaw": 0.0023806234385402385,
+        "step_distance_m": 2.2472679717111532e-08
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017013000324368477,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581659206859,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0122697353363037e-05,
+          0.03349832817912102
+        ],
+        "yaw": 0.0023806890975406553,
+        "step_distance_m": 1.4946566651019566e-08
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012256999616511166,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205817627876065,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0124792829155922e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023807095868741144,
+        "step_distance_m": 2.0510251275140945e-08
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015887999907135963,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420582761863271,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425273597240448,
+          3.0121998861432076e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023806995750407195,
+        "step_distance_m": 1.1641532182693481e-09
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017587000038474798,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205827833827804,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526614665985,
+          3.011082299053669e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023806253012069174,
+        "step_distance_m": 1.4414831106535075e-08
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014400000218302011,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581839939648,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425256833434105,
+          3.0119670554995537e-05,
+          0.03349831700325012
+        ],
+        "yaw": 0.002380740178969218,
+        "step_distance_m": 2.1572986952378415e-08
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016388999647460878,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581814573249,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425273597240448,
+          3.0118273571133614e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023806309801417164,
+        "step_distance_m": 1.6866970042883622e-08
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  },
+  {
+    "name": "narrow_gate",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.023425273597240448,
+      3.0118273571133614e-05,
+      0.033498335629701614
+    ],
+    "forward_displacement_m": 0.02340543642640114,
+    "min_footprint_clearance_m": 0.4428449808400447,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017025999841280282,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015221000066958368,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205817925825,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0114082619547844e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.002380672424472843,
+        "step_distance_m": 1.5834196176456317e-08
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001242699974682182,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581830581508,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0118273571133614e-05,
+          0.03349832817912102
+        ],
+        "yaw": 0.0023806973376381793,
+        "step_distance_m": 2.3283064365386963e-08
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001292100001592189,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581394734633,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425262421369553,
+          3.0109193176031113e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023806244608087293,
+        "step_distance_m": 3.65959103021396e-08
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013665000442415476,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205825053127756,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425251245498657,
+          3.011082299053669e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.0023806889556386274,
+        "step_distance_m": 1.3969838619232178e-08
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014270999818108976,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811884872603,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.011920489370823e-05,
+          0.03349834308028221
+        ],
+        "yaw": 0.0023806755932072377,
+        "step_distance_m": 5.820766091346741e-09
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012397000100463629,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420582304547156,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425254970788956,
+          3.0120136216282845e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.002380741808802464,
+        "step_distance_m": 2.6824070076258977e-08
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015148999518714845,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581966131407,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425281047821045,
+          3.0120601877570152e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023807095868741144,
+        "step_distance_m": 4.6566128730773926e-09
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014019999653100967,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811871989054,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526987195015,
+          3.0120834708213806e-05,
+          0.033498331904411316
+        ],
+        "yaw": 0.002380702227137918,
+        "step_distance_m": 8.538886930864464e-09
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014973999932408333,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580905369125,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425279185175896,
+          3.0114082619547844e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.002380638572707003,
+        "step_distance_m": 9.45475875369084e-09
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015323000261560082,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581629407033,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0125724151730537e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023808539435416103,
+        "step_distance_m": 1.64520841394733e-08
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012928000069223344,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205820107055316,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0110590159893036e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023806011774766315,
+        "step_distance_m": 1.0373382153261446e-08
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001531599962618202,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420580806806518,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425282910466194,
+          3.011315129697323e-05,
+          0.033498331904411316
+        ],
+        "yaw": 0.0023806311220402883,
+        "step_distance_m": 4.165001232792065e-09
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014291999978013337,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581237448872,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425262421369553,
+          3.0117807909846306e-05,
+          0.03349832817912102
+        ],
+        "yaw": 0.0023807010629713138,
+        "step_distance_m": 2.2352955042492795e-08
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015341999824158847,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811819054885,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425268009305,
+          3.010779619216919e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.002380620269808952,
+        "step_distance_m": 1.4902980183251202e-08
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001375499996356666,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581094128466,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425273597240448,
+          3.0123861506581306e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023808541763749446,
+        "step_distance_m": 1.3046828506446673e-08
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0018307999707758427,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205813367982516,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0120834708213806e-05,
+          0.03349831700325012
+        ],
+        "yaw": 0.002380761599634734,
+        "step_distance_m": 7.626758780077125e-09
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013085000100545585,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205812856266635,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0120601877570152e-05,
+          0.03349831700325012
+        ],
+        "yaw": 0.0023807376178026887,
+        "step_distance_m": 2.422445888328184e-08
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001969000033568591,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205815747093524,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526614665985,
+          3.011315129697323e-05,
+          0.03349834308028221
+        ],
+        "yaw": 0.00238063601154032,
+        "step_distance_m": 8.436697562785866e-09
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001274899987038225,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581361975908,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425262421369553,
+          3.0123861506581306e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.0023808400644638344,
+        "step_distance_m": 1.877140576311831e-08
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014255000278353691,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205811959426233,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425258696079254,
+          3.0121533200144768e-05,
+          0.03349832072854042
+        ],
+        "yaw": 0.0023807262089699673,
+        "step_distance_m": 1.6306458405779267e-08
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001484000007621944,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581914636569,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0121300369501114e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023808197170414225,
+        "step_distance_m": 1.712374064766209e-08
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0019195000058971345,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581072430223,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526987195015,
+          3.0121300369501114e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023807390148026138,
+        "step_distance_m": 1.88707769410712e-08
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013967999839223921,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581044993206,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425288498401642,
+          3.0109193176031113e-05,
+          0.03349834680557251
+        ],
+        "yaw": 0.0023806234385402385,
+        "step_distance_m": 2.2472679717111532e-08
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001554999966174364,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205820211734415,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0122697353363037e-05,
+          0.03349832817912102
+        ],
+        "yaw": 0.0023806890975406553,
+        "step_distance_m": 1.4946566651019566e-08
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013966999831609428,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205821247541977,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425277322530746,
+          3.0124792829155922e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023807095868741144,
+        "step_distance_m": 2.0510251275140945e-08
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0018485999898985028,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581313997026,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425273597240448,
+          3.0121998861432076e-05,
+          0.03349833935499191
+        ],
+        "yaw": 0.0023806995750407195,
+        "step_distance_m": 1.1641532182693481e-09
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013047000393271446,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.442058133551653,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.02342526614665985,
+          3.011082299053669e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023806253012069174,
+        "step_distance_m": 1.4414831106535075e-08
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013150000013411045,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.44205815557927775,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425256833434105,
+          3.0119670554995537e-05,
+          0.03349831700325012
+        ],
+        "yaw": 0.002380740178969218,
+        "step_distance_m": 2.1572986952378415e-08
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012756999931298196,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.4420581814573249,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.023425273597240448,
+          3.0118273571133614e-05,
+          0.033498335629701614
+        ],
+        "yaw": 0.0023806309801417164,
+        "step_distance_m": 1.6866970042883622e-08
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  },
+  {
+    "name": "wide_gate",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.5611274838447571,
+      0.01556476391851902,
+      0.03349895402789116
+    ],
+    "forward_displacement_m": 0.5611076354980469,
+    "min_footprint_clearance_m": 0.08373442883164821,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0018341999966651201,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0021023000008426607,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.04681512340903282,
+          0.00011364277452230453,
+          0.033498458564281464
+        ],
+        "yaw": 0.00468442274766196,
+        "step_distance_m": 0.023389998823404312
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015207999967969954,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.07020524144172668,
+          0.00025109201669692993,
+          0.03349868208169937
+        ],
+        "yaw": 0.006986957534588948,
+        "step_distance_m": 0.023390499874949455
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014738000463694334,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.09359495341777802,
+          0.00044229929335415363,
+          0.03349892795085907
+        ],
+        "yaw": 0.009288516677842931,
+        "step_distance_m": 0.02339048497378826
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016778000281192362,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.11698468774557114,
+          0.0006873286329209805,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590519205398404,
+        "step_distance_m": 0.02339102514088154
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001499700010754168,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.1403742879629135,
+          0.0009862713050097227,
+          0.03349900618195534
+        ],
+        "yaw": 0.013891285506276232,
+        "step_distance_m": 0.02339150942862034
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013078000047244132,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.16376309096813202,
+          0.0013389838859438896,
+          0.03349878638982773
+        ],
+        "yaw": 0.016193443938962635,
+        "step_distance_m": 0.02339150756597519
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.002154399990104139,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.1871507167816162,
+          0.0017455469351261854,
+          0.03349854052066803
+        ],
+        "yaw": 0.018496736796987007,
+        "step_distance_m": 0.023391159251332283
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001587799983099103,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.2105369120836258,
+          0.002205993514508009,
+          0.03349835425615311
+        ],
+        "yaw": 0.02079873286963177,
+        "step_distance_m": 0.02339072711765766
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0017826000112108886,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.23392178118228912,
+          0.0027202549390494823,
+          0.033498309552669525
+        ],
+        "yaw": 0.023099787702745594,
+        "step_distance_m": 0.023390522226691246
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001420999993570149,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.25730499625205994,
+          0.0032882585655897856,
+          0.03349843621253967
+        ],
+        "yaw": 0.025399695077753325,
+        "step_distance_m": 0.023390114307403564
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0016224999562837183,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.2806868851184845,
+          0.003910052590072155,
+          0.03349866718053818
+        ],
+        "yaw": 0.027699752429315622,
+        "step_distance_m": 0.023390155285596848
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012385000009089708,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.3040682375431061,
+          0.00458572618663311,
+          0.03349888324737549
+        ],
+        "yaw": 0.030000850236785812,
+        "step_distance_m": 0.02339114248752594
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013998000067658722,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.32744818925857544,
+          0.005315165966749191,
+          0.03349901735782623
+        ],
+        "yaw": 0.03230102930359028,
+        "step_distance_m": 0.023391298949718475
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015515999984927475,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.3508266508579254,
+          0.006098364945501089,
+          0.03349897637963295
+        ],
+        "yaw": 0.03460143558778851,
+        "step_distance_m": 0.02339157648384571
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012593999854288995,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.37420326471328735,
+          0.0069353836588561535,
+          0.03349876403808594
+        ],
+        "yaw": 0.03689977622597687,
+        "step_distance_m": 0.023391565307974815
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012420000275596976,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.39757758378982544,
+          0.007826132699847221,
+          0.03349851071834564
+        ],
+        "yaw": 0.039197666226123556,
+        "step_distance_m": 0.02339131571352482
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014811999863013625,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.42094939947128296,
+          0.008770518004894257,
+          0.03349832445383072
+        ],
+        "yaw": 0.041495886856079404,
+        "step_distance_m": 0.023390857502818108
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0018287000129930675,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.4443184435367584,
+          0.00976861547678709,
+          0.033498264849185944
+        ],
+        "yaw": 0.0437953908457621,
+        "step_distance_m": 0.023390350863337517
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001485199958551675,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.4676852226257324,
+          0.010820483788847923,
+          0.033498380333185196
+        ],
+        "yaw": 0.04609433551566494,
+        "step_distance_m": 0.02339044213294983
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013986999983899295,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.49104949831962585,
+          0.01192600466310978,
+          0.033498622477054596
+        ],
+        "yaw": 0.04839163237606222,
+        "step_distance_m": 0.023390358313918114
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015557000297121704,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5144112706184387,
+          0.013085195794701576,
+          0.0334988534450531
+        ],
+        "yaw": 0.050690148780380646,
+        "step_distance_m": 0.02339051477611065
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001421299995854497,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5377704501152039,
+          0.014298141933977604,
+          0.033498965203762054
+        ],
+        "yaw": 0.05298882622923562,
+        "step_distance_m": 0.023390648886561394
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012401000130921602,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.5611275434494019,
+          0.015564761124551296,
+          0.03349895775318146
+        ],
+        "yaw": 0.055286740502215555,
+        "step_distance_m": 0.02339141070842743
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.001575400005094707,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.2612254030263966,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.5611275434494019,
+          0.015564758330583572,
+          0.033498916774988174
+        ],
+        "yaw": 0.055286759100475605,
+        "step_distance_m": 0.0
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015199999907054007,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.2612251104948571,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.5611275434494019,
+          0.015564752742648125,
+          0.03349893167614937
+        ],
+        "yaw": 0.05528683721316743,
+        "step_distance_m": 5.963374150042e-08
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014408999704755843,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.26122548671027274,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.5611274838447571,
+          0.015564755536615849,
+          0.03349893167614937
+        ],
+        "yaw": 0.055286807455951575,
+        "step_distance_m": 8.381903171539307e-09
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0014407000271603465,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.26122552743558763,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.5611274838447571,
+          0.0155647499486804,
+          0.03349890932440758
+        ],
+        "yaw": 0.05528668842708719,
+        "step_distance_m": 4.6566128730773926e-09
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012525999918580055,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.26122560974463693,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.5611274838447571,
+          0.015564754605293274,
+          0.03349893540143967
+        ],
+        "yaw": 0.055286744221867565,
+        "step_distance_m": 8.381903171539307e-09
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "BLOCKED",
+          "reason": "observed_corridor_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0021287999697960913,
+          "coverage": 0.0,
+          "nearest_obstacle_m": 0.2612257298248555,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": null,
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.5611274838447571,
+          0.01556476391851902,
+          0.03349895402789116
+        ],
+        "yaw": 0.055286759100475605,
+        "step_distance_m": 1.955777406692505e-08
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  },
+  {
+    "name": "missing_depth",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.11698469519615173,
+      0.0006873365491628647,
+      0.033499035984277725
+    ],
+    "forward_displacement_m": 0.11696486175060272,
+    "min_footprint_clearance_m": null,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015450000064447522,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0012676999904215336,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.04681512340903282,
+          0.00011364277452230453,
+          0.033498458564281464
+        ],
+        "yaw": 0.00468442274766196,
+        "step_distance_m": 0.023389998823404312
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015795000363141298,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.07020524144172668,
+          0.00025109201669692993,
+          0.03349868208169937
+        ],
+        "yaw": 0.006986957534588948,
+        "step_distance_m": 0.023390499874949455
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015452000079676509,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.09359495341777802,
+          0.00044229929335415363,
+          0.03349892795085907
+        ],
+        "yaw": 0.009288516677842931,
+        "step_distance_m": 0.02339048497378826
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013123999815434217,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.11698468774557114,
+          0.0006873286329209805,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590519205398404,
+        "step_distance_m": 0.02339102514088154
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0012502999743446708,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873332895338535,
+          0.03349902853369713
+        ],
+        "yaw": 0.011590531311953343,
+        "step_distance_m": 1.5047778134658074e-08
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0014750999980606139,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.0006873367819935083,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590573219258875,
+        "step_distance_m": 9.041507098572765e-09
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0019221000256948173,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698465794324875,
+          0.0006873353850096464,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590568562891595,
+        "step_distance_m": 2.236265395083592e-08
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0018791000475175679,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873356178402901,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590544349781734,
+        "step_distance_m": 7.4542176875525e-09
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.001310099964030087,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.000687331659719348,
+          0.03349904716014862
+        ],
+        "yaw": 0.011590518274124946,
+        "step_distance_m": 1.666000493116826e-08
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0015974999987520278,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.0006873330567032099,
+          0.033499035984277725
+        ],
+        "yaw": 0.011590524793039144,
+        "step_distance_m": 3.026798367500305e-09
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0017081000260077417,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698470264673233,
+          0.0006873286329209805,
+          0.03349904716014862
+        ],
+        "yaw": 0.011590469847905155,
+        "step_distance_m": 6.984919309616089e-10
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0012787000159732997,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873358506709337,
+          0.033499035984277725
+        ],
+        "yaw": 0.011590530380679885,
+        "step_distance_m": 2.982505264981228e-08
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0017342999926768243,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.000687331659719348,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590523861765688,
+        "step_distance_m": 1.5997684954527358e-08
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.002208300051279366,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873304955661297,
+          0.033499039709568024
+        ],
+        "yaw": 0.01159050057992926,
+        "step_distance_m": 3.023931327561513e-08
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0013736000400967896,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.000687330961227417,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590483817007023,
+        "step_distance_m": 1.5834196176456317e-08
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0019521999638527632,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873342208564281,
+          0.03349902853369713
+        ],
+        "yaw": 0.011590518274124946,
+        "step_distance_m": 1.4902980183251202e-08
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0013475000159814954,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698470264673233,
+          0.0006873381789773703,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590516411578032,
+        "step_distance_m": 3.725290298461914e-09
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0018506000051274896,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873346865177155,
+          0.03349902853369713
+        ],
+        "yaw": 0.011590514549031119,
+        "step_distance_m": 2.2497994578429825e-08
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0013312000082805753,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698471754789352,
+          0.0006873351521790028,
+          0.033499035984277725
+        ],
+        "yaw": 0.01159051082393729,
+        "step_distance_m": 2.2472679717111532e-08
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0013581000384874642,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.000687336316332221,
+          0.03349901735782623
+        ],
+        "yaw": 0.011590559250157034,
+        "step_distance_m": 1.5047778134658074e-08
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0015242000226862729,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698471009731293,
+          0.0006873344536870718,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590521067945317,
+        "step_distance_m": 3.725945063592917e-08
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0016061000060290098,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873300299048424,
+          0.03349902108311653
+        ],
+        "yaw": 0.011590501511202717,
+        "step_distance_m": 1.5205463554934795e-08
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0015424999874085188,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873330567032099,
+          0.03349904716014862
+        ],
+        "yaw": 0.011590521067945317,
+        "step_distance_m": 1.4902980183251202e-08
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0012584999785758555,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.0006873311940580606,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590514549031119,
+        "step_distance_m": 1.3969838619232178e-09
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0014243999612517655,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.0006873379461467266,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590532243226799,
+        "step_distance_m": 7.80590525550906e-09
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.001353300001937896,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873304955661297,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590511755210748,
+        "step_distance_m": 1.6765422827802468e-08
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0014525000005960464,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698470264673233,
+          0.0006873365491628647,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590566700344683,
+        "step_distance_m": 8.786079419564885e-09
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0014359999913722277,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.0006873360835015774,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590570425438507,
+        "step_distance_m": 1.5119656637807566e-08
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 0.0014772999566048384,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "missing",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873365491628647,
+          0.033499035984277725
+        ],
+        "yaw": 0.011590561112703946,
+        "step_distance_m": 3.73255915064874e-08
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  },
+  {
+    "name": "stale_depth",
+    "start": [
+      1.9837170839309692e-05,
+      -1.4319084584712982e-07,
+      0.033498771488666534
+    ],
+    "end": [
+      0.11698469519615173,
+      0.0006873365491628647,
+      0.033499035984277725
+    ],
+    "forward_displacement_m": 0.11696486175060272,
+    "min_footprint_clearance_m": null,
+    "overlap_monitor_samples": 0,
+    "cycles": [
+      {
+        "cycle": 0,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0019952000002376735,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.023425279185175896,
+          3.011990338563919e-05,
+          0.03349832445383072
+        ],
+        "yaw": 0.00238078851737458,
+        "step_distance_m": 0.023405471816658974
+      },
+      {
+        "cycle": 1,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0021484000026248395,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.04681512340903282,
+          0.00011364277452230453,
+          0.033498458564281464
+        ],
+        "yaw": 0.00468442274766196,
+        "step_distance_m": 0.023389998823404312
+      },
+      {
+        "cycle": 2,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013701000134460628,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.07020524144172668,
+          0.00025109201669692993,
+          0.03349868208169937
+        ],
+        "yaw": 0.006986957534588948,
+        "step_distance_m": 0.023390499874949455
+      },
+      {
+        "cycle": 3,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0013809999800287187,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.09359495341777802,
+          0.00044229929335415363,
+          0.03349892795085907
+        ],
+        "yaw": 0.009288516677842931,
+        "step_distance_m": 0.02339048497378826
+      },
+      {
+        "cycle": 4,
+        "gate": {
+          "decision": "CLEAR",
+          "reason": "local_floor_coverage_and_no_observed_obstacle",
+          "horizon_m": 0.45,
+          "age_s": 0.0015109000378288329,
+          "coverage": 1.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05,
+          "uncertainty_m": 0.019406249821186064
+        },
+        "fault": null,
+        "commanded_forward": true,
+        "active_frames": 12,
+        "position": [
+          0.11698468774557114,
+          0.0006873286329209805,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590519205398404,
+        "step_distance_m": 0.02339102514088154
+      },
+      {
+        "cycle": 5,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0013275999808684,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873332895338535,
+          0.03349902853369713
+        ],
+        "yaw": 0.011590531311953343,
+        "step_distance_m": 1.5047778134658074e-08
+      },
+      {
+        "cycle": 6,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0015168000245467,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.0006873367819935083,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590573219258875,
+        "step_distance_m": 9.041507098572765e-09
+      },
+      {
+        "cycle": 7,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001382599992212,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698465794324875,
+          0.0006873353850096464,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590568562891595,
+        "step_distance_m": 2.236265395083592e-08
+      },
+      {
+        "cycle": 8,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0012466000043787,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873356178402901,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590544349781734,
+        "step_distance_m": 7.4542176875525e-09
+      },
+      {
+        "cycle": 9,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001611599989701,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.000687331659719348,
+          0.03349904716014862
+        ],
+        "yaw": 0.011590518274124946,
+        "step_distance_m": 1.666000493116826e-08
+      },
+      {
+        "cycle": 10,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001280799973756,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.0006873330567032099,
+          0.033499035984277725
+        ],
+        "yaw": 0.011590524793039144,
+        "step_distance_m": 3.026798367500305e-09
+      },
+      {
+        "cycle": 11,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001395799976308,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698470264673233,
+          0.0006873286329209805,
+          0.03349904716014862
+        ],
+        "yaw": 0.011590469847905155,
+        "step_distance_m": 6.984919309616089e-10
+      },
+      {
+        "cycle": 12,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0015234999591485,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873358506709337,
+          0.033499035984277725
+        ],
+        "yaw": 0.011590530380679885,
+        "step_distance_m": 2.982505264981228e-08
+      },
+      {
+        "cycle": 13,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0013670999906026,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.000687331659719348,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590523861765688,
+        "step_distance_m": 1.5997684954527358e-08
+      },
+      {
+        "cycle": 14,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0015966999926604,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873304955661297,
+          0.033499039709568024
+        ],
+        "yaw": 0.01159050057992926,
+        "step_distance_m": 3.023931327561513e-08
+      },
+      {
+        "cycle": 15,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0016720000421628,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.000687330961227417,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590483817007023,
+        "step_distance_m": 1.5834196176456317e-08
+      },
+      {
+        "cycle": 16,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0015894999960437,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873342208564281,
+          0.03349902853369713
+        ],
+        "yaw": 0.011590518274124946,
+        "step_distance_m": 1.4902980183251202e-08
+      },
+      {
+        "cycle": 17,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001359699992463,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698470264673233,
+          0.0006873381789773703,
+          0.033499039709568024
+        ],
+        "yaw": 0.011590516411578032,
+        "step_distance_m": 3.725290298461914e-09
+      },
+      {
+        "cycle": 18,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0016173000331037,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873346865177155,
+          0.03349902853369713
+        ],
+        "yaw": 0.011590514549031119,
+        "step_distance_m": 2.2497994578429825e-08
+      },
+      {
+        "cycle": 19,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.002183199976571,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698471754789352,
+          0.0006873351521790028,
+          0.033499035984277725
+        ],
+        "yaw": 0.01159051082393729,
+        "step_distance_m": 2.2472679717111532e-08
+      },
+      {
+        "cycle": 20,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001402199966833,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468774557114,
+          0.000687336316332221,
+          0.03349901735782623
+        ],
+        "yaw": 0.011590559250157034,
+        "step_distance_m": 1.5047778134658074e-08
+      },
+      {
+        "cycle": 21,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0013894000439905,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698471009731293,
+          0.0006873344536870718,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590521067945317,
+        "step_distance_m": 3.725945063592917e-08
+      },
+      {
+        "cycle": 22,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001298199989833,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873300299048424,
+          0.03349902108311653
+        ],
+        "yaw": 0.011590501511202717,
+        "step_distance_m": 1.5205463554934795e-08
+      },
+      {
+        "cycle": 23,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001406199997291,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873330567032099,
+          0.03349904716014862
+        ],
+        "yaw": 0.011590521067945317,
+        "step_distance_m": 1.4902980183251202e-08
+      },
+      {
+        "cycle": 24,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001269800006412,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.0006873311940580606,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590514549031119,
+        "step_distance_m": 1.3969838619232178e-09
+      },
+      {
+        "cycle": 25,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0013795000268146,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.0006873379461467266,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590532243226799,
+        "step_distance_m": 7.80590525550906e-09
+      },
+      {
+        "cycle": 26,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0014067000010982,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698467284440994,
+          0.0006873304955661297,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590511755210748,
+        "step_distance_m": 1.6765422827802468e-08
+      },
+      {
+        "cycle": 27,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001487800036557,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698470264673233,
+          0.0006873365491628647,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590566700344683,
+        "step_distance_m": 8.786079419564885e-09
+      },
+      {
+        "cycle": 28,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.001760600018315,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698468029499054,
+          0.0006873360835015774,
+          0.03349903225898743
+        ],
+        "yaw": 0.011590570425438507,
+        "step_distance_m": 1.5119656637807566e-08
+      },
+      {
+        "cycle": 29,
+        "gate": {
+          "decision": "UNKNOWN",
+          "reason": "invalid_or_stale_depth",
+          "horizon_m": 0.45,
+          "age_s": 1.0012476000119932,
+          "coverage": 0.0,
+          "nearest_obstacle_m": null,
+          "blind_prefix_m": 0.1,
+          "margin_per_side_m": 0.05
+        },
+        "fault": "stale",
+        "commanded_forward": false,
+        "active_frames": 0,
+        "position": [
+          0.11698469519615173,
+          0.0006873365491628647,
+          0.033499035984277725
+        ],
+        "yaw": 0.011590561112703946,
+        "step_distance_m": 3.73255915064874e-08
+      }
+    ],
+    "physical_colliders_enabled": true,
+    "contact_event_sensor_used": false
+  }
+]

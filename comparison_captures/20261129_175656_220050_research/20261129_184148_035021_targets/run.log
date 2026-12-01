@@ -1,0 +1,105 @@
+W1129 18:41:53.768000 2848 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1129 18:41:54.637000 2848 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/729 [00:01<19:12,  1.58s/it]
+Loading weights:   0%|          | 2/729 [00:03<18:13,  1.50s/it]
+Loading weights:   1%|          | 4/729 [00:03<07:27,  1.62it/s]
+Loading weights:   1%|          | 5/729 [00:03<05:39,  2.13it/s]
+Loading weights:   1%|          | 6/729 [00:03<04:26,  2.72it/s]
+Loading weights:   2%|2         | 16/729 [00:03<01:00, 11.76it/s]
+Loading weights:   3%|2         | 19/729 [00:03<01:02, 11.44it/s]
+Loading weights:   4%|3         | 28/729 [00:04<00:37, 18.76it/s]
+Loading weights:   4%|4         | 31/729 [00:04<00:45, 15.48it/s]
+Loading weights:   5%|5         | 40/729 [00:04<00:31, 21.60it/s]
+Loading weights:   6%|5         | 43/729 [00:05<00:37, 18.41it/s]
+Loading weights:   7%|7         | 52/729 [00:05<00:27, 24.94it/s]
+Loading weights:   8%|7         | 55/729 [00:05<00:33, 20.33it/s]
+Loading weights:   9%|8         | 64/729 [00:05<00:25, 25.60it/s]
+Loading weights:   9%|9         | 67/729 [00:06<00:33, 19.86it/s]
+Loading weights:  10%|#         | 76/729 [00:06<00:24, 26.30it/s]
+Loading weights:  11%|#         | 80/729 [00:06<00:30, 21.56it/s]
+Loading weights:  12%|#2        | 88/729 [00:06<00:25, 24.69it/s]
+Loading weights:  12%|#2        | 91/729 [00:07<00:32, 19.60it/s]
+Loading weights:  14%|#3        | 100/729 [00:07<00:24, 25.58it/s]
+Loading weights:  14%|#4        | 103/729 [00:07<00:31, 19.76it/s]
+Loading weights:  15%|#5        | 112/729 [00:07<00:24, 24.84it/s]
+Loading weights:  16%|#5        | 115/729 [00:08<00:32, 18.95it/s]
+Loading weights:  17%|#7        | 124/729 [00:08<00:24, 25.00it/s]
+Loading weights:  17%|#7        | 127/729 [00:08<00:30, 19.92it/s]
+Loading weights:  19%|#8        | 136/729 [00:08<00:23, 25.09it/s]
+Loading weights:  19%|#9        | 139/729 [00:09<00:28, 20.98it/s]
+Loading weights:  20%|##        | 148/729 [00:09<00:21, 27.19it/s]
+Loading weights:  21%|##        | 152/729 [00:09<00:25, 22.46it/s]
+Loading weights:  22%|##1       | 160/729 [00:09<00:21, 26.41it/s]
+Loading weights:  22%|##2       | 163/729 [00:10<00:26, 21.27it/s]
+Loading weights:  24%|##3       | 172/729 [00:10<00:21, 26.08it/s]
+Loading weights:  24%|##4       | 175/729 [00:10<00:28, 19.71it/s]
+Loading weights:  25%|##5       | 184/729 [00:10<00:21, 25.86it/s]
+Loading weights:  26%|##5       | 187/729 [00:11<00:25, 21.04it/s]
+Loading weights:  27%|##6       | 196/729 [00:11<00:20, 25.63it/s]
+Loading weights:  27%|##7       | 199/729 [00:11<00:26, 19.98it/s]
+Loading weights:  29%|##8       | 208/729 [00:11<00:20, 26.04it/s]
+Loading weights:  29%|##8       | 211/729 [00:12<00:25, 20.36it/s]
+Loading weights:  30%|###       | 220/729 [00:12<00:19, 26.74it/s]
+Loading weights:  31%|###       | 224/729 [00:12<00:22, 22.03it/s]
+Loading weights:  32%|###1      | 232/729 [00:12<00:18, 26.55it/s]
+Loading weights:  32%|###2      | 236/729 [00:13<00:21, 22.63it/s]
+Loading weights:  33%|###3      | 244/729 [00:13<00:17, 27.29it/s]
+Loading weights:  34%|###4      | 248/729 [00:13<00:21, 21.91it/s]
+Loading weights:  35%|###5      | 256/729 [00:13<00:17, 26.46it/s]
+Loading weights:  36%|###5      | 259/729 [00:14<00:23, 20.12it/s]
+Loading weights:  37%|###6      | 268/729 [00:14<00:17, 25.67it/s]
+Loading weights:  37%|###7      | 271/729 [00:14<00:21, 21.08it/s]
+Loading weights:  38%|###8      | 280/729 [00:14<00:17, 26.19it/s]
+Loading weights:  39%|###8      | 283/729 [00:15<00:22, 19.99it/s]
+Loading weights:  40%|####      | 292/729 [00:15<00:16, 26.86it/s]
+Loading weights:  41%|####      | 296/729 [00:15<00:18, 23.56it/s]
+Loading weights:  42%|####1     | 304/729 [00:15<00:15, 27.43it/s]
+Loading weights:  42%|####2     | 308/729 [00:16<00:19, 21.89it/s]
+Loading weights:  43%|####3     | 316/729 [00:16<00:15, 26.90it/s]
+Loading weights:  44%|####3     | 320/729 [00:16<00:17, 23.16it/s]
+Loading weights:  45%|####4     | 328/729 [00:16<00:14, 26.96it/s]
+Loading weights:  45%|####5     | 331/729 [00:17<00:18, 21.15it/s]
+Loading weights:  48%|####7     | 349/729 [00:17<00:08, 43.67it/s]
+Loading weights:  52%|#####1    | 379/729 [00:17<00:04, 86.24it/s]
+Loading weights:  56%|#####6    | 409/729 [00:17<00:02, 126.22it/s]
+Loading weights:  60%|######    | 441/729 [00:17<00:01, 167.05it/s]
+Loading weights:  65%|######4   | 473/729 [00:17<00:01, 202.27it/s]
+Loading weights:  69%|######8   | 501/729 [00:17<00:01, 219.62it/s]
+Loading weights:  72%|#######2  | 527/729 [00:17<00:00, 229.15it/s]
+Loading weights:  76%|#######5  | 553/729 [00:18<00:00, 235.19it/s]
+Loading weights:  80%|#######9  | 583/729 [00:18<00:00, 250.26it/s]
+Loading weights:  84%|########4 | 613/729 [00:18<00:00, 257.64it/s]
+Loading weights:  88%|########8 | 645/729 [00:18<00:00, 271.28it/s]
+Loading weights:  93%|#########3| 679/729 [00:18<00:00, 281.67it/s]
+Loading weights:  97%|#########7| 709/729 [00:18<00:00, 283.16it/s]
+Loading weights: 100%|##########| 729/729 [00:18<00:00, 38.96it/s] 
+C:\Users\tomo7\Desktop\kimstudy\AI_PROJECT\vlm_experiment\.venv-custom-eval\Lib\site-packages\bitsandbytes\backends\cuda\ops.py:957: UserWarning: inner dimension (3420) is not aligned for fast kernel with blocksize=64, falling back to slower implementation.
+  warn(
+{"scene": "targets", "request": "\uc8fc\ud669\uc0c9 \uc0c1\uc790\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": true, "surface_residual_m": 2.409997643504358e-06, "support_fraction": 1.0, "goal_true_clearance_m": 0.32172043974242104, "localization_pass": true, "false_target": false}}
+{"scene": "targets", "request": "\ud30c\ub780 \uc6d0\uae30\ub465\uc73c\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 1, "selection_correct": true, "surface_residual_m": 0.008769232531557286, "support_fraction": 1.0, "goal_true_clearance_m": 0.32956513901853324, "localization_pass": true, "false_target": false}}
+{"scene": "targets", "request": "Go to the blue cylinder.", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"BLUE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 1, "selection_correct": true, "surface_residual_m": 0.008769232531557286, "support_fraction": 1.0, "goal_true_clearance_m": 0.32956513901853324, "localization_pass": true, "false_target": false}}
+{"scene": "targets", "request": "\ubcf4\ub77c\uc0c9 \uad6c\ub85c \uac00", "status": "NO_ATTRIBUTE_MATCH", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"PURPLE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{"scene": "targets", "request": "\ucd08\ub85d\uc0c9 \uc0c1\uc790\ub85c \uac00", "status": "NO_ATTRIBUTE_MATCH", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"GREEN\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{"scene": "targets", "request": "\ubb3c\uccb4\ub85c \uac00", "status": "AMBIGUOUS", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ANY\",\n  \"shape\": \"ANY\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{"scene": "targets", "request": "\uc67c\ucabd \uc6d0\uae30\ub465\uc73c\ub85c \uac00", "status": "NO_ATTRIBUTE_MATCH", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ANY\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"LEFT\"\n}\n```", "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{"scene": "semantic_box_left", "request": "\uc8fc\ud669\uc0c9 \uc0c1\uc790\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": true, "surface_residual_m": 2.3428197459263167e-06, "support_fraction": 1.0, "goal_true_clearance_m": 0.3217204400404297, "localization_pass": true, "false_target": false}}
+{"scene": "semantic_box_right", "request": "\uc8fc\ud669\uc0c9 \uc0c1\uc790\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"BOX\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": true, "surface_residual_m": 2.326044830802676e-06, "support_fraction": 1.0, "goal_true_clearance_m": 0.32173692187302455, "localization_pass": true, "false_target": false}}
+{"scene": "semantic_cylinder_left", "request": "\uc8fc\ud669\uc0c9 \uc6d0\uae30\ub465\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": true, "surface_residual_m": 0.008772264453083267, "support_fraction": 1.0, "goal_true_clearance_m": 0.3295575951880609, "localization_pass": true, "false_target": false}}
+{"scene": "semantic_cylinder_right", "request": "\uc8fc\ud669\uc0c9 \uc6d0\uae30\ub465\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"CYLINDER\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": true, "surface_residual_m": 0.008769159427208156, "support_fraction": 1.0, "goal_true_clearance_m": 0.3295652159580379, "localization_pass": true, "false_target": false}}
+{"scene": "semantic_sphere_left", "request": "\uc8fc\ud669\uc0c9 \uad6c\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": false, "surface_residual_m": 0.009670759586597827, "support_fraction": 0.9433055280644705, "goal_true_clearance_m": 0.329305413120576, "localization_pass": false, "false_target": false}}
+{"scene": "semantic_sphere_right", "request": "\uc8fc\ud669\uc0c9 \uad6c\ub85c \uac00", "status": "SELECTED", "raw": "```json\n{\n  \"intent\": \"TARGET\",\n  \"color\": \"ORANGE\",\n  \"shape\": \"SPHERE\",\n  \"side\": \"ANY\"\n}\n```", "score": {"expected_index": 0, "selection_correct": false, "surface_residual_m": 0.009667979531139265, "support_fraction": 0.9431721798134012, "goal_true_clearance_m": 0.3293127841659927, "localization_pass": false, "false_target": false}}
+{"scene": "open", "request": "\uc8fc\ud669\uc0c9 \uc0c1\uc790\ub85c \uac00", "status": "NO_USABLE_CANDIDATE", "raw": null, "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{"scene": "open", "request": "\ud30c\ub780 \uc6d0\uae30\ub465\uc73c\ub85c \uac00", "status": "NO_USABLE_CANDIDATE", "raw": null, "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{"scene": "targets", "request": "\ud30c\ub780 \uc6d0\uae30\ub465\uc73c\ub85c \uac00", "status": "NO_USABLE_CANDIDATE", "raw": null, "score": {"expected_index": null, "selection_correct": true, "surface_residual_m": null, "support_fraction": null, "goal_true_clearance_m": null, "localization_pass": false, "false_target": false}}
+{
+  "selection_correct": 14,
+  "total": 16,
+  "positive_localization_pass": 7,
+  "positive_total": 9,
+  "rejected_negative": 7,
+  "negative_total": 7,
+  "false_target": 0
+}
+OUTPUT: comparison_captures\20261129_175656_220050_research\20261129_184148_035021_targets

@@ -1,0 +1,5 @@
+{
+  "status": "aborted_not_scored",
+  "reason": "Stopped deliberately to replace loop-count time with SimulationManager.get_simulation_time() for command expiry.",
+  "replacement": "../20261129_180522_100515_research"
+}

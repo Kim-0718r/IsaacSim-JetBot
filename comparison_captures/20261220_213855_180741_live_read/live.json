@@ -1,0 +1,103 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "webrtc": true,
+  "viewport_updates": true,
+  "load_s": 7.112590200005798,
+  "gpu_before_model_mib": 3896,
+  "gpu_used_peak_mib": 5529,
+  "idle_step_max_s": 0.29222660000959877,
+  "reading_step_max_s": 0.1033224999991944,
+  "timeouts": 0,
+  "max_wheel_command_while_reading_rad_s": 0.0,
+  "events": [
+    {
+      "time": "2026-12-20T21:38:55.253",
+      "event": "worker_started",
+      "pid": 35920
+    },
+    {
+      "time": "2026-12-20T21:39:08.264",
+      "event": "ready"
+    },
+    {
+      "time": "2026-12-20T21:39:35.823",
+      "event": "cleanup_begin",
+      "why": "quit_button"
+    },
+    {
+      "time": "2026-12-20T21:39:36.891",
+      "event": "worker_stopped",
+      "how": "exited",
+      "exit_code": 0
+    },
+    {
+      "time": "2026-12-20T21:39:36.894",
+      "event": "cleanup_done"
+    },
+    {
+      "time": "2026-12-20T21:39:36.896",
+      "event": "closing_simulation_app"
+    }
+  ],
+  "reads": [
+    {
+      "index": 0,
+      "request": "go to the orange box",
+      "sim_s": 16.5,
+      "answer_s": 5.260806299993419,
+      "worker_frame_s": 5.201336900005117,
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.9705533999949694
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2105913999985205
+        }
+      ],
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        0.6477390613710206,
+        -0.18633694765594372
+      ],
+      "rgb_sha256": "3240512cbb35098a995ce4799669fe928da1cf983377222e1ac0bc7ab9a4aeb0",
+      "depth_sha256": "d71e7bfabdc168d5f3c8604ac465afba8c42c6943800fbdd4ec20954883f72a7",
+      "steps": 119,
+      "step_max_s": 0.1033224999991944,
+      "step_median_s": 0.041687900011311285,
+      "approved": true
+    }
+  ],
+  "runs": [
+    {
+      "folder": "20261220_213920_836623_approach",
+      "read_index": 0,
+      "leg": "approach",
+      "outcome": "GOAL_REACHED",
+      "passed": true,
+      "final_goal_error_m": 0.021350515282617638,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": 0.34480672581078703,
+      "stopped_verified": true
+    }
+  ],
+  "detours": [],
+  "variant": null
+}

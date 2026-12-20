@@ -1,0 +1,272 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "webrtc": true,
+  "viewport_updates": true,
+  "load_s": 7.254766599988216,
+  "gpu_before_model_mib": 3821,
+  "gpu_used_peak_mib": 5573,
+  "idle_step_max_s": 0.3180924999905983,
+  "reading_step_max_s": 0.12842120000277646,
+  "timeouts": 0,
+  "max_wheel_command_while_reading_rad_s": 0.0,
+  "events": [
+    {
+      "time": "2026-12-20T22:13:25.670",
+      "event": "worker_started",
+      "pid": 10520
+    },
+    {
+      "time": "2026-12-20T22:13:38.508",
+      "event": "ready"
+    },
+    {
+      "time": "2026-12-20T22:15:05.946",
+      "event": "cleanup_begin",
+      "why": "quit_button"
+    },
+    {
+      "time": "2026-12-20T22:15:07.124",
+      "event": "worker_stopped",
+      "how": "exited",
+      "exit_code": 0
+    },
+    {
+      "time": "2026-12-20T22:15:07.127",
+      "event": "cleanup_done"
+    },
+    {
+      "time": "2026-12-20T22:15:07.130",
+      "event": "closing_simulation_app"
+    }
+  ],
+  "reads": [
+    {
+      "index": 0,
+      "request": "go to the blue cylinder",
+      "sim_s": 21.866666666666667,
+      "answer_s": 5.216424099999131,
+      "worker_frame_s": 5.171841500006849,
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "green",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.933981099995435
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2190211999986786
+        }
+      ],
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        1.3895720673474623,
+        -0.0028992042096938446
+      ],
+      "rgb_sha256": "48e7c87c3f37e5afa20df79248ed3f371a53288ecda2c15e72bb3834db9c73b4",
+      "depth_sha256": "f2bb93a4931605758b561dd54e86eaa73794d0e8d9b1ad3e10c0933b2dd24dbe",
+      "steps": 118,
+      "step_max_s": 0.12842120000277646,
+      "step_median_s": 0.040307950002897996,
+      "approved": true
+    },
+    {
+      "index": 1,
+      "request": "go to the blue cylinder",
+      "sim_s": 42.13333333333333,
+      "answer_s": 2.2701723000063794,
+      "worker_frame_s": 2.247982000000775,
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.220410499998252
+        }
+      ],
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        1.4027933588450683,
+        -0.1079269766827147
+      ],
+      "rgb_sha256": "214dc5eb06d6ac5cd95897ebf86ccd71d14cf99b524a193c4500221de73f4f4b",
+      "depth_sha256": "5192187238ccf4e7bd9bf290472f7b4e6e6e0fcb4ad37fdf40fe5125b0717ec6",
+      "steps": 51,
+      "step_max_s": 0.10232089999772143,
+      "step_median_s": 0.04002140001102816,
+      "approved": true
+    }
+  ],
+  "runs": [
+    {
+      "folder": "20261220_221357_437736_approach",
+      "read_index": 0,
+      "leg": "approach",
+      "outcome": "BLOCKED_STOP",
+      "passed": false,
+      "final_goal_error_m": 1.1836417496119773,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": 1.5198648323300898,
+      "stopped_verified": true
+    },
+    {
+      "folder": "20261220_221401_060466_approach",
+      "read_index": 0,
+      "leg": "waypoint",
+      "outcome": "GOAL_REACHED",
+      "passed": true,
+      "final_goal_error_m": 0.022457115776263536,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": null,
+      "stopped_verified": true
+    },
+    {
+      "folder": "20261220_221410_181033_approach",
+      "read_index": 0,
+      "leg": "turn",
+      "outcome": "ALIGNED",
+      "passed": false,
+      "final_goal_error_m": 1.0697375668655795,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": null,
+      "stopped_verified": true
+    },
+    {
+      "folder": "20261220_221419_254770_approach",
+      "read_index": 1,
+      "leg": "final",
+      "outcome": "GOAL_REACHED",
+      "passed": true,
+      "final_goal_error_m": 0.0217623565864617,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": 0.3563671087430384,
+      "stopped_verified": true
+    }
+  ],
+  "detours": [
+    {
+      "request": "go to the blue cylinder",
+      "goal_world_xy_m": [
+        1.3895720563018112,
+        -0.0028991764105718862
+      ],
+      "anchor_world_xyz_m": [
+        1.814407699142643,
+        -0.003628716367746349,
+        0.19976167549286086
+      ],
+      "legs": [
+        {
+          "phase": "approach",
+          "outcome": "BLOCKED_STOP"
+        },
+        {
+          "phase": "waypoint",
+          "outcome": "GOAL_REACHED"
+        },
+        {
+          "phase": "turn",
+          "outcome": "ALIGNED"
+        },
+        {
+          "phase": "final",
+          "outcome": "GOAL_REACHED"
+        }
+      ],
+      "bypass": {
+        "direct": {
+          "status": "BLOCKED",
+          "reason": "observed_obstacle_in_swept_area",
+          "length_m": 1.183641749595402,
+          "floor_coverage": 0.9801633605600933,
+          "min_clearance_m": 0.004204861235594548
+        },
+        "waypoint_distance_m": 0.5837395230982448,
+        "rear_observed": false,
+        "left": {
+          "status": "BLOCKED",
+          "reason": "observed_obstacle_in_swept_area",
+          "offset_m": 0.25,
+          "waypoint_world_xy_m": [
+            0.7903841615326774,
+            0.2488080903068985
+          ],
+          "distance_m": 1.2849308749077704,
+          "min_clearance_m": -0.06659582851335785,
+          "first_leg": {
+            "status": "BLOCKED",
+            "reason": "observed_obstacle_in_swept_area",
+            "length_m": 0.6350211262839738,
+            "floor_coverage": 0.6716697936210131,
+            "min_clearance_m": -0.06659582851335785
+          },
+          "second_leg": {
+            "status": "UNKNOWN",
+            "reason": "floor_not_observed",
+            "length_m": 0.6499097486237965,
+            "floor_coverage": 0.6754250386398764,
+            "min_clearance_m": 0.09078889139944657
+          }
+        },
+        "right": {
+          "status": "PASS",
+          "reason": "floor_observed_and_clear",
+          "offset_m": 0.25,
+          "waypoint_world_xy_m": [
+            0.7889603625819501,
+            -0.2511898824855399
+          ],
+          "distance_m": 1.2849308749077701,
+          "min_clearance_m": 0.18901877225848945,
+          "first_leg": {
+            "status": "PASS",
+            "reason": "floor_observed_and_clear",
+            "length_m": 0.6350211262839736,
+            "floor_coverage": 0.9812382739212008,
+            "min_clearance_m": 0.18901877225848945
+          },
+          "second_leg": {
+            "status": "PASS",
+            "reason": "floor_observed_and_clear",
+            "length_m": 0.6499097486237966,
+            "floor_coverage": 0.9953632148377125,
+            "min_clearance_m": 0.22231824344829654
+          }
+        },
+        "shortest_pass": "right"
+      },
+      "waypoint_world_xy_m": [
+        0.7889603625819501,
+        -0.2511898824855399
+      ],
+      "reread": "same_target",
+      "final_goal_world_xy_m": [
+        1.4027933588450683,
+        -0.1079269766827147
+      ],
+      "outcome": "ARRIVED"
+    }
+  ],
+  "variant": "detour"
+}

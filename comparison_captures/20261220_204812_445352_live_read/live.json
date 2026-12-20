@@ -1,0 +1,656 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "webrtc": true,
+  "viewport_updates": true,
+  "motor_commands": false,
+  "load_s": 7.92909000000509,
+  "gpu_before_model_mib": 3897,
+  "gpu_used_peak_mib": 5624,
+  "idle_step_max_s": 0.2755337000126019,
+  "reading_step_max_s": 0.1092888999992283,
+  "timeouts": 0,
+  "max_wheel_command_rad_s": 0.0,
+  "reads": [
+    {
+      "index": 0,
+      "request": "go to the blue cylinder",
+      "sim_s": 18.766666666666666,
+      "answer_s": 5.321451200012234,
+      "worker_frame_s": 5.15917780000018,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913271715783923,
+        0.1821282239661738
+      ],
+      "rgb_sha256": "115696c8efa47836b7005aa716a2036e2c57ce2fe300fb3a4520dc47eb844646",
+      "depth_sha256": "ac097c5ff190193b2ce580cd9575e10b0b8ddfa4928296aeca22efae107b81ae",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.90983089999645
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2291334999899846
+        }
+      ],
+      "steps": 121,
+      "step_max_s": 0.1025493000051938,
+      "step_median_s": 0.04029710000031628
+    },
+    {
+      "index": 1,
+      "request": "go to the blue cylinder",
+      "sim_s": 26.733333333333334,
+      "answer_s": 4.736247499997262,
+      "worker_frame_s": 4.603906699994695,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913271742302213,
+        0.1821281939937248
+      ],
+      "rgb_sha256": "135fddfc544c68c30128ba1b80488e3c6815339311ada55382aa585924bf6028",
+      "depth_sha256": "2ddd522bef7703f6bdd6ae967ef0e174902370e4e80d6ce624fd95fd97b5f530",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.3198678999906406
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.261542799999006
+        }
+      ],
+      "steps": 111,
+      "step_max_s": 0.10274930000014137,
+      "step_median_s": 0.04018309999082703
+    },
+    {
+      "index": 2,
+      "request": "go to the blue cylinder",
+      "sim_s": 32.2,
+      "answer_s": 4.654416599994875,
+      "worker_frame_s": 4.48955019999994,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913272520528926,
+        0.18212822700969553
+      ],
+      "rgb_sha256": "acd564bf5db4f505ca9a74f89e79b9478305deeea64e53f487cfd391c058de6e",
+      "depth_sha256": "438d8bf81de3350504ccf20b14d9aa82ec58fd698ad0490742e0607cd85fb9b0",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2884151000034763
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.173358100000769
+        }
+      ],
+      "steps": 108,
+      "step_max_s": 0.10220150000532158,
+      "step_median_s": 0.04084849999344442
+    },
+    {
+      "index": 3,
+      "request": "go to the orange box",
+      "sim_s": 41.36666666666667,
+      "answer_s": 4.6601088999887,
+      "worker_frame_s": 4.514322599992738,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        0.6477391176011462,
+        -0.18633697681457836
+      ],
+      "rgb_sha256": "8cd20f0787a94f8bffb27a1622b563899276ac8e0dd2beade2a88dcc6c35050e",
+      "depth_sha256": "a3630414dcf03d1e2feb0e9aeb7f3d8d84efed86f6481eaf2fb9cdc22c4a07e5",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.31651299999794
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1701519999915035
+        }
+      ],
+      "steps": 104,
+      "step_max_s": 0.10570430000370834,
+      "step_median_s": 0.041008050000527874
+    },
+    {
+      "index": 4,
+      "request": "go to the green box",
+      "sim_s": 46.8,
+      "answer_s": 4.519805900010397,
+      "worker_frame_s": 4.376493699994171,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "candidate_id": null,
+      "goal_world_xy_m": null,
+      "rgb_sha256": "49f0bb112723878e8290167939cd30592eb1f09f79e2e55c875e169eb60d98c1",
+      "depth_sha256": "e27d4c60c357bf1936672533ecbef9b6dba615f774fc8b33bd0b09e9889a22b9",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1257227000023704
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.226604099996621
+        }
+      ],
+      "steps": 105,
+      "step_max_s": 0.10338489999412559,
+      "step_median_s": 0.04007229999115225
+    },
+    {
+      "index": 5,
+      "request": "go to the object",
+      "sim_s": 54.4,
+      "answer_s": 4.674555399993551,
+      "worker_frame_s": 4.5329687999910675,
+      "status": "REFUSED",
+      "reason": "AMBIGUOUS",
+      "candidate_id": null,
+      "goal_world_xy_m": null,
+      "rgb_sha256": "577481a6894c7319d59f581ac83e319b811c305d918b6f3585115f1cde55bf74",
+      "depth_sha256": "2710c3bab6cfd457de5c5b25297b8889d31b5f182a1542bdec923e9ada171078",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2563299000030383
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2515490999940084
+        }
+      ],
+      "steps": 110,
+      "step_max_s": 0.10285429999930784,
+      "step_median_s": 0.04028824999841163
+    },
+    {
+      "index": 6,
+      "request": "go to the blue cylinder",
+      "sim_s": 62.333333333333336,
+      "answer_s": 4.313400900005945,
+      "worker_frame_s": 4.173832300002687,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913272334717531,
+        0.1821282281174801
+      ],
+      "rgb_sha256": "ff5b9b404515ec8cb75178e901d9618442f7e99a836c353f0fd0c25bbd55e16b",
+      "depth_sha256": "db6f71afa0b557cee4237abeb927548f1f00c6c63ff0e601544fec27825fa1e3",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1712668999971356
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 1.97737499998766
+        }
+      ],
+      "steps": 95,
+      "step_max_s": 0.10482219999539666,
+      "step_median_s": 0.04009389999555424
+    },
+    {
+      "index": 7,
+      "request": "go to the blue cylinder",
+      "sim_s": 65.73333333333333,
+      "answer_s": 4.699127500003669,
+      "worker_frame_s": 4.5010890000121435,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913272275150861,
+        0.18212823235010234
+      ],
+      "rgb_sha256": "96179a5e0fcc1e7265d45d78f9823109333b1f7f254741f155d83b3f3e622c23",
+      "depth_sha256": "eda8a4b570c65bbc3fa2caef2815097e037177c016598391da0714a8c14a4c59",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2255956000008155
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2494599999918137
+        }
+      ],
+      "steps": 105,
+      "step_max_s": 0.1032608999958029,
+      "step_median_s": 0.040960600003018044
+    },
+    {
+      "index": 8,
+      "request": "go to the blue cylinder",
+      "sim_s": 69.46666666666667,
+      "answer_s": 4.49470690000453,
+      "worker_frame_s": 4.3308956999972,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913272516990249,
+        0.18212822599072329
+      ],
+      "rgb_sha256": "63048fabd31eb920f2d5eccef9f88b7d65bd93aaf245f3acac6b7fbc6d45fec8",
+      "depth_sha256": "4ce9176e5237454c5fec12df32894b330ef1e1934aba24bef50337a3cdf2403e",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1862513000087347
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1212609999929555
+        }
+      ],
+      "steps": 102,
+      "step_max_s": 0.1092888999992283,
+      "step_median_s": 0.04004764999990584
+    },
+    {
+      "index": 9,
+      "request": "go to the blue cylinder",
+      "sim_s": 73.1,
+      "answer_s": 4.718176800000947,
+      "worker_frame_s": 4.577176900013001,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913271826442805,
+        0.18212820004492195
+      ],
+      "rgb_sha256": "38fa1732c3ad4a4585df1d1bfacb5361eb0152a424bc17d9afbd1d99f74e32c5",
+      "depth_sha256": "467590dad7f24f5b16d963036a2ca1b49688e98659f97a296d10e56def45a90c",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.326686999993399
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.224709600006463
+        }
+      ],
+      "steps": 109,
+      "step_max_s": 0.10325600000214763,
+      "step_median_s": 0.0401547999936156
+    },
+    {
+      "index": 10,
+      "request": "go to the blue cylinder",
+      "sim_s": 76.96666666666667,
+      "answer_s": 4.507029500004137,
+      "worker_frame_s": 4.292339199993876,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913272487099598,
+        0.18212821362640944
+      ],
+      "rgb_sha256": "69061bc83f34ba1583d2f876b787ded489185ac39fcf11feec0ec73b18341e95",
+      "depth_sha256": "2ef06251a38c42f71b059f6681898655460fef49b7856bc515ae869addd96a11",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1848766999901272
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.080455200004508
+        }
+      ],
+      "steps": 97,
+      "step_max_s": 0.10500349999347236,
+      "step_median_s": 0.04004000000713859
+    },
+    {
+      "index": 11,
+      "request": "go to the blue cylinder",
+      "sim_s": 80.43333333333334,
+      "answer_s": 4.710995500005083,
+      "worker_frame_s": 4.552341999995406,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913271633126318,
+        0.18212821403052726
+      ],
+      "rgb_sha256": "26449478bc577a71e8340ca09065a1390fc3212dd63a1c9750f5999b71bf786c",
+      "depth_sha256": "0ed1a939c484aa592a8bad797d6f194ead4bc0ac061f5a81aeefe6a89235182f",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.219259699995746
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.303339199992479
+        }
+      ],
+      "steps": 107,
+      "step_max_s": 0.10296640000888146,
+      "step_median_s": 0.04050730000017211
+    },
+    {
+      "index": 12,
+      "request": "go to the blue cylinder",
+      "sim_s": 84.23333333333333,
+      "answer_s": 4.616677199999685,
+      "worker_frame_s": 4.421704700012924,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913271719130468,
+        0.18212820698456542
+      ],
+      "rgb_sha256": "5660226bd6410b0ab78bb52e206ea912a6c0f556204de9113ebc7b65f63a6dc5",
+      "depth_sha256": "70318d9ebf76283e85b7e6254961b21c298e593d5b6c880495d837dd068152b8",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.240156100000604
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1562936999980593
+        }
+      ],
+      "steps": 109,
+      "step_max_s": 0.100709199992707,
+      "step_median_s": 0.03992149999248795
+    },
+    {
+      "index": 13,
+      "request": "go to the blue cylinder",
+      "sim_s": 88.1,
+      "answer_s": 4.635412000003271,
+      "worker_frame_s": 4.438870300000417,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C1",
+      "goal_world_xy_m": [
+        0.6913272657749963,
+        0.18212821722297745
+      ],
+      "rgb_sha256": "50a8c213afc505ec53c0de8e32b7a2972038a9fded7568c99f558d95449e79b9",
+      "depth_sha256": "27c6c74049fcc23ec979bc83baac9f597f21991f29af9f76af033c8a328424a2",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2492951000022003
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.166549700006726
+        }
+      ],
+      "steps": 106,
+      "step_max_s": 0.10352859999693464,
+      "step_median_s": 0.04019605000212323
+    },
+    {
+      "index": 14,
+      "request": "go to the blue cylinder",
+      "sim_s": 6.833333333333333,
+      "answer_s": 4.681710099990596,
+      "worker_frame_s": 4.514852200009045,
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        0.45536332824743875,
+        -0.18263051702981614
+      ],
+      "rgb_sha256": "de062173ec65b6aaf6a74012b5f8a64f7b9a82a39b05f59686dd3caee4b95335",
+      "depth_sha256": "a7b3da355742dcfbd9799dcf08bdade1f110a762f65bf2b33f5896b7019bec40",
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "orange",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.1886582000006456
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.3033790000044974
+        }
+      ],
+      "steps": 108,
+      "step_max_s": 0.1044666999951005,
+      "step_median_s": 0.04013950000080513
+    }
+  ],
+  "robot_drift_m": 5.707913253161223e-09,
+  "worker_exit_code": 2
+}

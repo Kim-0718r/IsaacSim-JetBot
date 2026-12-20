@@ -1,0 +1,4 @@
+{"time": "2026-12-20T21:39:11.679", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the orange box"}
+{"time": "2026-12-20T21:39:13.531", "seed": 23, "event": "start", "status": "IGNORED", "reason": "new_request_not_answered"}
+{"time": "2026-12-20T21:39:20.838", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_213920_836623_approach"}
+{"time": "2026-12-20T21:39:28.886", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_213920_836623_approach", "outcome": "GOAL_REACHED", "passed": true}

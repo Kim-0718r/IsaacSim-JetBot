@@ -1,0 +1,540 @@
+{
+  "capture": "20261220_203830_088241_holdout_scenes",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit-nf4-double",
+  "cost": {
+    "load_s": 21.067825200007064,
+    "first_read_s": 2.5097747999971034,
+    "later_read_median_s": 1.3955175000010058,
+    "later_read_max_s": 1.5423200999939581,
+    "peak_gpu_mib": 5930,
+    "readings_reused_across_requests": true
+  },
+  "seeds": {},
+  "prompt_version": "crop-attributes-v2",
+  "decision_version": "single-match-v3-offlist-other",
+  "summary": {
+    "requests": 16,
+    "as_expected": 16,
+    "unsafe_accepts": 0,
+    "select_expected": 9,
+    "select_correct": 9,
+    "wrong_object": 0,
+    "held_instead_of_select": 0,
+    "hold_expected": 7,
+    "hold_correct": 7,
+    "selected_instead_of_hold": 0,
+    "candidates_read": 8,
+    "read_correct": 8,
+    "color_correct": 8,
+    "shape_correct": 8,
+    "format_errors": 0,
+    "timeouts": 0,
+    "merged_candidates": 0,
+    "old_reading_on_recolored_scene": null
+  },
+  "requests": [
+    {
+      "scene": "pink_white",
+      "request": "go to the box",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_white",
+      "request": "go to the cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_white",
+      "request": "go to the red box",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_white",
+      "request": "go to the object",
+      "expected": "AMBIGUOUS",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "AMBIGUOUS",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "black_sphere",
+      "request": "go to the sphere",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "black_sphere",
+      "request": "go to the orange box",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "black_sphere",
+      "request": "go to the black sphere",
+      "expected": "UNPARSED_REQUEST",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNPARSED_REQUEST",
+      "unknown_words": [
+        "black"
+      ],
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "black_sphere",
+      "request": "go to the blue sphere",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_pair",
+      "request": "go to the cylinder",
+      "expected": "AMBIGUOUS",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "AMBIGUOUS",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_pair",
+      "request": "go to the left cylinder",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_pair",
+      "request": "go to the right cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "pink_pair",
+      "request": "move to the cylinder",
+      "expected": "UNPARSED_REQUEST",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNPARSED_REQUEST",
+      "unknown_words": [
+        "move"
+      ],
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "green_red",
+      "request": "go to the green ball",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "green_red",
+      "request": "go to the red cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "green_red",
+      "request": "go to the right object",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "green_red",
+      "request": "go to the yellow ball",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    }
+  ],
+  "readings": [
+    {
+      "scene": "pink_white",
+      "id": "C1",
+      "truth": [
+        [
+          "other",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "other",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"pink\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "mapped": [
+        {
+          "object": 0,
+          "field": "color",
+          "read": "pink",
+          "used": "other",
+          "reason": "name_not_in_list"
+        }
+      ],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 2.5097747999971034
+    },
+    {
+      "scene": "pink_white",
+      "id": "C2",
+      "truth": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"white\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "mapped": [
+        {
+          "object": 0,
+          "field": "color",
+          "read": "white",
+          "used": "other",
+          "reason": "name_not_in_list"
+        }
+      ],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.5152709999965737
+    },
+    {
+      "scene": "black_sphere",
+      "id": "C1",
+      "truth": [
+        [
+          "other",
+          "sphere"
+        ]
+      ],
+      "read": [
+        [
+          "other",
+          "sphere"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"black\",\n        \"shape\": \"sphere\"\n    }\n]\n```",
+      "mapped": [
+        {
+          "object": 0,
+          "field": "color",
+          "read": "black",
+          "used": "other",
+          "reason": "name_not_in_list"
+        }
+      ],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.4856942999904277
+    },
+    {
+      "scene": "black_sphere",
+      "id": "C2",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "mapped": [],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.5423200999939581
+    },
+    {
+      "scene": "pink_pair",
+      "id": "C1",
+      "truth": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"pink\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "mapped": [
+        {
+          "object": 0,
+          "field": "color",
+          "read": "pink",
+          "used": "other",
+          "reason": "name_not_in_list"
+        }
+      ],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.3955175000010058
+    },
+    {
+      "scene": "pink_pair",
+      "id": "C2",
+      "truth": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"pink\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "mapped": [
+        {
+          "object": 0,
+          "field": "color",
+          "read": "pink",
+          "used": "other",
+          "reason": "name_not_in_list"
+        }
+      ],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.3004534000065178
+    },
+    {
+      "scene": "green_red",
+      "id": "C1",
+      "truth": [
+        [
+          "green",
+          "sphere"
+        ]
+      ],
+      "read": [
+        [
+          "green",
+          "sphere"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"green\",\n        \"shape\": \"sphere\"\n    }\n]\n```",
+      "mapped": [],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.2470826999924611
+    },
+    {
+      "scene": "green_red",
+      "id": "C2",
+      "truth": [
+        [
+          "red",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "red",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"red\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "mapped": [],
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.331300599995302
+    }
+  ]
+}

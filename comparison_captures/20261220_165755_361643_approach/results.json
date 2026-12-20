@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "passed": true,
+  "request": "click floor",
+  "live_vlm": false,
+  "controller_version": "approach_v6_click_goal",
+  "selection_report": null,
+  "selection_report_sha256": null,
+  "limits": "Seeded box/cylinder placement; simulator pose; straight approach only; no rear camera or route planner.",
+  "seed": 2,
+  "selection": {
+    "status": "ACCEPTED",
+    "reason": null,
+    "kind": "floor",
+    "pixel_uv": [
+      262,
+      144
+    ],
+    "goal_world_xy_m": [
+      0.6044343606288006,
+      0.1507524314683419
+    ],
+    "anchor_world_xyz_m": null,
+    "bbox_xyxy": null,
+    "case": "floor"
+  },
+  "depth_frame_info": {},
+  "outcome": "GOAL_REACHED",
+  "start": [
+    1.9844621419906616e-05,
+    -1.4505349099636078e-07,
+    0.03349876403808594
+  ],
+  "end": [
+    0.583399772644043,
+    0.14418825507164001,
+    0.033498238772153854
+  ],
+  "goal_world_xy_m": [
+    0.6044343606288006,
+    0.1507524314683419
+  ],
+  "final_goal_error_m": 0.02203502447140755,
+  "actual_target_clearance_m": null,
+  "overlap_samples": 0,
+  "min_footprint_clearance_m": 0.3110537516421963,
+  "stopped_verified": true,
+  "stop_drift_m": 2.9802322387695312e-08,
+  "brake_sim_s": 0.033333333333333215,
+  "brake_distance_m": 6.143906006172983e-08,
+  "stop_observation_sim_s": 1.5000000000000009,
+  "actual_wheel_rad_s": [
+    0.07410214841365814,
+    0.09769076853990555
+  ],
+  "cycles": 24,
+  "forward_starts_from_rest": 1,
+  "turn_starts_from_rest": 1,
+  "drive_sim_s": 3.5666666666666664,
+  "drive_wall_s": 5.288830199991935
+}

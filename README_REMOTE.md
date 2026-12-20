@@ -42,14 +42,14 @@ C:\Users\tomo7\Desktop\kimstudy\IssacSim_Standalone
 Use **Terminal -> Run Task**:
 
 - `Isaac Sim: START current Python file (SSH-safe)`
-- `Isaac Sim: START default my_application.py (SSH-safe)`
+- `Isaac Sim: START default jetbot_approach.py (SSH-safe)`
 - `Isaac Sim: STATUS / LOG`
 - `Isaac Sim: STOP`
 
 Or use the terminal:
 
 ```powershell
-# Default file: my_application.py
+# Default file: jetbot_approach.py
 .\start_remote.bat
 
 # Any Python file inside this project
@@ -62,8 +62,8 @@ Or use the terminal:
 Wait about 40-90 seconds, then check the status log for
 `Isaac Sim Standalone + WebRTC is ready.`
 
-Do not run `run_my_application.bat` directly through SSH. Direct execution is
-only for a terminal on the physical Windows desktop.
+Use `start_remote.bat` through SSH to launch Isaac Sim in the interactive
+Windows desktop session.
 
 ## Running a newly created `.py` file
 

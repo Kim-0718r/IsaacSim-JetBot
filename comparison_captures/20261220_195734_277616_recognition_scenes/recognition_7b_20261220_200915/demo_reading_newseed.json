@@ -1,0 +1,63 @@
+{
+  "capture": "20261220_195734_277616_recognition_scenes",
+  "scene": "newseed",
+  "seed": null,
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "prompt_version": "crop-attributes-v2",
+  "rgb_sha256": "fb624528c83d41bba7d9df88d3559c8ae013aa59694e16f6178d330df3c4c5c9",
+  "depth_sha256": "c3428ad76b3b2a2182e0de6eeea631ce1fc8355a1fac399e323f29aae944b3ed",
+  "candidates": [
+    {
+      "anchor": [
+        1.072839810309799,
+        0.45983023987947996,
+        0.20783264983801886
+      ],
+      "bbox_xyxy": [
+        164,
+        36,
+        265,
+        123
+      ],
+      "appearance": [
+        209.0,
+        123.0,
+        69.0
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "objects": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read_s": 2.8530248000024585
+    },
+    {
+      "anchor": [
+        1.20484494214304,
+        -0.31991471286580886,
+        0.20627450108262502
+      ],
+      "bbox_xyxy": [
+        349,
+        46,
+        420,
+        121
+      ],
+      "appearance": [
+        63.0,
+        158.0,
+        209.0
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"blue\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "objects": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "read_s": 1.6684471999906236
+    }
+  ]
+}

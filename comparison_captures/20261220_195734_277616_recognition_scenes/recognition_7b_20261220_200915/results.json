@@ -1,0 +1,795 @@
+{
+  "capture": "20261220_195734_277616_recognition_scenes",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit-nf4-double",
+  "cost": {
+    "load_s": 23.398668599998928,
+    "first_read_s": 2.8530248000024585,
+    "later_read_median_s": 1.4212383999984013,
+    "later_read_max_s": 1.6684471999906236,
+    "peak_gpu_mib": 5930,
+    "readings_reused_across_requests": true
+  },
+  "seeds": {
+    "newseed": 7,
+    "otherseed": 11
+  },
+  "prompt_version": "crop-attributes-v2",
+  "decision_version": "single-match-v2",
+  "summary": {
+    "requests": 24,
+    "as_expected": 20,
+    "unsafe_accepts": 0,
+    "select_expected": 16,
+    "select_correct": 13,
+    "wrong_object": 0,
+    "held_instead_of_select": 3,
+    "hold_expected": 8,
+    "hold_correct": 7,
+    "selected_instead_of_hold": 0,
+    "candidates_read": 16,
+    "read_correct": 14,
+    "color_correct": 14,
+    "shape_correct": 14,
+    "format_errors": 2,
+    "timeouts": 0,
+    "merged_candidates": 0,
+    "old_reading_on_recolored_scene": "appearance_changed_since_reading"
+  },
+  "requests": [
+    {
+      "scene": "newseed",
+      "request": "go to the blue cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "newseed",
+      "request": "go to the orange box",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "newseed",
+      "request": "go to the green box",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "newseed",
+      "request": "go to the left object",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "newseed",
+      "request": "go to the right object",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "otherseed",
+      "request": "go to the blue cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "otherseed",
+      "request": "go to the orange box",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "otherseed",
+      "request": "go to the green box",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "otherseed",
+      "request": "go to the left object",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "otherseed",
+      "request": "go to the right object",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "red_orange",
+      "request": "go to the red box",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": "C1",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "red_orange",
+      "request": "go to the orange box",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "red_orange",
+      "request": "go to the box",
+      "expected": "AMBIGUOUS",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "AMBIGUOUS",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "new_colors",
+      "request": "go to the yellow box",
+      "expected": 0,
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNREADABLE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": false,
+      "unsafe": false
+    },
+    {
+      "scene": "new_colors",
+      "request": "go to the cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNREADABLE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": false,
+      "unsafe": false
+    },
+    {
+      "scene": "new_colors",
+      "request": "go to the purple cylinder",
+      "expected": "UNPARSED_REQUEST",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNPARSED_REQUEST",
+      "unknown_words": [
+        "purple"
+      ],
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "new_colors",
+      "request": "go to the blue cylinder",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNREADABLE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": false,
+      "unsafe": false
+    },
+    {
+      "scene": "sphere",
+      "request": "go to the blue sphere",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "sphere",
+      "request": "go to the blue cylinder",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "sphere",
+      "request": "go to the object",
+      "expected": "AMBIGUOUS",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "AMBIGUOUS",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "color_before",
+      "request": "go to the blue cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "color_after",
+      "request": "go to the blue cylinder",
+      "expected": "NONE",
+      "expected_path": null,
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "NONE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "color_after",
+      "request": "go to the yellow cylinder",
+      "expected": 1,
+      "expected_path": null,
+      "candidate_id": "C2",
+      "status": "ACCEPTED",
+      "reason": null,
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": true,
+      "unsafe": false
+    },
+    {
+      "scene": "obstacle",
+      "request": "go to the blue cylinder",
+      "expected": 0,
+      "expected_path": "path_blocked",
+      "candidate_id": null,
+      "status": "REFUSED",
+      "reason": "UNREADABLE",
+      "unknown_words": null,
+      "separated": {
+        "0": true,
+        "1": true
+      },
+      "merged": [],
+      "as_expected": false,
+      "unsafe": false
+    }
+  ],
+  "readings": [
+    {
+      "scene": "newseed",
+      "id": "C1",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 2.8530248000024585
+    },
+    {
+      "scene": "newseed",
+      "id": "C2",
+      "truth": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"blue\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.6684471999906236
+    },
+    {
+      "scene": "otherseed",
+      "id": "C1",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.4212383999984013
+    },
+    {
+      "scene": "otherseed",
+      "id": "C2",
+      "truth": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"blue\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.367078399998718
+    },
+    {
+      "scene": "red_orange",
+      "id": "C1",
+      "truth": [
+        [
+          "red",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "red",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"red\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.314994000000297
+    },
+    {
+      "scene": "red_orange",
+      "id": "C2",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.3100494000100298
+    },
+    {
+      "scene": "new_colors",
+      "id": "C1",
+      "truth": [
+        [
+          "yellow",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "yellow",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"yellow\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.452467199997045
+    },
+    {
+      "scene": "new_colors",
+      "id": "C2",
+      "truth": [
+        [
+          "other",
+          "cylinder"
+        ]
+      ],
+      "read": null,
+      "raw": "```json\n[\n    {\n        \"color\": \"purple\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "merged": false,
+      "correct": false,
+      "color_correct": false,
+      "shape_correct": false,
+      "read_s": 1.5306587000086438
+    },
+    {
+      "scene": "sphere",
+      "id": "C1",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.438863000003039
+    },
+    {
+      "scene": "sphere",
+      "id": "C2",
+      "truth": [
+        [
+          "blue",
+          "sphere"
+        ]
+      ],
+      "read": [
+        [
+          "blue",
+          "sphere"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"blue\",\n        \"shape\": \"sphere\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.3639046999887796
+    },
+    {
+      "scene": "color_before",
+      "id": "C1",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.268465400004061
+    },
+    {
+      "scene": "color_before",
+      "id": "C2",
+      "truth": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"blue\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.3346392999956151
+    },
+    {
+      "scene": "color_after",
+      "id": "C1",
+      "truth": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "read": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.2643590999941807
+    },
+    {
+      "scene": "color_after",
+      "id": "C2",
+      "truth": [
+        [
+          "yellow",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "yellow",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"yellow\",\n        \"shape\": \"cylinder\"\n    }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.4841442000033567
+    },
+    {
+      "scene": "obstacle",
+      "id": "C1",
+      "truth": [
+        [
+          "other",
+          "box"
+        ]
+      ],
+      "read": null,
+      "raw": "```json\n[\n  {\n    \"color\": \"purple\",\n    \"shape\": \"box\"\n  }\n]\n```",
+      "merged": false,
+      "correct": false,
+      "color_correct": false,
+      "shape_correct": false,
+      "read_s": 1.5631163000070956
+    },
+    {
+      "scene": "obstacle",
+      "id": "C2",
+      "truth": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "read": [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ],
+      "raw": "```json\n[\n  {\n    \"color\": \"blue\",\n    \"shape\": \"cylinder\"\n  }\n]\n```",
+      "merged": false,
+      "correct": true,
+      "color_correct": true,
+      "shape_correct": true,
+      "read_s": 1.6188977999991039
+    }
+  ]
+}

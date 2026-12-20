@@ -1,0 +1,9 @@
+{"time": "2026-12-20T21:40:48.741", "seed": 23, "event": "reset", "status": "DONE"}
+{"time": "2026-12-20T21:40:55.801", "seed": 23, "event": "reset", "status": "DONE"}
+{"time": "2026-12-20T21:41:08.939", "seed": 23, "event": "stop", "status": "DONE"}
+{"time": "2026-12-20T21:41:11.004", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T21:41:15.728", "seed": 23, "event": "stop", "status": "DONE"}
+{"time": "2026-12-20T21:41:16.881", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T21:41:18.471", "seed": 23, "event": "stop", "status": "DONE"}
+{"time": "2026-12-20T21:41:20.260", "seed": 23, "event": "start", "status": "IGNORED", "reason": "stop"}
+{"time": "2026-12-20T21:41:26.389", "seed": 23, "event": "start", "status": "IGNORED", "reason": "stop"}

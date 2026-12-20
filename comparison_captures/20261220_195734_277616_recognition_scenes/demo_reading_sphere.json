@@ -1,0 +1,65 @@
+{
+  "capture": "20261220_195734_277616_recognition_scenes",
+  "scene": "sphere",
+  "seed": null,
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "prompt_version": "crop-attributes-v2",
+  "rgb_sha256": "711d86729c70cfbe67bcb07d716345e30477bed1695c52fce0edcc88cbe9109d",
+  "depth_sha256": "3b781615f389efced3dffe7ad8b120f318a70d152f8ee1e49349079a88f3d709",
+  "candidates": [
+    {
+      "anchor": [
+        1.0200028750175978,
+        0.3743999750741611,
+        0.20884565901431915
+      ],
+      "bbox_xyxy": [
+        173,
+        35,
+        284,
+        123
+      ],
+      "appearance": [
+        205.0,
+        119.0,
+        67.0
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"orange\",\n        \"shape\": \"box\"\n    }\n]\n```",
+      "objects": [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      "mapped": [],
+      "read_s": 1.261895799994818
+    },
+    {
+      "anchor": [
+        1.066970338569933,
+        -0.3593620496792018,
+        0.18264608829363577
+      ],
+      "bbox_xyxy": [
+        363,
+        46,
+        439,
+        122
+      ],
+      "appearance": [
+        64.0,
+        156.0,
+        206.0
+      ],
+      "raw": "```json\n[\n    {\n        \"color\": \"blue\",\n        \"shape\": \"sphere\"\n    }\n]\n```",
+      "objects": [
+        [
+          "blue",
+          "sphere"
+        ]
+      ],
+      "mapped": [],
+      "read_s": 1.2253280000004452
+    }
+  ]
+}

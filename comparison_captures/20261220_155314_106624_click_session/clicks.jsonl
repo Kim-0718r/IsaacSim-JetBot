@@ -1,0 +1,21 @@
+{"click": 1, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "object", "pixel_uv": [247, 99], "goal_world_xy_m": [0.5580221464048614, 0.16473217948042448], "anchor_world_xyz_m": [0.9646707563434584, 0.28364180852488186, 0.20989755227681833], "bbox_xyxy": [201, 27, 291, 124]}
+{"click": 2, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [547, 211], "goal_world_xy_m": [0.24022716681545092, -0.21427198502915729], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 3, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [319, 117], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 4, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [322, 113], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 5, "seed": 3, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [320, 107], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 6, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [318, 114], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 7, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [320, 111], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 8, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [321, 108], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 9, "seed": 3, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [319, 105], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 10, "seed": 3, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [320, 97], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 11, "seed": 3, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [321, 91], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 12, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [320, 110], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 13, "seed": 3, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [334, 131], "goal_world_xy_m": [0.9050714367980186, -0.05802309910474388], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 14, "seed": 3, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [306, 132], "goal_world_xy_m": [0.8710920988956132, 0.05204687136517593], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 15, "seed": 3, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [318, 129], "goal_world_xy_m": [0.98202799658937, 0.006622011972554037], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 16, "seed": 3, "status": "REFUSED", "reason": "goal_area_hidden", "kind": "floor", "pixel_uv": [319, 120], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 17, "seed": 3, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [318, 125], "goal_world_xy_m": [1.1856366137999752, 0.00804644795468668], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 18, "seed": 3, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [316, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 19, "seed": 3, "status": "REFUSED", "reason": "goal_area_hidden", "kind": "floor", "pixel_uv": [318, 120], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 20, "seed": 3, "status": "REFUSED", "reason": "goal_area_hidden", "kind": "floor", "pixel_uv": [320, 119], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 21, "seed": 3, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [319, 122], "goal_world_xy_m": [1.4069184596241828, 0.0032745135088222176], "anchor_world_xyz_m": null, "bbox_xyxy": null}

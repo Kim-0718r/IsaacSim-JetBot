@@ -19,3 +19,6 @@ venv/
 *.key
 
 # Experiment captures, depth arrays, reports and archived logs are included.
+
+# Kept logs of earlier remote runs
+isaac_logs/

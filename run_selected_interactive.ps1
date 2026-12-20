@@ -5,12 +5,15 @@ $projectPrefix = $projectDir.TrimEnd("\") + "\"
 $isaacRoot = "C:\Users\tomo7\Desktop\Issacsim"
 $pythonBat = Join-Path $isaacRoot "python.bat"
 $selectionFile = Join-Path $projectDir ".isaac_launch.json"
+$mode = ""
 $logFile = Join-Path $projectDir "isaac_interactive.log"
 
 if (Test-Path -LiteralPath $selectionFile) {
-    $selected = (Get-Content -LiteralPath $selectionFile -Raw | ConvertFrom-Json).script
+    $selection = Get-Content -LiteralPath $selectionFile -Raw | ConvertFrom-Json
+    $selected = $selection.script
+    if ($selection.mode -match "^[a-z_]+$") { $mode = $selection.mode }
 } else {
-    $selected = Join-Path $projectDir "my_application.py"
+    $selected = Join-Path $projectDir "jetbot_approach.py"
 }
 
 $script = [System.IO.Path]::GetFullPath($selected)
@@ -22,6 +25,13 @@ if ([System.IO.Path]::GetExtension($script) -ne ".py" -or -not (Test-Path -Liter
 }
 if (-not (Test-Path -LiteralPath $pythonBat -PathType Leaf)) {
     throw "Isaac Sim python.bat not found: $pythonBat"
+}
+
+if (Test-Path -LiteralPath $logFile) {
+    $logDir = Join-Path $projectDir "isaac_logs"
+    New-Item -ItemType Directory -Force -Path $logDir | Out-Null
+    $stamp = (Get-Item -LiteralPath $logFile).LastWriteTime.ToString("yyyyMMdd_HHmmss")
+    Copy-Item -LiteralPath $logFile -Destination (Join-Path $logDir "isaac_$stamp.log") -Force
 }
 
 @(
@@ -36,7 +46,7 @@ try {
     # PowerShell's native *>> operator converts output to UTF-16, and Out-File
     # keeps the log exclusively locked for the whole simulation.  Raw cmd
     # redirection avoids both problems, so status_remote.ps1 can tail the log.
-    $cmdLine = 'call "{0}" "{1}" >> "{2}" 2>&1' -f $pythonBat, $script, $logFile
+    $cmdLine = 'call "{0}" "{1}" {3} >> "{2}" 2>&1' -f $pythonBat, $script, $logFile, $mode
     & $env:ComSpec /d /s /c $cmdLine
     $exitCode = $LASTEXITCODE
 } catch {

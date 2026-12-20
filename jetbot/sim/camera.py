@@ -83,17 +83,6 @@ def read_depth(sensor):
     return depth.astype(np.float32, copy=True)
 
 
-def add_visual_markers(stage):
-    for name, lateral, color in (
-        ("LeftMarker", 0.24, (1.0, 0.12, 0.04)),
-        ("RightMarker", -0.24, (0.04, 0.35, 1.0)),
-    ):
-        cube = UsdGeom.Cube.Define(stage, f"/World/{name}")
-        cube.CreateSizeAttr(0.16)
-        cube.AddTranslateOp().Set(Gf.Vec3d(0.9, lateral, 0.08))
-        cube.CreateDisplayColorAttr([Gf.Vec3f(*color)])
-
-
 def read_rgb(sensor):
     data, _ = sensor.get_data("rgb")
     if data is None:

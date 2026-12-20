@@ -1,0 +1,22 @@
+{"time": "2026-12-20T21:09:50.960", "seed": 24, "event": "reset", "status": "DONE"}
+{"time": "2026-12-20T21:10:10.398", "seed": 24, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T21:10:21.410", "seed": 24, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_211021_409778_approach"}
+{"time": "2026-12-20T21:10:29.864", "seed": 24, "event": "run_end", "click": 0, "folder": "20261220_211021_409778_approach", "outcome": "GOAL_REACHED", "passed": true}
+{"time": "2026-12-20T21:10:30.946", "seed": 25, "event": "reset", "status": "DONE"}
+{"time": "2026-12-20T21:10:51.780", "seed": 25, "event": "request", "status": "QUEUED", "request": "go to the green box"}
+{"time": "2026-12-20T21:11:04.174", "seed": 25, "event": "start", "status": "IGNORED", "reason": "held_NONE"}
+{"time": "2026-12-20T21:11:10.735", "seed": 25, "event": "request", "status": "QUEUED", "request": "go to the object"}
+{"time": "2026-12-20T21:11:17.545", "seed": 25, "event": "start", "status": "IGNORED", "reason": "held_AMBIGUOUS"}
+{"time": "2026-12-20T21:11:29.022", "seed": 25, "event": "start", "status": "IGNORED", "reason": "held_AMBIGUOUS"}
+{"time": "2026-12-20T21:11:34.260", "seed": 25, "event": "request", "status": "QUEUED", "request": "go to the orange box"}
+{"time": "2026-12-20T21:11:40.835", "seed": 25, "event": "stop", "status": "DONE"}
+{"time": "2026-12-20T21:11:43.169", "seed": 25, "event": "start", "status": "IGNORED", "reason": "stop"}
+{"time": "2026-12-20T21:11:52.195", "seed": 25, "event": "request", "status": "QUEUED", "request": "go to the orange box"}
+{"time": "2026-12-20T21:11:57.767", "seed": 25, "event": "reset", "status": "DONE"}
+{"time": "2026-12-20T21:12:07.630", "seed": 25, "event": "start", "status": "IGNORED", "reason": "reset"}
+{"time": "2026-12-20T21:12:14.722", "seed": 25, "event": "start", "status": "IGNORED", "reason": "reset"}
+{"time": "2026-12-20T21:12:18.974", "seed": 25, "event": "request", "status": "QUEUED", "request": "go to the orange box"}
+{"time": "2026-12-20T21:12:37.525", "seed": 25, "event": "start", "status": "CANCELLED", "reason": "request_text_changed"}
+{"time": "2026-12-20T21:12:44.059", "seed": 25, "event": "request", "status": "QUEUED", "request": "go to the orange box"}
+{"time": "2026-12-20T21:12:50.589", "seed": 25, "event": "start", "status": "STARTED", "click": 6, "folder": "20261220_211250_588677_approach"}
+{"time": "2026-12-20T21:12:55.470", "seed": 25, "event": "run_end", "click": 6, "folder": "20261220_211250_588677_approach", "outcome": "USER_STOP", "passed": false}

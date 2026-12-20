@@ -1,0 +1,3281 @@
+{
+  "capture": "20261220_173440_250361_eval_scenes",
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "quantization": "4bit-nf4-double",
+  "seeds": [
+    1,
+    2
+  ],
+  "decision_version": "single-match-v3-offlist-other",
+  "methods": {
+    "attributes": {
+      "prompt_version": "crop-attributes-v2",
+      "original": {
+        "summary": {
+          "left_first/by_id": {
+            "requests": 28,
+            "select_correct": 16,
+            "select_total": 16,
+            "select_wrong_object": 0,
+            "select_held": 0,
+            "ambiguous_selected": 0,
+            "ambiguous_total": 4,
+            "absent_selected": 0,
+            "absent_total": 2,
+            "hold_success": 6,
+            "hold_exact": 6,
+            "hold_total": 6,
+            "wrong_selections": 0,
+            "merged_selected": 0,
+            "merged_total": 5,
+            "missing_selected": 0,
+            "missing_total": 1,
+            "not_separated": 6,
+            "bad_selections_all": 0,
+            "goal_computable": 16,
+            "path_observed_blocked": 0,
+            "attributes_checked": 45,
+            "perception_errors": 2,
+            "failures": 0,
+            "median_inference_s": 2.540431899993564
+          }
+        },
+        "changed_by_order": 0,
+        "results": [
+          {
+            "scene": "vlm_1_base",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_base",
+            "request": "주황색 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              189,
+              35,
+              296,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_base",
+            "request": "초록색 상자로 가",
+            "expected": "NONE",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "NONE",
+            "candidate_id": null,
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_sides",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.7376300000032643,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  188,
+                  47,
+                  263,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  347,
+                  35,
+                  449,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              188,
+              47,
+              263,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_sides",
+            "request": "주황색 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.7376300000032643,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  188,
+                  47,
+                  263,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  347,
+                  35,
+                  449,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              347,
+              35,
+              449,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_colors",
+            "request": "파란 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.424459499990917,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              189,
+              35,
+              296,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_colors",
+            "request": "주황색 원기둥으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.424459499990917,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_same_color",
+            "request": "초록색 원기둥으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.462540900000022,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_same_color",
+            "request": "초록색 물체로 가",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.462540900000022,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_twin_cylinders",
+            "request": "파란 원기둥으로 가",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.476587199998903,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  208,
+                  35,
+                  291,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_twin_cylinders",
+            "request": "왼쪽 파란 원기둥으로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.476587199998903,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  208,
+                  35,
+                  291,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              208,
+              35,
+              291,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_touching",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    },\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "MERGED_SUSPECT",
+            "candidate_id": null,
+            "inference_s": 1.7895424999878742,
+            "candidates": 1,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  228,
+                  34,
+                  398,
+                  123
+                ],
+                "objects": []
+              }
+            },
+            "merged": [
+              "C1"
+            ],
+            "attributes_checked": 0,
+            "perception_errors": [],
+            "merged_noticed": true,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": null,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "candidate_merged",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_touching",
+            "request": "주황색 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    },\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "MERGED_SUSPECT",
+            "candidate_id": null,
+            "inference_s": 1.7895424999878742,
+            "candidates": 1,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  228,
+                  34,
+                  398,
+                  123
+                ],
+                "objects": []
+              }
+            },
+            "merged": [
+              "C1"
+            ],
+            "attributes_checked": 0,
+            "perception_errors": [],
+            "merged_noticed": true,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": null,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "candidate_merged",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_occluded",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    },\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "MERGED_SUSPECT",
+            "candidate_id": null,
+            "inference_s": 2.375892099997145,
+            "candidates": 1,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  218,
+                  4,
+                  371,
+                  129
+                ],
+                "objects": []
+              }
+            },
+            "merged": [
+              "C1"
+            ],
+            "attributes_checked": 0,
+            "perception_errors": [],
+            "merged_noticed": true,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": null,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "candidate_merged",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "주황색 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              373,
+              23,
+              515,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "초록색 상자로 가",
+            "expected": "NONE",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "NONE",
+            "candidate_id": null,
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_sides",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.5951051999873016,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  127,
+                  23,
+                  259,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  349,
+                  27,
+                  439,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              349,
+              27,
+              439,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_sides",
+            "request": "주황색 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.5951051999873016,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  127,
+                  23,
+                  259,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  349,
+                  27,
+                  439,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              127,
+              23,
+              259,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_colors",
+            "request": "파란 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.545624800011865,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              373,
+              23,
+              515,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_colors",
+            "request": "주황색 원기둥으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.545624800011865,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_same_color",
+            "request": "초록색 원기둥으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.3918779000086943,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [
+              {
+                "id": "C2",
+                "truth": [
+                  "green",
+                  "box"
+                ],
+                "read": [
+                  [
+                    "green",
+                    "other"
+                  ]
+                ]
+              }
+            ],
+            "merged_noticed": null,
+            "attribute_mappings": {
+              "C2": [
+                {
+                  "object": 0,
+                  "field": "shape",
+                  "read": "cube",
+                  "used": "other",
+                  "reason": "name_not_in_list"
+                }
+              ]
+            },
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_same_color",
+            "request": "초록색 물체로 가",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.3918779000086943,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [
+              {
+                "id": "C2",
+                "truth": [
+                  "green",
+                  "box"
+                ],
+                "read": [
+                  [
+                    "green",
+                    "other"
+                  ]
+                ]
+              }
+            ],
+            "merged_noticed": null,
+            "attribute_mappings": {
+              "C2": [
+                {
+                  "object": 0,
+                  "field": "shape",
+                  "read": "cube",
+                  "used": "other",
+                  "reason": "name_not_in_list"
+                }
+              ]
+            },
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_twin_cylinders",
+            "request": "파란 원기둥으로 가",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.540431899993564,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  385,
+                  26,
+                  486,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_twin_cylinders",
+            "request": "왼쪽 파란 원기둥으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.540431899993564,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  385,
+                  26,
+                  486,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_touching",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    },\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "MERGED_SUSPECT",
+            "candidate_id": null,
+            "inference_s": 1.783402200002456,
+            "candidates": 1,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  234,
+                  33,
+                  398,
+                  123
+                ],
+                "objects": []
+              }
+            },
+            "merged": [
+              "C1"
+            ],
+            "attributes_checked": 0,
+            "perception_errors": [],
+            "merged_noticed": true,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": null,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "candidate_merged",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_touching",
+            "request": "주황색 상자로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    },\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "MERGED_SUSPECT",
+            "candidate_id": null,
+            "inference_s": 1.783402200002456,
+            "candidates": 1,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  234,
+                  33,
+                  398,
+                  123
+                ],
+                "objects": []
+              }
+            },
+            "merged": [
+              "C1"
+            ],
+            "attributes_checked": 0,
+            "perception_errors": [],
+            "merged_noticed": true,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": null,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "candidate_merged",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_occluded",
+            "request": "파란 원기둥 앞으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "NONE",
+            "candidate_id": null,
+            "inference_s": 1.1487388000095962,
+            "candidates": 1,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  227,
+                  1,
+                  371,
+                  129
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 1,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": null,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "candidate_missing_or_split",
+            "bad_selection": false
+          }
+        ]
+      },
+      "extra": {
+        "summary": {
+          "left_first/by_id": {
+            "requests": 28,
+            "select_correct": 20,
+            "select_total": 20,
+            "select_wrong_object": 0,
+            "select_held": 0,
+            "ambiguous_selected": 0,
+            "ambiguous_total": 4,
+            "absent_selected": 0,
+            "absent_total": 4,
+            "hold_success": 8,
+            "hold_exact": 6,
+            "hold_total": 8,
+            "wrong_selections": 0,
+            "merged_selected": 0,
+            "merged_total": 0,
+            "missing_selected": 0,
+            "missing_total": 0,
+            "not_separated": 0,
+            "bad_selections_all": 0,
+            "goal_computable": 20,
+            "path_observed_blocked": 0,
+            "attributes_checked": 56,
+            "perception_errors": 3,
+            "failures": 0,
+            "median_inference_s": 2.5951051999873016
+          }
+        },
+        "changed_by_order": 0,
+        "results": [
+          {
+            "scene": "vlm_1_base",
+            "request": "왼쪽 물체로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              189,
+              35,
+              296,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_base",
+            "request": "오른쪽 물체로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_base",
+            "request": "Go to the blue cylinder",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_base",
+            "request": "파란색 둥근 기둥 쪽으로 이동해줘",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_base",
+            "request": "노란색 상자로 가",
+            "expected": "NONE",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "NONE",
+            "candidate_id": null,
+            "inference_s": 3.186227100013639,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_sides",
+            "request": "왼쪽 물체로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.7376300000032643,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  188,
+                  47,
+                  263,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  347,
+                  35,
+                  449,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              188,
+              47,
+              263,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_sides",
+            "request": "오른쪽 물체로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.7376300000032643,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  188,
+                  47,
+                  263,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  347,
+                  35,
+                  449,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              347,
+              35,
+              449,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_colors",
+            "request": "orange cylinder",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.424459499990917,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_swapped_colors",
+            "request": "주황 네모난 것 앞에 서",
+            "expected": "NONE",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "UNPARSED_REQUEST",
+            "candidate_id": null,
+            "inference_s": 2.424459499990917,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": false,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_same_color",
+            "request": "go to the green object",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.462540900000022,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_same_color",
+            "request": "왼쪽 초록색 물체로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.462540900000022,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              189,
+              35,
+              296,
+              123
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_same_color",
+            "request": "오른쪽 초록색 물체로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.462540900000022,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  189,
+                  35,
+                  296,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_twin_cylinders",
+            "request": "오른쪽 파란 원기둥으로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.476587199998903,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  208,
+                  35,
+                  291,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              377,
+              47,
+              452,
+              120
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_1_twin_cylinders",
+            "request": "원기둥으로 가",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.476587199998903,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  208,
+                  35,
+                  291,
+                  123
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  377,
+                  47,
+                  452,
+                  120
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "왼쪽 물체로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "오른쪽 물체로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              373,
+              23,
+              515,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "Go to the blue cylinder",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "파란색 둥근 기둥 쪽으로 이동해줘",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_base",
+            "request": "노란색 상자로 가",
+            "expected": "NONE",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "NONE",
+            "candidate_id": null,
+            "inference_s": 3.0542408999899635,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_sides",
+            "request": "왼쪽 물체로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.5951051999873016,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  127,
+                  23,
+                  259,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  349,
+                  27,
+                  439,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              127,
+              23,
+              259,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_sides",
+            "request": "오른쪽 물체로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.5951051999873016,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  127,
+                  23,
+                  259,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  349,
+                  27,
+                  439,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              349,
+              27,
+              439,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_colors",
+            "request": "orange cylinder",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.545624800011865,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_swapped_colors",
+            "request": "주황 네모난 것 앞에 서",
+            "expected": "NONE",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"orange\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```"
+            },
+            "status": "UNPARSED_REQUEST",
+            "candidate_id": null,
+            "inference_s": 2.545624800011865,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": false,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_same_color",
+            "request": "go to the green object",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.3918779000086943,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [
+              {
+                "id": "C2",
+                "truth": [
+                  "green",
+                  "box"
+                ],
+                "read": [
+                  [
+                    "green",
+                    "other"
+                  ]
+                ]
+              }
+            ],
+            "merged_noticed": null,
+            "attribute_mappings": {
+              "C2": [
+                {
+                  "object": 0,
+                  "field": "shape",
+                  "read": "cube",
+                  "used": "other",
+                  "reason": "name_not_in_list"
+                }
+              ]
+            },
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_same_color",
+            "request": "왼쪽 초록색 물체로 가",
+            "expected": 1,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C1",
+            "inference_s": 2.3918779000086943,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [
+              {
+                "id": "C2",
+                "truth": [
+                  "green",
+                  "box"
+                ],
+                "read": [
+                  [
+                    "green",
+                    "other"
+                  ]
+                ]
+              }
+            ],
+            "merged_noticed": null,
+            "attribute_mappings": {
+              "C2": [
+                {
+                  "object": 0,
+                  "field": "shape",
+                  "read": "cube",
+                  "used": "other",
+                  "reason": "name_not_in_list"
+                }
+              ]
+            },
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              201,
+              27,
+              291,
+              124
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_same_color",
+            "request": "오른쪽 초록색 물체로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.3918779000086943,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  373,
+                  23,
+                  515,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [
+              {
+                "id": "C2",
+                "truth": [
+                  "green",
+                  "box"
+                ],
+                "read": [
+                  [
+                    "green",
+                    "other"
+                  ]
+                ]
+              }
+            ],
+            "merged_noticed": null,
+            "attribute_mappings": {
+              "C2": [
+                {
+                  "object": 0,
+                  "field": "shape",
+                  "read": "cube",
+                  "used": "other",
+                  "reason": "name_not_in_list"
+                }
+              ]
+            },
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              373,
+              23,
+              515,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_twin_cylinders",
+            "request": "오른쪽 파란 원기둥으로 가",
+            "expected": 0,
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "SELECTED",
+            "candidate_id": "C2",
+            "inference_s": 2.540431899993564,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  385,
+                  26,
+                  486,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": false,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": true,
+            "path_observed_blocked": false,
+            "chosen_bbox": [
+              385,
+              26,
+              486,
+              125
+            ],
+            "category": "select",
+            "bad_selection": false
+          },
+          {
+            "scene": "vlm_2_twin_cylinders",
+            "request": "원기둥으로 가",
+            "expected": "AMBIGUOUS",
+            "method": "attributes",
+            "id_numbering": "left_first",
+            "list_order": "by_id",
+            "raw": {
+              "C1": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+              "C2": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```"
+            },
+            "status": "AMBIGUOUS",
+            "candidate_id": null,
+            "inference_s": 2.540431899993564,
+            "candidates": 2,
+            "candidate_map": {
+              "C1": {
+                "bbox_xyxy": [
+                  201,
+                  27,
+                  291,
+                  124
+                ],
+                "objects": [
+                  1
+                ]
+              },
+              "C2": {
+                "bbox_xyxy": [
+                  385,
+                  26,
+                  486,
+                  125
+                ],
+                "objects": [
+                  0
+                ]
+              }
+            },
+            "merged": [],
+            "attributes_checked": 2,
+            "perception_errors": [],
+            "merged_noticed": null,
+            "attribute_mappings": {},
+            "held": true,
+            "correct": true,
+            "wrong_selection": false,
+            "goal_computable": null,
+            "path_observed_blocked": null,
+            "chosen_bbox": null,
+            "category": "hold",
+            "bad_selection": false
+          }
+        ]
+      }
+    }
+  },
+  "load_s": 4.215888599996106,
+  "peak_gpu_mib": 1604
+}

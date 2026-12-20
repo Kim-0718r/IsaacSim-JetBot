@@ -1,0 +1,58 @@
+{
+  "complete": false,
+  "passed": false,
+  "request": "주황색 상자로 가",
+  "live_vlm": false,
+  "controller_version": "approach_v6_click_goal",
+  "selection_report": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261129_175656_220050_research\\20261129_184148_035021_targets\\results.json",
+  "selection_report_sha256": "997065de671938f6688c22384f875229ec38cf316215cb0f2be088d6cde3f28d",
+  "limits": "Fixed recreated scene; simulator pose; no intermediate obstacles; no rear camera or route planner.",
+  "depth_frame_info": {},
+  "initial_localization": {
+    "reference": "visible measured surface, not hidden object center",
+    "bbox_xyxy": [
+      128,
+      13,
+      278,
+      127
+    ],
+    "sample_pixel_uv": [
+      206,
+      67
+    ],
+    "surface_world_xyz_m": [
+      0.8200023502561629,
+      0.37030827613971884,
+      0.21380237206582198
+    ],
+    "surface_robot_xy_m": [
+      0.8200123257143487,
+      0.37024238281183314
+    ],
+    "planar_distance_m": 0.8997219772538843,
+    "bearing_deg": 24.299571714123015,
+    "nearest_visible_surface_distance_m": 0.8489865921815402,
+    "stand_off_m": 0.3,
+    "body_radius_m": 0.11161207534448835,
+    "observed_goal_clearance_m": 0.2999999999999999,
+    "goal_world_xy_m": [
+      0.4098745027794778,
+      0.1850923786750573
+    ],
+    "goal_robot_xy_m": [
+      0.40986956323036006,
+      0.18505951553869243
+    ],
+    "goal_yaw_world_rad": 0.4241880681011354,
+    "travel_to_goal_m": 0.44971111077453013,
+    "goal_status": "CANDIDATE_ONLY",
+    "goal_conflicts": [],
+    "path_checked": false,
+    "motion_authorized": false,
+    "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+  },
+  "outcome": "ERROR",
+  "error": "Python argument types in\n    Vec3d.__init__(Vec3d, numpy.float32, numpy.float32, float)\ndid not match C++ signature:\n    __init__(struct _object * __ptr64, double, double, double)\n    __init__(struct _object * __ptr64, double)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3d)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3i)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3h)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3f)\n    __init__(class pxrInternal_v0_25_11__pxrReserved__::pxr_boost::python::api::object)",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\experiments\\approach_test.py\", line 670, in main\n    add_objects([obstacle], '/World/StopTestObstacle', collide=False)\n  File \"C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\sim\\scene.py\", line 80, in add_objects\n    shape.AddTranslateOp().Set(Gf.Vec3d(*item[\"center\"]))\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^\nBoost.Python.ArgumentError: Python argument types in\n    Vec3d.__init__(Vec3d, numpy.float32, numpy.float32, float)\ndid not match C++ signature:\n    __init__(struct _object * __ptr64, double, double, double)\n    __init__(struct _object * __ptr64, double)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3d)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3i)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3h)\n    __init__(struct _object * __ptr64, class pxrInternal_v0_25_11__pxrReserved__::GfVec3f)\n    __init__(class pxrInternal_v0_25_11__pxrReserved__::pxr_boost::python::api::object)\n",
+  "timeline_playing": true
+}

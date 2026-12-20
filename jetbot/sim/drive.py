@@ -53,23 +53,3 @@ def read_pose(robot: Articulation) -> tuple[np.ndarray, float]:
     w, x, y, z = orientations.numpy()[0]
     yaw = math.atan2(2 * (w * z + x * y), 1 - 2 * (y * y + z * z))
     return positions.numpy()[0].copy(), yaw
-
-
-def log_phase_result(
-    drive: JetbotDrive,
-    action: str,
-    start_pose: tuple[np.ndarray, float],
-    end_pose: tuple[np.ndarray, float],
-) -> None:
-    position, yaw = start_pose
-    end_position, end_yaw = end_pose
-    dx, dy = (end_position - position)[:2]
-    forward_m = dx * math.cos(yaw) + dy * math.sin(yaw)
-    yaw_change = math.remainder(end_yaw - yaw, math.tau)
-    wheels = drive.robot.get_dof_velocities(dof_indices=drive.wheel_indices).numpy()[0]
-    print(
-        f"RESULT {action}: forward={forward_m:+.3f} m "
-        f"yaw={math.degrees(yaw_change):+.1f} deg "
-        f"actual_wheels=({wheels[0]:+.2f}, {wheels[1]:+.2f}) rad/s",
-        flush=True,
-    )

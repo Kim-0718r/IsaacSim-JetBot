@@ -1,0 +1,149 @@
+{
+  "complete": true,
+  "passed": true,
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "reads_wanted": 8,
+  "livestream": false,
+  "viewport_updates": false,
+  "motor_commands": false,
+  "alone": {
+    "gpu_used_mib": 3454,
+    "step_median_s": 0.01945444999728352,
+    "step_max_s": 0.08482530000037514
+  },
+  "worker_timed_out": false,
+  "worker_exit_code": 0,
+  "frames_answered": 8,
+  "load_s": 9.160469900001772,
+  "worker_peak_reserved_mib": 1588,
+  "candidate_reads": 16,
+  "unreadable": 0,
+  "timeouts": 0,
+  "first_frame_s": 3.977876599994488,
+  "later_frame_median_s": 3.2953657999896677,
+  "later_frame_max_s": 3.4031351000012364,
+  "shared": {
+    "gpu_used_peak_mib": 5070,
+    "step_median_s": 0.024668300000485033,
+    "step_max_s": 0.26540609999210574,
+    "steps": 1707,
+    "sim_s_advanced": 56.900000000000006,
+    "wall_s": 44.476554500011844
+  },
+  "robot_drift_m": 8.132424511586578e-09,
+  "max_wheel_command_rad_s": 0.0,
+  "readings": [
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "orange",
+          "box"
+        ]
+      ],
+      [
+        [
+          "blue",
+          "cylinder"
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "webrtc": true,
+  "viewport_updates": true,
+  "load_s": 6.94781040000089,
+  "gpu_before_model_mib": 3930,
+  "gpu_used_peak_mib": 5625,
+  "idle_step_max_s": 0.47778939999989234,
+  "reading_step_max_s": 0.10696910000115167,
+  "timeouts": 0,
+  "max_wheel_command_while_reading_rad_s": 0.0,
+  "events": [
+    {
+      "time": "2026-12-20T21:42:04.305",
+      "event": "worker_started",
+      "pid": 8680
+    },
+    {
+      "time": "2026-12-20T21:42:17.080",
+      "event": "ready"
+    },
+    {
+      "time": "2026-12-20T21:44:22.702",
+      "event": "cleanup_begin",
+      "why": "quit_button"
+    },
+    {
+      "time": "2026-12-20T21:44:23.948",
+      "event": "worker_stopped",
+      "how": "exited",
+      "exit_code": 0
+    },
+    {
+      "time": "2026-12-20T21:44:23.950",
+      "event": "cleanup_done"
+    },
+    {
+      "time": "2026-12-20T21:44:23.953",
+      "event": "closing_simulation_app"
+    }
+  ],
+  "reads": [
+    {
+      "index": 0,
+      "request": "go to the green box",
+      "sim_s": 32.2,
+      "answer_s": 5.103701200001524,
+      "worker_frame_s": 5.057167399994796,
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"red\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "red",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.937004200008232
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "green",
+              "box"
+            ]
+          ],
+          "mapped": [
+            {
+              "object": 0,
+              "field": "shape",
+              "read": "cube",
+              "used": "box",
+              "reason": "alias"
+            }
+          ],
+          "read_s": 2.099360099993646
+        }
+      ],
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        0.6477391299348415,
+        -0.18633696914886821
+      ],
+      "rgb_sha256": "a2544dab463074e6d48d95e6474fb4f09ea933fcc001c554988e12a14c36ed94",
+      "depth_sha256": "a50e8b4aa44a113e2549657c387c0d8c11277d51b53abb9d9e26dc188a81a697",
+      "steps": 109,
+      "step_max_s": 0.10678800000459887,
+      "step_median_s": 0.04178939999837894,
+      "approved": true
+    },
+    {
+      "index": 1,
+      "request": "go to the yellow sphere",
+      "sim_s": 6.233333333333333,
+      "answer_s": 4.502481399991666,
+      "worker_frame_s": 4.455526700010523,
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"blue\",\n      \"shape\": \"box\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "blue",
+              "box"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.206307200001902
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"yellow\",\n      \"shape\": \"sphere\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "yellow",
+              "sphere"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.2294599000015296
+        }
+      ],
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        0.6396189241073214,
+        -0.25334742499655516
+      ],
+      "rgb_sha256": "ef5bcfa1564cf0c59bc84439661c92f141669eec633ee8a39cb3e363405795f1",
+      "depth_sha256": "f4260bab10f1e691d4d8730063cca46577aa8394f61b0fb5bacc07dcfaefcb51",
+      "steps": 100,
+      "step_max_s": 0.10584910000034142,
+      "step_median_s": 0.04133719999663299,
+      "approved": true
+    },
+    {
+      "index": 2,
+      "request": "go to the red cylinder",
+      "sim_s": 9.8,
+      "answer_s": 4.5168364999990445,
+      "worker_frame_s": 4.440300700007356,
+      "readings": [
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"green\",\n      \"shape\": \"cube\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "green",
+              "box"
+            ]
+          ],
+          "mapped": [
+            {
+              "object": 0,
+              "field": "shape",
+              "read": "cube",
+              "used": "box",
+              "reason": "alias"
+            }
+          ],
+          "read_s": 2.222487799997907
+        },
+        {
+          "raw": "```json\n{\n  \"objects\": [\n    {\n      \"color\": \"red\",\n      \"shape\": \"cylinder\"\n    }\n  ]\n}\n```",
+          "objects": [
+            [
+              "red",
+              "cylinder"
+            ]
+          ],
+          "mapped": [],
+          "read_s": 2.19731829999364
+        }
+      ],
+      "status": "ACCEPTED",
+      "reason": null,
+      "candidate_id": "C2",
+      "goal_world_xy_m": [
+        0.4553632354886578,
+        -0.1826304867641661
+      ],
+      "rgb_sha256": "5502ec4f4a5393358ffb7ca6c9f732a35cb4faf5675265f4af2bb7db607e8ef4",
+      "depth_sha256": "dc306c19f829661359c6f3e9fa034d100b42a6595a7742719296a651db886b23",
+      "steps": 98,
+      "step_max_s": 0.10696910000115167,
+      "step_median_s": 0.04231179999624146,
+      "approved": true
+    }
+  ],
+  "runs": [
+    {
+      "folder": "20261220_214248_016812_approach",
+      "read_index": 0,
+      "leg": "approach",
+      "outcome": "GOAL_REACHED",
+      "passed": true,
+      "final_goal_error_m": 0.021351326547357764,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": 0.3448074035828897,
+      "stopped_verified": true
+    },
+    {
+      "folder": "20261220_214329_975878_approach",
+      "read_index": 1,
+      "leg": "approach",
+      "outcome": "GOAL_REACHED",
+      "passed": true,
+      "final_goal_error_m": 0.021984160516504366,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": 0.3556351439793578,
+      "stopped_verified": true
+    },
+    {
+      "folder": "20261220_214408_825125_approach",
+      "read_index": 2,
+      "leg": "approach",
+      "outcome": "GOAL_REACHED",
+      "passed": true,
+      "final_goal_error_m": 0.021615198684150506,
+      "overlap_samples": 0,
+      "actual_target_clearance_m": 0.3496627669531619,
+      "stopped_verified": true
+    }
+  ],
+  "detours": [],
+  "variant": "colors"
+}

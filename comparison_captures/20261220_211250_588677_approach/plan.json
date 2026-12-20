@@ -1,0 +1,106 @@
+{
+  "complete": false,
+  "passed": false,
+  "request": "go to the orange box",
+  "live_vlm": true,
+  "controller_version": "approach_v6_click_goal",
+  "selection_report": null,
+  "selection_report_sha256": null,
+  "limits": "Seeded box/cylinder placement; simulator pose; straight approach only; no rear camera or route planner.",
+  "seed": 25,
+  "selection": {
+    "status": "ACCEPTED",
+    "reason": null,
+    "kind": "object",
+    "pixel_uv": null,
+    "goal_world_xy_m": [
+      0.44183146767672193,
+      0.16449644558489848
+    ],
+    "anchor_world_xyz_m": [
+      0.893602980650501,
+      0.3203919525520653,
+      0.2110708502723611
+    ],
+    "bbox_xyxy": [
+      158,
+      17,
+      294,
+      126
+    ],
+    "request": "go to the orange box",
+    "candidate_id": "C1",
+    "read_as": [
+      [
+        "orange",
+        "box"
+      ]
+    ],
+    "click": 6
+  },
+  "selection_source": "live_2b_reading",
+  "live_session": "20261220_210945_033207_live_read",
+  "read_index": 6,
+  "objects": [
+    {
+      "center": [
+        1.0642884932928032,
+        0.3541496161157042,
+        0.18
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.36
+      ],
+      "yaw": -12.276684785295956,
+      "kind": "box",
+      "color": [
+        0.8,
+        0.18,
+        0.06
+      ]
+    },
+    {
+      "center": [
+        1.0001248140684014,
+        -0.3920073242475413,
+        0.18
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.36
+      ],
+      "yaw": 0.0,
+      "kind": "cylinder",
+      "color": [
+        0.06,
+        0.35,
+        0.8
+      ]
+    }
+  ],
+  "recorded_selection": null,
+  "stop_scenario": null,
+  "source_sha256": {
+    "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\experiments\\approach_test.py": "708ae25b63315fa34d35ac72b0faea29595a84fc7f0c60363c4aaf2f80c8c1b5",
+    "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\sim\\approach.py": "a5b3e805d36de38b0eea97b03222d29d9f899e42ed960c325f1ba50a3e824060",
+    "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\sim\\navigation.py": "5be196d51f6df67dc2d63d00dc3744099607d76e72f4f9c9b70db97b51350364",
+    "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\experiments\\depth.py": "d22c8a5e66c1e1b5eef4294f22ca43cef8e4b943393d77f256adfa309a8390a8",
+    "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\experiments\\research_cases.py": "ac21017c5a00f5535c46076887a4aef2b0e4e078291df8c9008471ef44b96be7",
+    "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\jetbot\\vlm\\target.py": "295ba64adf1b492b3b5a41e73bba90f3bd4692590fb9aefb9b6032c2a6e959c5"
+  },
+  "turn_speed_min_rad_s": 0.8,
+  "turn_speed_max_rad_s": 1.2,
+  "turn_pulse_sim_s": 0.2,
+  "cruise_wheel_rad_s": 10.0,
+  "final_wheel_rad_s": 3.0,
+  "slowdown_distance_m": 0.15,
+  "pulse_steps": 4,
+  "pulse_lease_sim_s": 0.2,
+  "stand_off_m": 0.3,
+  "goal_tolerance_m": 0.025,
+  "max_cycles": 240,
+  "max_wall_s": 360
+}

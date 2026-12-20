@@ -1,0 +1,2048 @@
+[
+  {
+    "cycle": 0,
+    "position": [
+      0.7694979310035706,
+      -0.23998701572418213,
+      0.033498615026474
+    ],
+    "yaw": -0.4581330668462514,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -1.2,
+      1.2
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 36.9,
+        "wall_s": 0.34154290000151377,
+        "commanded_wheel_rad_s": [
+          -1.2000000476837158,
+          1.2000000476837158
+        ],
+        "actual_wheel_rad_s": [
+          -0.8832062482833862,
+          0.9158971309661865
+        ],
+        "yaw": -0.45347156884898926,
+        "position": [
+          0.7695018649101257,
+          -0.2399894893169403,
+          0.033498615026474
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 36.93333333333333,
+        "wall_s": 0.3839867999922717,
+        "commanded_wheel_rad_s": [
+          -1.2000000476837158,
+          1.2000000476837158
+        ],
+        "actual_wheel_rad_s": [
+          -1.1192079782485962,
+          1.3732832670211792
+        ],
+        "yaw": -0.4376732323238694,
+        "position": [
+          0.7695193886756897,
+          -0.2400059849023819,
+          0.03349818289279938
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 36.96666666666667,
+        "wall_s": 0.4244120999937877,
+        "commanded_wheel_rad_s": [
+          -1.2000000476837158,
+          1.2000000476837158
+        ],
+        "actual_wheel_rad_s": [
+          -1.1219830513000488,
+          1.3884636163711548
+        ],
+        "yaw": -0.4212065040940757,
+        "position": [
+          0.7695450186729431,
+          -0.24002395570278168,
+          0.033498141914606094
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.0,
+        "wall_s": 0.4648966999957338,
+        "commanded_wheel_rad_s": [
+          -1.2000000476837158,
+          1.2000000476837158
+        ],
+        "actual_wheel_rad_s": [
+          -1.1220250129699707,
+          1.3895964622497559
+        ],
+        "yaw": -0.4047168738230281,
+        "position": [
+          0.7695714235305786,
+          -0.24004143476486206,
+          0.0334981344640255
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": false,
+    "goal_distance_m": 1.0713083216520713,
+    "target_observed_clearance_m": 0.1701855868930361,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064,
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07269499999529216,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 134703,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.22835540000232868,
+      "depth_read": 0.0016750000067986548,
+      "proposals": 0.02112150000175461,
+      "local_gate": 0.023330500000156462,
+      "pulse": 0.16345419999561273,
+      "record": 0.016256399991107173
+    }
+  },
+  {
+    "cycle": 1,
+    "position": [
+      0.7695714235305786,
+      -0.24004143476486206,
+      0.0334981344640255
+    ],
+    "yaw": -0.4047168738230281,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -1.2,
+      1.2
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.03333333333333,
+        "wall_s": 0.591610599993146,
+        "commanded_wheel_rad_s": [
+          -1.2000000476837158,
+          1.2000000476837158
+        ],
+        "actual_wheel_rad_s": [
+          -1.1220388412475586,
+          1.3896973133087158
+        ],
+        "yaw": -0.38822613174145887,
+        "position": [
+          0.7695982456207275,
+          -0.24005849659442902,
+          0.03349814563989639
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.06666666666667,
+        "wall_s": 0.6312880000041332,
+        "commanded_wheel_rad_s": [
+          -1.2000000476837158,
+          1.2000000476837158
+        ],
+        "actual_wheel_rad_s": [
+          -1.1220589876174927,
+          1.3897252082824707
+        ],
+        "yaw": -0.3717345065386067,
+        "position": [
+          0.7696253657341003,
+          -0.24007508158683777,
+          0.0334981232881546
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.1,
+        "wall_s": 0.672082799996133,
+        "commanded_wheel_rad_s": [
+          -1.1885939836502075,
+          1.1885939836502075
+        ],
+        "actual_wheel_rad_s": [
+          -1.1119263172149658,
+          1.3784257173538208
+        ],
+        "yaw": -0.35530961807461675,
+        "position": [
+          0.7696528434753418,
+          -0.2400912642478943,
+          0.033498138189315796
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.13333333333333,
+        "wall_s": 0.7094695999985561,
+        "commanded_wheel_rad_s": [
+          -1.155785083770752,
+          1.155785083770752
+        ],
+        "actual_wheel_rad_s": [
+          -1.0810521841049194,
+          1.3421478271484375
+        ],
+        "yaw": -0.3392112013210078,
+        "position": [
+          0.769680917263031,
+          -0.24010702967643738,
+          0.03349811211228371
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0712486485772292,
+    "target_observed_clearance_m": 0.1701779843088116,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064,
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07323579999501817,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 134329,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.001460699990275316,
+      "proposals": 0.020609500003047287,
+      "local_gate": 0.02555049999500625,
+      "pulse": 0.15449520001129713,
+      "record": 3.00002284348011e-07
+    }
+  },
+  {
+    "cycle": 2,
+    "position": [
+      0.769680917263031,
+      -0.24010702967643738,
+      0.03349811211228371
+    ],
+    "yaw": -0.3392112013210078,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -1.123628487183815,
+      1.123628487183815
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.166666666666664,
+        "wall_s": 0.8224928999989061,
+        "commanded_wheel_rad_s": [
+          -1.1236284971237183,
+          1.1236284971237183
+        ],
+        "actual_wheel_rad_s": [
+          -1.0470383167266846,
+          1.2978488206863403
+        ],
+        "yaw": -0.3236968663748221,
+        "position": [
+          0.7697097659111023,
+          -0.2401222139596939,
+          0.033498089760541916
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.2,
+        "wall_s": 0.861461499996949,
+        "commanded_wheel_rad_s": [
+          -1.0926393270492554,
+          1.0926393270492554
+        ],
+        "actual_wheel_rad_s": [
+          -1.0138490200042725,
+          1.2538871765136719
+        ],
+        "yaw": -0.3087667833110246,
+        "position": [
+          0.769739031791687,
+          -0.2401367872953415,
+          0.03349810093641281
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.233333333333334,
+        "wall_s": 0.9594498999940697,
+        "commanded_wheel_rad_s": [
+          -1.0628178119659424,
+          1.0628178119659424
+        ],
+        "actual_wheel_rad_s": [
+          -0.9818477034568787,
+          1.2113728523254395
+        ],
+        "yaw": -0.29439848946385694,
+        "position": [
+          0.7697684168815613,
+          -0.2401508092880249,
+          0.033498093485832214
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.266666666666666,
+        "wall_s": 1.000133099994855,
+        "commanded_wheel_rad_s": [
+          -1.034118890762329,
+          1.034118890762329
+        ],
+        "actual_wheel_rad_s": [
+          -0.9508931636810303,
+          1.1702297925949097
+        ],
+        "yaw": -0.2805725572779125,
+        "position": [
+          0.7697981595993042,
+          -0.24016430974006653,
+          0.0334981232881546
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0711563341923704,
+    "target_observed_clearance_m": 0.17009293392011837,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064,
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07573959999717772,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 133365,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0013058999902568758,
+      "proposals": 0.022839299999759533,
+      "local_gate": 0.02529709998634644,
+      "pulse": 0.21477250001044013,
+      "record": 3.00002284348011e-07
+    }
+  },
+  {
+    "cycle": 3,
+    "position": [
+      0.7697981595993042,
+      -0.24016430974006653,
+      0.0334981232881546
+    ],
+    "yaw": -0.2805725572779125,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -1.0065038528137253,
+      1.0065038528137253
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.3,
+        "wall_s": 1.1169995999953244,
+        "commanded_wheel_rad_s": [
+          -1.0065038204193115,
+          1.0065038204193115
+        ],
+        "actual_wheel_rad_s": [
+          -0.9210032224655151,
+          1.1304597854614258
+        ],
+        "yaw": -0.26726830535896706,
+        "position": [
+          0.7698281407356262,
+          -0.2401772290468216,
+          0.03349815309047699
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.333333333333336,
+        "wall_s": 1.1603023999923607,
+        "commanded_wheel_rad_s": [
+          -0.9799312353134155,
+          0.9799312353134155
+        ],
+        "actual_wheel_rad_s": [
+          -0.8920609951019287,
+          1.0915855169296265
+        ],
+        "yaw": -0.25446806799401894,
+        "position": [
+          0.7698580622673035,
+          -0.2401895970106125,
+          0.03349814936518669
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.36666666666667,
+        "wall_s": 1.197571800003061,
+        "commanded_wheel_rad_s": [
+          -0.954365611076355,
+          0.954365611076355
+        ],
+        "actual_wheel_rad_s": [
+          -0.863786518573761,
+          1.0528959035873413
+        ],
+        "yaw": -0.24214957384084113,
+        "position": [
+          0.7698881030082703,
+          -0.24020127952098846,
+          0.03349816054105759
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.4,
+        "wall_s": 1.2379043999972055,
+        "commanded_wheel_rad_s": [
+          -0.9297623038291931,
+          0.9297623038291931
+        ],
+        "actual_wheel_rad_s": [
+          -0.835740864276886,
+          1.0145803689956665
+        ],
+        "yaw": -0.2302905615021259,
+        "position": [
+          0.7699183225631714,
+          -0.24021191895008087,
+          0.0334981307387352
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.071054633476526,
+    "target_observed_clearance_m": 0.17000246308258676,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064,
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07773739998810925,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 132693,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.001694799997494556,
+      "proposals": 0.02391610000631772,
+      "local_gate": 0.02580149999994319,
+      "pulse": 0.15988669999933336,
+      "record": 4.00003045797348e-07
+    }
+  },
+  {
+    "cycle": 4,
+    "position": [
+      0.7699183225631714,
+      -0.24021191895008087,
+      0.0334981307387352
+    ],
+    "yaw": -0.2302905615021259,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.9060761347876202,
+      0.9060761347876202
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.43333333333333,
+        "wall_s": 1.3532784999988507,
+        "commanded_wheel_rad_s": [
+          -0.9060761332511902,
+          0.9060761332511902
+        ],
+        "actual_wheel_rad_s": [
+          -0.8094584941864014,
+          0.9839131236076355
+        ],
+        "yaw": -0.21886662352997663,
+        "position": [
+          0.7699494361877441,
+          -0.2402220368385315,
+          0.0334981307387352
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.46666666666667,
+        "wall_s": 1.392093999995268,
+        "commanded_wheel_rad_s": [
+          -0.8832595348358154,
+          0.8832595348358154
+        ],
+        "actual_wheel_rad_s": [
+          -0.7841104865074158,
+          0.9515647292137146
+        ],
+        "yaw": -0.20786765863362552,
+        "position": [
+          0.7699803709983826,
+          -0.2402317076921463,
+          0.03349815681576729
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.5,
+        "wall_s": 1.432676199998241,
+        "commanded_wheel_rad_s": [
+          -0.8612919449806213,
+          0.8612919449806213
+        ],
+        "actual_wheel_rad_s": [
+          -0.7593755125999451,
+          0.9182206988334656
+        ],
+        "yaw": -0.19728433913687518,
+        "position": [
+          0.7700108885765076,
+          -0.24024081230163574,
+          0.03349816054105759
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.53333333333333,
+        "wall_s": 1.4701426999963587,
+        "commanded_wheel_rad_s": [
+          -0.8401545286178589,
+          0.8401545286178589
+        ],
+        "actual_wheel_rad_s": [
+          -0.7353853583335876,
+          0.8858281373977661
+        ],
+        "yaw": -0.18710093371004685,
+        "position": [
+          0.7700408697128296,
+          -0.2402494251728058,
+          0.0334981344640255
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0709479541054208,
+    "target_observed_clearance_m": 0.1699119196068825,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064,
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.0770048999984283,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 132234,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0014277000009315088,
+      "proposals": 0.02404670001124032,
+      "local_gate": 0.024994399995193817,
+      "pulse": 0.15505230000417214,
+      "record": 4.00003045797348e-07
+    }
+  },
+  {
+    "cycle": 5,
+    "position": [
+      0.7700408697128296,
+      -0.2402494251728058,
+      0.0334981344640255
+    ],
+    "yaw": -0.18710093371004685,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8198157610088503,
+      0.8198157610088503
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.56666666666667,
+        "wall_s": 1.5780831000010949,
+        "commanded_wheel_rad_s": [
+          -0.8198157548904419,
+          0.8198157548904419
+        ],
+        "actual_wheel_rad_s": [
+          -0.7121062278747559,
+          0.854373037815094
+        ],
+        "yaw": -0.17730317335794604,
+        "position": [
+          0.770070493221283,
+          -0.24025757610797882,
+          0.03349815309047699
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.6,
+        "wall_s": 1.6169425999978557,
+        "commanded_wheel_rad_s": [
+          -0.800247311592102,
+          0.800247311592102
+        ],
+        "actual_wheel_rad_s": [
+          -0.689546525478363,
+          0.8239182829856873
+        ],
+        "yaw": -0.16787581011972352,
+        "position": [
+          0.7700996398925781,
+          -0.24026522040367126,
+          0.03349815309047699
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.63333333333333,
+        "wall_s": 1.6565406000008807,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6844371557235718,
+          0.8133421540260315
+        ],
+        "yaw": -0.15869947313217078,
+        "position": [
+          0.7701282501220703,
+          -0.2402724325656891,
+          0.03349818289279938
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.666666666666664,
+        "wall_s": 1.6961428999929922,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842674016952515,
+          0.8126938343048096
+        ],
+        "yaw": -0.14954101266185824,
+        "position": [
+          0.7701566815376282,
+          -0.2402793914079666,
+          0.03349820524454117
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0708367219780606,
+    "target_observed_clearance_m": 0.1698004843469224,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "local_floor_coverage_and_no_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 1.0,
+      "nearest_obstacle_m": null,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "uncertainty_m": 0.019406249821186064,
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07111520000034943,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131924,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0018945000047096983,
+      "proposals": 0.02057280000008177,
+      "local_gate": 0.023373499992885627,
+      "pulse": 0.15471760000218637,
+      "record": 3.00002284348011e-07
+    }
+  },
+  {
+    "cycle": 6,
+    "position": [
+      0.7701566815376282,
+      -0.2402793914079666,
+      0.03349820524454117
+    ],
+    "yaw": -0.14954101266185824,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.7,
+        "wall_s": 1.796306200005347,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842455267906189,
+          0.8126317262649536
+        ],
+        "yaw": -0.140382883431745,
+        "position": [
+          0.7701852321624756,
+          -0.24028611183166504,
+          0.03349815309047699
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.733333333333334,
+        "wall_s": 1.8349783000012394,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842471361160278,
+          0.8126235604286194
+        ],
+        "yaw": -0.13122495831275624,
+        "position": [
+          0.7702137231826782,
+          -0.24029256403446198,
+          0.03349817544221878
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.766666666666666,
+        "wall_s": 1.871409200000926,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842347383499146,
+          0.8126177787780762
+        ],
+        "yaw": -0.1220679133201693,
+        "position": [
+          0.7702423930168152,
+          -0.24029871821403503,
+          0.033498212695121765
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.8,
+        "wall_s": 1.9136877999990247,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842278242111206,
+          0.8125890493392944
+        ],
+        "yaw": -0.11291084639735059,
+        "position": [
+          0.7702710628509521,
+          -0.240304633975029,
+          0.03349818289279938
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0707303958841252,
+    "target_observed_clearance_m": 0.16969505957471537,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.17486378671932298,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.06276880000950769,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131697,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0012907000054838136,
+      "proposals": 0.018817800009856,
+      "local_gate": 0.019105999992461875,
+      "pulse": 0.15459969999210443,
+      "record": 2.00001522898674e-07
+    }
+  },
+  {
+    "cycle": 7,
+    "position": [
+      0.7702710628509521,
+      -0.240304633975029,
+      0.03349818289279938
+    ],
+    "yaw": -0.11291084639735059,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.833333333333336,
+        "wall_s": 2.0161054999916814,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.68425452709198,
+          0.8126605749130249
+        ],
+        "yaw": -0.10375366951942319,
+        "position": [
+          0.7702998518943787,
+          -0.24031028151512146,
+          0.03349815681576729
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.86666666666667,
+        "wall_s": 2.0556835000024876,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842560768127441,
+          0.8126486539840698
+        ],
+        "yaw": -0.0945954825959675,
+        "position": [
+          0.7703286409378052,
+          -0.24031564593315125,
+          0.03349817544221878
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.9,
+        "wall_s": 2.0927716000005603,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842364072799683,
+          0.8125993013381958
+        ],
+        "yaw": -0.0854377886912188,
+        "position": [
+          0.7703575491905212,
+          -0.24032071232795715,
+          0.03349818289279938
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 37.93333333333333,
+        "wall_s": 2.131780499999877,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842458248138428,
+          0.8126097321510315
+        ],
+        "yaw": -0.07628084454899917,
+        "position": [
+          0.7703865170478821,
+          -0.24032561480998993,
+          0.03349818289279938
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.070624423475262,
+    "target_observed_clearance_m": 0.16960253492703653,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.17834960129712057,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.06492330000037327,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131525,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0015165000077104196,
+      "proposals": 0.020509999987552874,
+      "local_gate": 0.01782910000474658,
+      "pulse": 0.15299940000113565,
+      "record": 3.00002284348011e-07
+    }
+  },
+  {
+    "cycle": 8,
+    "position": [
+      0.7703865170478821,
+      -0.24032561480998993,
+      0.03349818289279938
+    ],
+    "yaw": -0.07628084454899917,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 37.96666666666667,
+        "wall_s": 2.2337857999955304,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842609643936157,
+          0.8126251697540283
+        ],
+        "yaw": -0.06712377553530821,
+        "position": [
+          0.7704153060913086,
+          -0.24033014476299286,
+          0.033498190343379974
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.0,
+        "wall_s": 2.2720832000049995,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842285394668579,
+          0.8126184940338135
+        ],
+        "yaw": -0.05796637980006452,
+        "position": [
+          0.7704443335533142,
+          -0.24033449590206146,
+          0.03349817544221878
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.03333333333333,
+        "wall_s": 2.310787700000219,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842507719993591,
+          0.8126510977745056
+        ],
+        "yaw": -0.04880935450814955,
+        "position": [
+          0.770473301410675,
+          -0.240338534116745,
+          0.03349817171692848
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.06666666666667,
+        "wall_s": 2.3510447000007844,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842552423477173,
+          0.8126229047775269
+        ],
+        "yaw": -0.03965200219111207,
+        "position": [
+          0.7705023288726807,
+          -0.24034233391284943,
+          0.03349814936518669
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.070516464763973,
+    "target_observed_clearance_m": 0.1694998448953387,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.18216575986082667,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.06331539999519009,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131379,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0014826999977231026,
+      "proposals": 0.022482200001832098,
+      "local_gate": 0.015493400002014823,
+      "pulse": 0.15576599999621976,
+      "record": 4.999892553314567e-07
+    }
+  },
+  {
+    "cycle": 9,
+    "position": [
+      0.7705023288726807,
+      -0.24034233391284943,
+      0.03349814936518669
+    ],
+    "yaw": -0.03965200219111207,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 38.1,
+        "wall_s": 2.449226600001566,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842198967933655,
+          0.8126102685928345
+        ],
+        "yaw": -0.030494258641114415,
+        "position": [
+          0.7705313563346863,
+          -0.2403457909822464,
+          0.033498190343379974
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.13333333333333,
+        "wall_s": 2.4911573999997927,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.68423992395401,
+          0.8125894069671631
+        ],
+        "yaw": -0.02133719897152256,
+        "position": [
+          0.7705604434013367,
+          -0.24034905433654785,
+          0.03349815309047699
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.166666666666664,
+        "wall_s": 2.530229399999371,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6841971278190613,
+          0.8126447200775146
+        ],
+        "yaw": -0.012180126878660632,
+        "position": [
+          0.7705895900726318,
+          -0.24035198986530304,
+          0.03349815681576729
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.2,
+        "wall_s": 2.5710738000052515,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842398643493652,
+          0.8126481175422668
+        ],
+        "yaw": -0.0030226768708264433,
+        "position": [
+          0.770618736743927,
+          -0.2403547167778015,
+          0.033498167991638184
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0704072167927277,
+    "target_observed_clearance_m": 0.1693886892753747,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.1863081246459184,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.060423599992645904,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131252,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0013417999871307984,
+      "proposals": 0.01830830000108108,
+      "local_gate": 0.015365100000053644,
+      "pulse": 0.1594379000016488,
+      "record": 4.00003045797348e-07
+    }
+  },
+  {
+    "cycle": 10,
+    "position": [
+      0.770618736743927,
+      -0.2403547167778015,
+      0.033498167991638184
+    ],
+    "yaw": -0.0030226768708264433,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 38.233333333333334,
+        "wall_s": 2.7283633000042755,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842595338821411,
+          0.8126891851425171
+        ],
+        "yaw": 0.006134919774635496,
+        "position": [
+          0.7706480026245117,
+          -0.2403571605682373,
+          0.03349818289279938
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.266666666666666,
+        "wall_s": 2.769231700003729,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842537522315979,
+          0.8126543164253235
+        ],
+        "yaw": 0.015292272120952787,
+        "position": [
+          0.7706772685050964,
+          -0.2403593212366104,
+          0.03349822014570236
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.3,
+        "wall_s": 2.8049310999922454,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842594742774963,
+          0.8126662373542786
+        ],
+        "yaw": 0.02444922537200475,
+        "position": [
+          0.7707064747810364,
+          -0.2403612583875656,
+          0.033498186618089676
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.333333333333336,
+        "wall_s": 2.843690299996524,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842371821403503,
+          0.8126256465911865
+        ],
+        "yaw": 0.03360621670680225,
+        "position": [
+          0.7707358002662659,
+          -0.2403629720211029,
+          0.033498235046863556
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0702964300902857,
+    "target_observed_clearance_m": 0.1692905353749231,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.19079682030280115,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.05458399999770336,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131153,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0013694000081159174,
+      "proposals": 0.016549100007978268,
+      "local_gate": 0.016172399991774,
+      "pulse": 0.2178795999934664,
+      "record": 0.02504409999528434
+    }
+  },
+  {
+    "cycle": 11,
+    "position": [
+      0.7707358002662659,
+      -0.2403629720211029,
+      0.033498235046863556
+    ],
+    "yaw": 0.03360621670680225,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 38.36666666666667,
+        "wall_s": 2.980126599999494,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842066645622253,
+          0.8126750588417053
+        ],
+        "yaw": 0.0427629928185647,
+        "position": [
+          0.7707650661468506,
+          -0.24036432802677155,
+          0.033498190343379974
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.4,
+        "wall_s": 3.023661800005357,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842313408851624,
+          0.8126406669616699
+        ],
+        "yaw": 0.051920164515446614,
+        "position": [
+          0.7707943916320801,
+          -0.24036544561386108,
+          0.03349819779396057
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.43333333333333,
+        "wall_s": 3.0623793999984628,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842437386512756,
+          0.8126512169837952
+        ],
+        "yaw": 0.06107735275184861,
+        "position": [
+          0.7708237767219543,
+          -0.24036630988121033,
+          0.03349814563989639
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.46666666666667,
+        "wall_s": 3.1042887999938102,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842214465141296,
+          0.8126011490821838
+        ],
+        "yaw": 0.07023432786297204,
+        "position": [
+          0.7708531022071838,
+          -0.24036692082881927,
+          0.033498164266347885
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.070184092242481,
+    "target_observed_clearance_m": 0.16917281343684415,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.19478573725850956,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07157839999126736,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 131068,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.0019409999949857593,
+      "proposals": 0.021629499999107793,
+      "local_gate": 0.019107200001599267,
+      "pulse": 0.16341360000660643,
+      "record": 5.00003807246685e-07
+    }
+  },
+  {
+    "cycle": 12,
+    "position": [
+      0.7708531022071838,
+      -0.24036692082881927,
+      0.033498164266347885
+    ],
+    "yaw": 0.07023432786297204,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 38.5,
+        "wall_s": 3.213843999998062,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.684230387210846,
+          0.8126029968261719
+        ],
+        "yaw": 0.07939134529248018,
+        "position": [
+          0.7708824276924133,
+          -0.24036720395088196,
+          0.03349815681576729
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.53333333333333,
+        "wall_s": 3.25429090000398,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.684253990650177,
+          0.8126801252365112
+        ],
+        "yaw": 0.08854826376383912,
+        "position": [
+          0.7709117531776428,
+          -0.24036726355552673,
+          0.033498186618089676
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.56666666666667,
+        "wall_s": 3.2914432999968994,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842364072799683,
+          0.8126254081726074
+        ],
+        "yaw": 0.09770559378244403,
+        "position": [
+          0.7709410786628723,
+          -0.24036701023578644,
+          0.03349822014570236
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.6,
+        "wall_s": 3.3300137000042014,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842427849769592,
+          0.8126421570777893
+        ],
+        "yaw": 0.10686278298170543,
+        "position": [
+          0.770970344543457,
+          -0.24036656320095062,
+          0.03349822014570236
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0700705702139255,
+    "target_observed_clearance_m": 0.1690852542280934,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.19744239608536573,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.06580189999658614,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 130998,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.001411799996276386,
+      "proposals": 0.019831500001600944,
+      "local_gate": 0.019197400004486553,
+      "pulse": 0.15974600000481587,
+      "record": 4.999892553314567e-07
+    }
+  },
+  {
+    "cycle": 13,
+    "position": [
+      0.770970344543457,
+      -0.24036656320095062,
+      0.03349822014570236
+    ],
+    "yaw": 0.10686278298170543,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 38.63333333333333,
+        "wall_s": 3.4423286999954144,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842366456985474,
+          0.8126086592674255
+        ],
+        "yaw": 0.11601983547636525,
+        "position": [
+          0.7709997296333313,
+          -0.24036578834056854,
+          0.03349822759628296
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.666666666666664,
+        "wall_s": 3.4826109999994515,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842573285102844,
+          0.8126676678657532
+        ],
+        "yaw": 0.12517685449952654,
+        "position": [
+          0.7710290551185608,
+          -0.24036474525928497,
+          0.03349819779396057
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.7,
+        "wall_s": 3.5235109999921406,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842269897460938,
+          0.8126622438430786
+        ],
+        "yaw": 0.13433346959801998,
+        "position": [
+          0.7710583209991455,
+          -0.2403634637594223,
+          0.033498186618089676
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.733333333333334,
+        "wall_s": 3.5637475999974413,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842593550682068,
+          0.8126384615898132
+        ],
+        "yaw": 0.1434907137975678,
+        "position": [
+          0.7710875272750854,
+          -0.24036191403865814,
+          0.03349822759628296
+        ],
+        "lease_active": true
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0699561542951446,
+    "target_observed_clearance_m": 0.16895710127501196,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.19973380852033645,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.06976440000289585,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 130942,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.001396900013787672,
+      "proposals": 0.02329759999702219,
+      "local_gate": 0.018793000010191463,
+      "pulse": 0.16381359999650158,
+      "record": 3.00002284348011e-07
+    }
+  },
+  {
+    "cycle": 14,
+    "position": [
+      0.7710875272750854,
+      -0.24036191403865814,
+      0.03349822759628296
+    ],
+    "yaw": 0.1434907137975678,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "TURN",
+    "requested_wheel_rad_s": [
+      -0.8,
+      0.8
+    ],
+    "pulse_samples": [
+      {
+        "sim_s": 38.766666666666666,
+        "wall_s": 3.672990999999456,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.684244692325592,
+          0.812622606754303
+        ],
+        "yaw": 0.1526478997697246,
+        "position": [
+          0.7711167931556702,
+          -0.2403601109981537,
+          0.03349822759628296
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.8,
+        "wall_s": 3.7154082999913953,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842622756958008,
+          0.8126638531684875
+        ],
+        "yaw": 0.1618049001103305,
+        "position": [
+          0.7711459994316101,
+          -0.24035796523094177,
+          0.03349819406867027
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.833333333333336,
+        "wall_s": 3.7540071999974316,
+        "commanded_wheel_rad_s": [
+          -0.800000011920929,
+          0.800000011920929
+        ],
+        "actual_wheel_rad_s": [
+          -0.6842718124389648,
+          0.8126751780509949
+        ],
+        "yaw": 0.17096157124770942,
+        "position": [
+          0.77117520570755,
+          -0.24035562574863434,
+          0.03349820896983147
+        ],
+        "lease_active": true
+      },
+      {
+        "sim_s": 38.86666666666667,
+        "wall_s": 3.7945629000023473,
+        "commanded_wheel_rad_s": [
+          0.0,
+          0.0
+        ],
+        "actual_wheel_rad_s": [
+          0.06725329160690308,
+          -0.09761901199817657
+        ],
+        "yaw": 0.17573441453838481,
+        "position": [
+          0.771190345287323,
+          -0.24035480618476868,
+          0.033498313277959824
+        ],
+        "lease_active": false
+      }
+    ],
+    "continued": true,
+    "goal_distance_m": 1.0698408474813772,
+    "target_observed_clearance_m": 0.168860375600415,
+    "gate": {
+      "decision": "CLEAR",
+      "reason": "turn_in_place_beside_observed_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.20165815698924894,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface",
+      "turn_circle": {
+        "status": "CLEAR",
+        "reason": "turn_circle_clear_where_observed",
+        "radius_m": 0.16161207534448835,
+        "obstacle_points": 0,
+        "in_view_share": 1.0,
+        "floor_coverage": 1.0,
+        "unobserved_share": 0.0
+      }
+    },
+    "depth_receipt_age_s": 0.07009789999574423,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 130897,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.0,
+      "depth_read": 0.001505899999756366,
+      "proposals": 0.020893900000373833,
+      "local_gate": 0.021268099997541867,
+      "pulse": 0.160531000001356,
+      "record": 7.00005330145359e-07
+    }
+  },
+  {
+    "cycle": 15,
+    "position": [
+      0.7711916565895081,
+      -0.2403520941734314,
+      0.0334981232881546
+    ],
+    "yaw": 0.1757383481054354,
+    "goal": [
+      1.8144076287392812,
+      -0.003628720716700098
+    ],
+    "action": "FORWARD",
+    "requested_wheel_rad_s": [
+      9.71560052731635,
+      10.0
+    ],
+    "pulse_samples": [],
+    "continued": false,
+    "goal_distance_m": 1.0697371266293094,
+    "target_observed_clearance_m": 0.16869019840682953,
+    "gate": {
+      "decision": "BLOCKED",
+      "reason": "observed_corridor_obstacle",
+      "horizon_m": 0.45,
+      "age_s": 0.0,
+      "coverage": 0.0,
+      "nearest_obstacle_m": 0.20369861502129283,
+      "blind_prefix_m": 0.1,
+      "margin_per_side_m": 0.05,
+      "policy_version": "local_v3_connected_low_surface"
+    },
+    "depth_receipt_age_s": 0.04043709998950362,
+    "candidate": null,
+    "quality": {
+      "valid_depth_pixels": 130878,
+      "candidate_count": 2
+    },
+    "timing_s": {
+      "settle": 0.22488730000623036,
+      "depth_read": 0.0017573999939486384,
+      "proposals": 0.019821899986709468,
+      "local_gate": 0.018309999999473803
+    }
+  }
+]

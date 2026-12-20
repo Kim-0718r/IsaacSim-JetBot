@@ -1,0 +1,65 @@
+{
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "webrtc": true,
+  "viewport_updates": true,
+  "load_s": 7.460720200004289,
+  "gpu_before_model_mib": 3938,
+  "gpu_used_peak_mib": 5544,
+  "idle_step_max_s": 0.28320970000640955,
+  "reading_step_max_s": null,
+  "timeouts": 0,
+  "max_wheel_command_while_reading_rad_s": 0.0,
+  "events": [
+    {
+      "time": "2026-12-20T21:40:15.917",
+      "event": "worker_started",
+      "pid": 37244
+    },
+    {
+      "time": "2026-12-20T21:40:29.202",
+      "event": "ready"
+    },
+    {
+      "time": "2026-12-20T21:41:30.501",
+      "event": "cleanup_begin",
+      "why": "quit_button"
+    },
+    {
+      "time": "2026-12-20T21:41:31.601",
+      "event": "worker_stopped",
+      "how": "exited",
+      "exit_code": 0
+    },
+    {
+      "time": "2026-12-20T21:41:31.603",
+      "event": "cleanup_done"
+    },
+    {
+      "time": "2026-12-20T21:41:31.605",
+      "event": "closing_simulation_app"
+    }
+  ],
+  "reads": [
+    {
+      "index": 0,
+      "request": "go to the blue cylinder",
+      "sim_s": 11.1,
+      "status": "DISCARDED",
+      "reason": "stop",
+      "approved": false,
+      "answer_s": 5.249323700001696
+    },
+    {
+      "index": 1,
+      "request": "go to the blue cylinder",
+      "sim_s": 15.6,
+      "status": "DISCARDED",
+      "reason": "stop",
+      "approved": false,
+      "answer_s": 4.531395000012708
+    }
+  ],
+  "runs": [],
+  "detours": [],
+  "variant": null
+}

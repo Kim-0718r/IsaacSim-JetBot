@@ -1,0 +1,7 @@
+{"time": "2026-12-20T22:11:49.775", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T22:12:03.046", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_221203_045678_approach"}
+{"time": "2026-12-20T22:12:06.181", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_221203_045678_approach", "outcome": "BLOCKED_STOP", "passed": false}
+{"time": "2026-12-20T22:12:06.713", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_221206_712039_approach"}
+{"time": "2026-12-20T22:12:15.261", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_221206_712039_approach", "outcome": "GOAL_REACHED", "passed": true}
+{"time": "2026-12-20T22:12:15.796", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_221215_795839_approach"}
+{"time": "2026-12-20T22:12:21.773", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_221215_795839_approach", "outcome": "ALIGNED", "passed": false}

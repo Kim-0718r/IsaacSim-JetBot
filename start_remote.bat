@@ -5,9 +5,9 @@ set "TASK_NAME=IsaacSim Standalone WebRTC"
 set "PROJECT_DIR=%~dp0"
 set "APP_SCRIPT=%~1"
 
-if "%APP_SCRIPT%"=="" set "APP_SCRIPT=my_application.py"
+if "%APP_SCRIPT%"=="" set "APP_SCRIPT=jetbot_approach.py"
 
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PROJECT_DIR%select_script.ps1" "%APP_SCRIPT%"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PROJECT_DIR%select_script.ps1" "%APP_SCRIPT%" "%~2"
 if errorlevel 1 exit /b 1
 
 schtasks /Run /TN "%TASK_NAME%" >nul

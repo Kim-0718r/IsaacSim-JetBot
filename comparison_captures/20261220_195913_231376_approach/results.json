@@ -1,0 +1,102 @@
+{
+  "complete": true,
+  "passed": true,
+  "request": "주황색 상자로 가",
+  "live_vlm": false,
+  "controller_version": "approach_v6_click_goal",
+  "selection_report": "C:\\Users\\tomo7\\Desktop\\kimstudy\\IssacSim_Standalone\\comparison_captures\\20261129_175656_220050_research\\20261129_184148_035021_targets\\results.json",
+  "selection_report_sha256": "997065de671938f6688c22384f875229ec38cf316215cb0f2be088d6cde3f28d",
+  "limits": "Fixed recreated scene; simulator pose; no intermediate obstacles; no rear camera or route planner.",
+  "depth_frame_info": {},
+  "initial_localization": {
+    "reference": "visible measured surface, not hidden object center",
+    "bbox_xyxy": [
+      128,
+      13,
+      278,
+      127
+    ],
+    "sample_pixel_uv": [
+      206,
+      67
+    ],
+    "surface_world_xyz_m": [
+      0.8200022159003674,
+      0.37030820988677277,
+      0.2138023504086624
+    ],
+    "surface_robot_xy_m": [
+      0.8200121913532179,
+      0.3702423165697076
+    ],
+    "planar_distance_m": 0.8997218275371617,
+    "bearing_deg": 24.299571390437105,
+    "nearest_visible_surface_distance_m": 0.8489865200462315,
+    "stand_off_m": 0.3,
+    "body_radius_m": 0.11161207534448835,
+    "observed_goal_clearance_m": 0.30000000000000004,
+    "goal_world_xy_m": [
+      0.4098744346651829,
+      0.18509234512663142
+    ],
+    "goal_robot_xy_m": [
+      0.4098694951133636,
+      0.18505948199575223
+    ],
+    "goal_yaw_world_rad": 0.4241880624517505,
+    "travel_to_goal_m": 0.4497110348890938,
+    "goal_status": "CANDIDATE_ONLY",
+    "goal_conflicts": [],
+    "path_checked": false,
+    "motion_authorized": false,
+    "limitations": "Known flat ground and calibrated fixed capture. Hidden surfaces and route clearance are not certified."
+  },
+  "outcome": "USER_STOP",
+  "start": [
+    1.983344554901123e-05,
+    -1.4202669262886047e-07,
+    0.033498771488666534
+  ],
+  "end": [
+    0.08986818790435791,
+    0.03626597672700882,
+    0.03349888324737549
+  ],
+  "goal_world_xy_m": [
+    0.4098744346651829,
+    0.18509234512663142
+  ],
+  "final_goal_error_m": 0.35292107601696193,
+  "actual_target_clearance_m": 0.6716432168765784,
+  "overlap_samples": 0,
+  "min_footprint_clearance_m": 0.6716432151946757,
+  "stopped_verified": true,
+  "stop_drift_m": 0.0,
+  "brake_sim_s": 0.033333333333333215,
+  "brake_distance_m": 0.0,
+  "stop_observation_sim_s": 1.5,
+  "actual_wheel_rad_s": [
+    0.07616899907588959,
+    0.09441432356834412
+  ],
+  "cycles": 14,
+  "forward_starts_from_rest": 1,
+  "turn_starts_from_rest": 1,
+  "drive_sim_s": 2.366666666666667,
+  "drive_wall_s": 3.956540400002268,
+  "stop_test": {
+    "name": "stop_forward",
+    "expected_outcome": "USER_STOP",
+    "trigger": {
+      "sim_s": 6.166666666666667,
+      "position": [
+        0.08089327067136765,
+        0.03251022472977638
+      ]
+    },
+    "command_zero_after_sim_s": 0.033333333333333215,
+    "wheels_stopped_after_sim_s": 0.06666666666666643,
+    "distance_until_wheels_stopped_m": 0.010236696638958065,
+    "restarted": false
+  }
+}

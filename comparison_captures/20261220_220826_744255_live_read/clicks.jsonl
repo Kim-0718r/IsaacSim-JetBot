@@ -1,0 +1,10 @@
+{"time": "2026-12-20T22:09:54.429", "seed": 23, "event": "start", "status": "IGNORED", "reason": "nothing_selected"}
+{"time": "2026-12-20T22:10:02.073", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T22:10:11.884", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_221011_884280_approach"}
+{"time": "2026-12-20T22:10:14.987", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_221011_884280_approach", "outcome": "BLOCKED_STOP", "passed": false}
+{"time": "2026-12-20T22:10:15.635", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_221015_634648_approach"}
+{"time": "2026-12-20T22:10:23.895", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_221015_634648_approach", "outcome": "GOAL_REACHED", "passed": true}
+{"time": "2026-12-20T22:10:24.406", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_221024_405184_approach"}
+{"time": "2026-12-20T22:10:30.180", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_221024_405184_approach", "outcome": "ALIGNED", "passed": false}
+{"time": "2026-12-20T22:10:33.622", "seed": 23, "event": "start", "status": "STARTED", "click": 1, "folder": "20261220_221033_621968_approach"}
+{"time": "2026-12-20T22:10:39.312", "seed": 23, "event": "run_end", "click": 1, "folder": "20261220_221033_621968_approach", "outcome": "GOAL_REACHED", "passed": true}

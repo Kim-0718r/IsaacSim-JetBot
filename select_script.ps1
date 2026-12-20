@@ -1,6 +1,10 @@
 param(
     [Parameter(Position = 0)]
-    [string]$Script = "my_application.py"
+    [string]$Script = "jetbot_approach.py",
+
+    [Parameter(Position = 1)]
+    [ValidatePattern("^[a-z_]*$")]
+    [string]$Mode = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -25,7 +29,7 @@ if (-not (Test-Path -LiteralPath $candidate -PathType Leaf)) {
     throw "Python file not found: $candidate"
 }
 
-@{ script = $candidate } |
+@{ script = $candidate; mode = $Mode } |
     ConvertTo-Json |
     Set-Content -LiteralPath (Join-Path $projectDir ".isaac_launch.json") -Encoding utf8
 

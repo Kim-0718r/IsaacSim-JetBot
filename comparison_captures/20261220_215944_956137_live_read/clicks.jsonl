@@ -1,0 +1,11 @@
+{"time": "2026-12-20T22:00:19.947", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T22:00:30.392", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_220030_391779_approach"}
+{"time": "2026-12-20T22:00:33.572", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_220030_391779_approach", "outcome": "BLOCKED_STOP", "passed": false}
+{"time": "2026-12-20T22:00:34.116", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_220034_115713_approach"}
+{"time": "2026-12-20T22:00:36.176", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_220034_115713_approach", "outcome": "UNKNOWN_STOP", "passed": false}
+{"time": "2026-12-20T22:00:59.817", "seed": 23, "event": "reset", "status": "DONE"}
+{"time": "2026-12-20T22:01:10.130", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T22:01:17.728", "seed": 23, "event": "start", "status": "STARTED", "click": 1, "folder": "20261220_220117_727754_approach"}
+{"time": "2026-12-20T22:01:21.036", "seed": 23, "event": "run_end", "click": 1, "folder": "20261220_220117_727754_approach", "outcome": "BLOCKED_STOP", "passed": false}
+{"time": "2026-12-20T22:01:21.559", "seed": 23, "event": "start", "status": "STARTED", "click": 1, "folder": "20261220_220121_558717_approach"}
+{"time": "2026-12-20T22:01:23.789", "seed": 23, "event": "run_end", "click": 1, "folder": "20261220_220121_558717_approach", "outcome": "UNKNOWN_STOP", "passed": false}

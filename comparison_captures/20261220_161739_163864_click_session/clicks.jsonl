@@ -1,0 +1,67 @@
+{"click": 1, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [147, 6], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 2, "seed": 1, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [323, 121], "goal_world_xy_m": [1.500907851924267, -0.023514208011143994], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 3, "seed": 1, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [323, 125], "goal_world_xy_m": [1.1856387745452366, -0.01845349043302874], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 4, "seed": 1, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [320, 129], "goal_world_xy_m": [0.9820287689171346, -0.002100851773802698], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 5, "seed": 1, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [319, 132], "goal_world_xy_m": [0.8710966054735566, 0.0019958589405495828], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 6, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [133, 12], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 7, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [294, 125], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 8, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [190, 12], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 9, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [168, 3], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 10, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [307, 125], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 11, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [299, 125], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 12, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [290, 125], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 13, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [396, 125], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 14, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [383, 122], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 15, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [407, 48], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 16, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [129, 14], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 17, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [296, 129], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 18, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [149, 22], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 19, "seed": 1, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [149, 9], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 20, "seed": 1, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [298, 129], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 21, "seed": 1, "status": "ACCEPTED", "reason": null, "kind": "object", "pixel_uv": [202, 89], "goal_world_xy_m": [0.6043184013560084, 0.1876119764558787], "anchor_world_xyz_m": [1.0261180616414993, 0.31683280033947914, 0.20869917012604458], "bbox_xyxy": [189, 35, 296, 123]}
+{"click": 22, "seed": 2, "status": "REFUSED", "reason": "path_blocked", "kind": "floor", "pixel_uv": [319, 120], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 23, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [325, 108], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 24, "seed": 2, "status": "REFUSED", "reason": "path_blocked", "kind": "floor", "pixel_uv": [315, 120], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 25, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [332, 123], "goal_world_xy_m": [1.3242730134225347, -0.07412993042843377], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 26, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [333, 122], "goal_world_xy_m": [1.4069276508490678, -0.08520572086984306], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 27, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [331, 119], "goal_world_xy_m": [1.733686550711943, -0.08986066422666598], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 28, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [332, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 29, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [330, 119], "goal_world_xy_m": [1.7336859125775594, -0.0820344192028711], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 30, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [325, 120], "goal_world_xy_m": [1.6087299801254964, -0.03974548285657338], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 31, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [322, 119], "goal_world_xy_m": [1.7336791937263492, -0.019424440176037495], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 32, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [313, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 33, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [319, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 34, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [322, 118], "goal_world_xy_m": [1.8801934764059685, -0.021100923881595634], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 35, "seed": 2, "status": "REFUSED", "reason": "path_blocked", "kind": "floor", "pixel_uv": [365, 119], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 36, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [345, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 37, "seed": 2, "status": "REFUSED", "reason": "path_blocked", "kind": "floor", "pixel_uv": [301, 121], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 38, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "object", "pixel_uv": [243, 45], "goal_world_xy_m": [0.5580221464048614, 0.16473217948042448], "anchor_world_xyz_m": [0.9646707563434584, 0.28364180852488186, 0.20989755227681833], "bbox_xyxy": [201, 27, 291, 124]}
+{"click": 39, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [337, 186], "goal_world_xy_m": [0.304398596314184, -0.02163718609508158], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 40, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "object", "pixel_uv": [421, 116], "goal_world_xy_m": [0.5006203443198185, -0.24838931419295435], "anchor_world_xyz_m": [0.9334390125931467, -0.4519972941817557, 0.2102567278901596], "bbox_xyxy": [373, 23, 515, 125]}
+{"click": 41, "seed": 2, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [411, 135], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 42, "seed": 2, "status": "REFUSED", "reason": "goal_overlaps_object", "kind": "floor", "pixel_uv": [399, 127], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 43, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "object", "pixel_uv": [387, 48], "goal_world_xy_m": [0.5006203443198185, -0.24838931419295435], "anchor_world_xyz_m": [0.9334390125931467, -0.4519972941817557, 0.2102567278901596], "bbox_xyxy": [373, 23, 515, 125]}
+{"click": 44, "seed": 2, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [383, 44], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 45, "seed": 2, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [375, 46], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 46, "seed": 2, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [322, 23], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 47, "seed": 2, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [121, 15], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 48, "seed": 2, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [155, 78], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 49, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [305, 147], "goal_world_xy_m": [0.5624189636714801, 0.03524020096932344], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 50, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [316, 132], "goal_world_xy_m": [0.8710956029029294, 0.013546097922503655], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 51, "seed": 2, "status": "REFUSED", "reason": "path_blocked", "kind": "floor", "pixel_uv": [318, 120], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 52, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [337, 125], "goal_world_xy_m": [1.1856463001227868, -0.09265344036068368], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 53, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [325, 123], "goal_world_xy_m": [1.3242687601928511, -0.032556795651793015], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 54, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [324, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 55, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [329, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 56, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [333, 119], "goal_world_xy_m": [1.7336878269807101, -0.10551315427425574], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 57, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [324, 108], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 58, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [326, 112], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 59, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [352, 117], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 60, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [345, 110], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 61, "seed": 2, "status": "REFUSED", "reason": "no_depth_at_pixel", "kind": null, "pixel_uv": [343, 87], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 62, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [338, 125], "goal_world_xy_m": [1.1856464863571785, -0.09795341346751481], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 63, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [340, 111], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 64, "seed": 2, "status": "REFUSED", "reason": "too_far", "kind": "floor", "pixel_uv": [338, 116], "goal_world_xy_m": null, "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 65, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [333, 141], "goal_world_xy_m": [0.6537675219080119, -0.03839846129765706], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 66, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [336, 130], "goal_world_xy_m": [0.9419220564850658, -0.06883616665617348], "anchor_world_xyz_m": null, "bbox_xyxy": null}
+{"click": 67, "seed": 2, "status": "ACCEPTED", "reason": null, "kind": "floor", "pixel_uv": [337, 120], "goal_world_xy_m": [1.6087386853962695, -0.1267487744050557], "anchor_world_xyz_m": null, "bbox_xyxy": null}

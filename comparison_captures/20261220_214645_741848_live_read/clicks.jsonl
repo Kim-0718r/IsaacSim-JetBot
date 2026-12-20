@@ -1,0 +1,3 @@
+{"time": "2026-12-20T21:47:45.900", "seed": 23, "event": "request", "status": "QUEUED", "request": "go to the blue cylinder"}
+{"time": "2026-12-20T21:47:56.598", "seed": 23, "event": "start", "status": "STARTED", "click": 0, "folder": "20261220_214756_596900_approach"}
+{"time": "2026-12-20T21:47:59.854", "seed": 23, "event": "run_end", "click": 0, "folder": "20261220_214756_596900_approach", "outcome": "BLOCKED_STOP", "passed": false}
